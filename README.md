@@ -1,4 +1,4 @@
-# Explaining What You Build
+# The CS Capstone
 
 *Planning, building and presenting a software project with a team and a partner.* A short open textbook for computer science students who build a real project in a team.
 

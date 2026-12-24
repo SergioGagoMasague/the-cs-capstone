@@ -3,12 +3,12 @@ project:
   output-dir: _book
 
 book:
-  title: "Explaining What You Build"
+  title: "The CS Capstone"
   subtitle: "Planning, building and presenting a software project with a team and a partner"
   author: "Sergio Gago-Masagué"
   date: last-modified
   date-format: "MMMM YYYY"
-  repo-url: https://github.com/SergioGagoMasague/explaining-what-you-build
+  repo-url: https://github.com/SergioGagoMasague/the-cs-capstone
   repo-actions: [edit, issue]
   downloads: [pdf]
   license: "CC BY 4.0"
