@@ -1,0 +1,1128 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The CS Capstone",
+    "section": "",
+    "text": "Preface\nA capstone project is different from the assignments you have done before. The problem is real and not very well defined, you work with people you didn’t choose, and it lasts about six months. You will use what you learned in your programming courses, and you will also need some things that those courses don’t always teach: planning with a team, reviewing each other’s code, testing something that other people will depend on, and explaining your work to people who will never see the code. I wrote this book to help you with those.\nThe book follows one team from the first message to their partner until the day someone else takes over the repository. Along the way it covers how they plan, design, build and test, and each thing they have to write or present.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#who-this-book-is-for",
+    "href": "index.html#who-this-book-is-for",
+    "title": "The CS Capstone",
+    "section": "Who this book is for",
+    "text": "Who this book is for\nIt was written for computer science students building a real project in a team, usually for an outside partner: a company, a nonprofit or a faculty member. You should know how to program and have used Git, but you don’t need a software engineering course. You don’t need to be a good writer already either. If English is not your first language, you are in good company, and the advice here is the same: short sentences and clear facts.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use-it",
+    "href": "index.html#how-to-use-it",
+    "title": "The CS Capstone",
+    "section": "How to use it",
+    "text": "How to use it\nRead each chapter just before you need it. They are short on purpose, about ten minutes each. Every chapter has a worked example, a short exercise for your own project, and a few questions to check yourself. The chapters on building (Part III) are useful from the first weeks, so read them early and come back to them. Appendix A is a complete example PRD. Appendix B has templates you can copy.\nYour course decides page limits, dates and grading. When this book and your assignment page disagree, follow the assignment page.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#the-example-project",
+    "href": "index.html#the-example-project",
+    "title": "The CS Capstone",
+    "section": "The example project",
+    "text": "The example project\nThe same project appears in every chapter. A food bank counts its stock by hand every Friday, and a team of five students works for about six months, from January to June, on a phone app called ShelfCount that does it faster. The food bank, the students and all the numbers are invented. I kept the numbers consistent from chapter to chapter so you can see how a claim in the vision page becomes a requirement, then a test, then a sentence in the final report. The team also misses one of its goals. This happens in real projects, and I want you to see how to write about it.\nI hope this book helps you show your work the way it deserves. Good luck with your projects!",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#what-this-book-is-not",
+    "href": "index.html#what-this-book-is-not",
+    "title": "The CS Capstone",
+    "section": "What this book is not",
+    "text": "What this book is not\nIt is not a complete software engineering textbook. Each chapter has what I think a student team needs to do a good project, and the further reading takes you deeper.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#license-and-contributions",
+    "href": "index.html#license-and-contributions",
+    "title": "The CS Capstone",
+    "section": "License and contributions",
+    "text": "License and contributions\nThe text and figures are licensed under CC BY 4.0. Templates and code are licensed under the MIT License, so copy them freely into your projects. Corrections are welcome as issues or pull requests in the book’s repository.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#sources",
+    "href": "index.html#sources",
+    "title": "The CS Capstone",
+    "section": "Sources",
+    "text": "Sources\nMost of the material in this book comes from my own notes and slides from teaching this course since 2019.\nOutside sources are cited where they are used. The poster title formula, the 10-second, 60-second and 3-minute reading levels, the what, why and suggestion pattern for feedback, and the idea of testing a repository with a newcomer come from the slides and notes of a capstone writing and communication course taught at UC Irvine in Spring 2026 with Jennifer Wong-Ma.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "part1-starting/01-writing-for-a-reader.html",
+    "href": "part1-starting/01-writing-for-a-reader.html",
+    "title": "1  Writing for a Reader",
+    "section": "",
+    "text": "1.1 Why it matters\nThe ShelfCount team needs a test phone. Their first message to the partner starts like this:\nThe team still hasn’t asked for the phone. Maria is reading this between deliveries. She sees nothing she has to do, so she leaves it for later, and the team waits a week.\nHere is the second try:\nBoth messages ask for the same thing, but with the second one Maria can say yes right away.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Writing for a Reader</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/01-writing-for-a-reader.html#why-it-matters",
+    "href": "part1-starting/01-writing-for-a-reader.html#why-it-matters",
+    "title": "1  Writing for a Reader",
+    "section": "",
+    "text": "Hi Maria, hope you are doing well! Our team has been making great progress this week. We had a meeting on Tuesday and discussed several aspects of the technical stack, including the pros and cons of different mobile frameworks. After a lot of discussion we decided to go with React Native. We also started looking into testing and realized that there may be some device-related considerations…\n\n\n\n\nHi Maria, could we borrow one of the phones your volunteers use, from Monday to Friday next week? We need to check that the camera is good enough to read shelf labels. One of us can pick it up on Monday morning.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Writing for a Reader</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/01-writing-for-a-reader.html#concepts",
+    "href": "part1-starting/01-writing-for-a-reader.html#concepts",
+    "title": "1  Writing for a Reader",
+    "section": "1.2 Concepts",
+    "text": "1.2 Concepts\n\nStart from what the reader has to do\nBefore you write anything longer than a chat message, answer two questions:\n\nWho is reading this, and what do they already know?\nWhat should they do, decide or believe when they finish?\n\nIf you can’t answer the second one yet, please talk with your team before you start writing. Sometimes you will find that a quick call is enough.\nThe same project needs different answers for different readers:\n\n\n\n\n\n\n\n\nReader\nAlready knows\nWants to find out\n\n\n\n\nPartner\nThe problem, very well\nIs it going to work, and what do you need from me?\n\n\nInstructor or mentor\nThe course, a little of your project\nWhat is done, what is stuck, who did what\n\n\nAnother developer\nThe technology\nHow it fits together and how to run it\n\n\nExpo visitor\nNothing\nWhat is this, and why should I care?\n\n\n\n\n\nPut the main point first\nIn school you learn to build up to a conclusion. At work, people read the beginning and then decide whether to continue. So put the result, the request or the decision in the first two sentences, and the reasons after.\nHere is a quick way to check. Hide everything except the first paragraph. Could the reader still do what you need? Then you are done.\n\n\nMake claims a reader can check\nMany sentences in project reports are not wrong, but the reader has no way to check them. Compare these:\n\n\n\n\n\n\n\nCan’t be checked\nCan be checked\n\n\n\n\nThe app is fast.\nA 20-item shelf takes 22 seconds to count (median of 30 tries).\n\n\nWe did extensive testing.\nWe ran the app on 240 shelf photos. It got 221 counts right.\n\n\nThe interface is intuitive.\nFour of five volunteers finished their first count without help.\n\n\nThe backend is almost done.\nLogin and counting work. Exporting to Excel does not.\n\n\n\nThe sentences on the right take more work, because you have to go and measure something first. It is worth it. Readers will trust them, and you will also learn something about your own project.\n\n\nCut what the reader doesn’t need\nThree things can almost always go:\n\nThe story of how you got there. The reader needs the decision and the reason, not the meeting.\nAdjectives you can’t support: robust, seamless, innovative, cutting-edge, comprehensive.\nSentences that would be true of any project. For example, “communication is key to success.”\n\n\n\nUsing AI tools on your drafts\nI use AI tools to help prepare some of my course materials, so I am not going to tell you to avoid them. They are good at some of this work and not so good at the rest.\nThey are useful for finding unclear sentences, fixing grammar, shortening a paragraph, and playing a reader who asks questions. They can’t know what your partner said on Tuesday, whether the export works, or why you rejected the first design. If you ask for a finished document, they fill those gaps with sentences that sound right.\nThree habits keep you out of trouble:\n\nWrite the facts yourself first, even as ugly notes. Then ask for help with the wording.\nCheck every number, name and claim afterward against its source. Look for features you never built.\nRead it aloud. If you would never say a sentence to a person, change it.\n\nYour name is on the document, so you are responsible for every line. Also, please never paste partner data or anything confidential into a public tool without written permission.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nTake the last message your team sent to someone outside it. Write down what you wanted that person to do. Now find the sentence that says so. Move it to the top and cut every line that doesn’t help the reader do it. (10 minutes)",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Writing for a Reader</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/01-writing-for-a-reader.html#common-pitfalls",
+    "href": "part1-starting/01-writing-for-a-reader.html#common-pitfalls",
+    "title": "1  Writing for a Reader",
+    "section": "1.3 Common pitfalls",
+    "text": "1.3 Common pitfalls\n\nWriting for the grader when the document is for the partner.\nWriting in pieces and pasting them together. Five voices and three names for the same feature. Choose one person to do a last pass.\nHiding a problem in the middle of a paragraph. If there is a problem, say it early and clearly. Readers will appreciate it.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Writing for a Reader</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/01-writing-for-a-reader.html#check-your-understanding",
+    "href": "part1-starting/01-writing-for-a-reader.html#check-your-understanding",
+    "title": "1  Writing for a Reader",
+    "section": "1.4 Check your understanding",
+    "text": "1.4 Check your understanding\n\nWhat two questions should you answer before you write?\nWhy is “we did extensive testing” a weak claim? Rewrite it for your project.\nName one thing an AI tool can help with in a draft, and one thing it can’t know.\nYour export feature is late. Write the first sentence of the message to your partner.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Writing for a Reader</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/02-working-with-a-partner.html",
+    "href": "part1-starting/02-working-with-a-partner.html",
+    "title": "2  Working with a Partner",
+    "section": "",
+    "text": "2.1 Why it matters\nYour partner is the person who brought the problem and who will use, or help others use, what you build. It can be an industry partner, a community organization such as our food bank, or a faculty sponsor from a research lab. In this book I say “partner” for all of them.\nYour partner agreed to work with you because the problem is real for them. They also have a full-time job, so your project is one of many things they have to think about. When something goes wrong between a team and a partner, it often starts with silence. The team is waiting for access to some data, the partner thinks everything is fine, and a month goes by.\nYou can prevent most of this with short and regular messages. This chapter shows you how to write them.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Working with a Partner</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/02-working-with-a-partner.html#concepts",
+    "href": "part1-starting/02-working-with-a-partner.html#concepts",
+    "title": "2  Working with a Partner",
+    "section": "2.2 Concepts",
+    "text": "2.2 Concepts\n\nThe first email\nOne person sends it, with everyone copied. It has to say who you are, what you want and when. Offer specific times, because “let us know when you are free” gives the other person work to do.\n\nSubject: UC Irvine student team for the stock count project: 30 minutes next week?\nDear Ms. Ortiz,\nWe are the five students who will work on your stock count project until June. I am Ana Ruiz, the team lead, and my teammates are copied here.\nCould we meet for 30 minutes next week to see how you count today and what a good result would look like for you? We are free Tuesday after 2:00, or Thursday from 9:00 to 11:00. We can come to you, and it would help us to see the shelves.\nThank you, Ana\n\nNotice the subject line. Maria knows what the email is about before she opens it.\n\n\nThe first meeting\nUse the first meeting to learn about the problem. I know it is tempting to show your ideas right away, but then you will spend the 30 minutes talking about your ideas.\nLeave with four answers:\n\nWho will use this, and can we meet one of them?\nWhat should they be able to do that they can’t do now?\nWhat do we need from you: data, accounts, devices, permission? Who gives it?\nHow often do we talk, and how?\n\nIf you only have time for one request, ask them to show you how they do it today. When the ShelfCount team asked it, they saw that volunteers count cases, not cans, and that the storage room has no Wi-Fi. Neither was in the project description, and both changed the design.\n\n\nNotes after every meeting\nSend them the same day. It takes five minutes, and it helps you find misunderstandings before you build the wrong thing.\n\nNotes, Thursday January 21, with Maria Ortiz\nAgreed: We count cases, not single items. The Friday count is the only one that matters for this year.\nTo do: Maria sends the product list by Monday. Ben tests the camera in the storage room by Wednesday.\nOpen: Do volunteers use their own phones? Maria will ask.\nNext meeting: Thursday February 4, 10:00, by phone.\nPlease reply if we got something wrong.\n\nWhat you agreed, who does what by when, what is still open, when you meet next. You don’t need to write down the whole conversation.\n\n\nSaying something is late\nEvery project has delays, so don’t be afraid of this one. Please say it as soon as you know. In March a partner still has time to adjust, but in June there is very little anyone can do.\nSay what happened, what it means for them, and what you propose. One apology is enough.\n\nHi Maria, the Excel export won’t be ready on Friday as we said. The product list has two different codes for about a third of the items, so our export mixes them up. The app still counts correctly, and you can see the numbers on the web page.\nWe see two options. We can finish the export by February 26, if someone can tell us which code is the right one. Or we drop the export for now and work on reading handwritten labels first. We would do the export first. Which do you prefer?\n\nMaria can answer this in one line, and the team can go on.\n\n\nWhen the partner goes quiet\nWrite again after a week, with a shorter message and one question. If a second week passes, tell your instructor. We can often help, but only if we know about it. In the meantime, keep building. Write down the assumption you are making, tell the partner in one line, and go on:\n\nWe haven’t heard back about the codes, so we are using the six-digit ones for now. Changing it later takes about a day.\n\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nWrite the notes for your last partner or team meeting in the format above, in under 120 words. Send them to someone who was there. Did they agree with everything? (10 minutes)",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Working with a Partner</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/02-working-with-a-partner.html#common-pitfalls",
+    "href": "part1-starting/02-working-with-a-partner.html#common-pitfalls",
+    "title": "2  Working with a Partner",
+    "section": "2.3 Common pitfalls",
+    "text": "2.3 Common pitfalls\n\nAsking five questions in one email. You get one answer. Send the most important one.\nAgreeing to a new feature in the meeting. Say “let us look at what it would replace and tell you on Friday.”\nEveryone writes to the partner. Choose one person and copy the rest.\nSigning something you didn’t expect, such as an NDA. Ask your instructor first.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Working with a Partner</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/02-working-with-a-partner.html#check-your-understanding",
+    "href": "part1-starting/02-working-with-a-partner.html#check-your-understanding",
+    "title": "2  Working with a Partner",
+    "section": "2.4 Check your understanding",
+    "text": "2.4 Check your understanding\n\nWhy offer specific times in the first email?\nWhat four answers should you bring back from a first meeting?\nWhich three things belong in a message about a delay?\nYour partner asks for a chat feature in week 6. Write your reply.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Working with a Partner</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/03-working-as-a-team.html",
+    "href": "part1-starting/03-working-as-a-team.html",
+    "title": "3  Working as a Team",
+    "section": "",
+    "text": "3.1 Why it matters\nWhen students write about their capstone course at the end, the hardest complaints are rarely about the technology. They are about teammates: someone who did very little, someone who disappeared for weeks, someone who did everything alone and then felt angry about it.\nThese problems are normal, and most of them are easier to solve in week 3 than in week 9. This chapter is about seeing them early.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Working as a Team</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/03-working-as-a-team.html#concepts",
+    "href": "part1-starting/03-working-as-a-team.html#concepts",
+    "title": "3  Working as a Team",
+    "section": "3.2 Concepts",
+    "text": "3.2 Concepts\n\nFour things to agree on in the first meeting\nIt takes about twenty minutes. Write down the answers and put them where everyone can find them.\n\nWhere do we talk? One channel for the team. If half of the messages are in Discord and the other half in texts, people will miss things.\nHow fast do we answer? For example, within one day during the week.\nWhen do we meet? One fixed time every week, with everyone. Check it against exams and jobs now.\nWhat do we do if someone can’t finish something? Agree that saying it early is always fine.\n\nShelfCount’s agreement fits in five lines:\n\nWe use the Discord channel #shelfcount for everything. We answer within a day, except on Sundays. We meet on Tuesdays at 5:00 in the library, 45 minutes. If you can’t finish something, say it in the channel at least two days before. If someone doesn’t answer for three days, Ana calls them, and after a week we tell our instructor.\n\nThe last sentence looks strict, but nobody will feel singled out later, because everyone agreed to it when there was no problem.\n\n\nEvery part has an owner\nAn owner is the person who knows the state of that part and makes sure it moves. It doesn’t mean that they do all the work alone. For each part, choose an owner and a second person who understands it, so the project doesn’t stop if someone gets sick.\n\n\n\nPart\nOwner\nSecond person\n\n\n\n\nPhone app\nAna\nBen\n\n\nWorking without a signal, photos\nBen\nAna\n\n\nWeb page and database\nChloe\nDev\n\n\nAPI and hosting\nDev\nChloe\n\n\nCounting model and accuracy tests\nEmi\nBen\n\n\n\nOne person is also the team lead. The lead is not the boss. They write to the partner, keep the meetings short, and ask about things that are not moving. You can rotate this role if you want, but at any moment it should be clear who has it.\n\n\nRespect, inclusion and honesty\nYou didn’t choose each other, and you have different skills, schedules and ways of talking. Some people think aloud and some need time before they speak. A few simple habits help a lot:\n\nAsk the quiet person directly: “Emi, what do you think?”\nDon’t give all the writing or all the design to the same person, and don’t assume who wants what. Ask.\nSay when you don’t understand something. There is usually someone else who doesn’t either.\nBe honest about what you finished. “I didn’t have time this week” is much better than “it’s almost done.”\n\n\n\nWhen someone is missing\nFirst, look at facts and not at feelings. Open the repository. When was their last finished piece of work? If it has been two weeks, talk to them now. In one capstone team, two months went by before anyone noticed.\nTalk in private, and start with a question:\n\n“Hi Dev, I saw that the export hasn’t moved since the 8th. Is everything OK? Is there something blocking you, or should we split it differently?”\n\nVery often there is a reason: a sick parent, another course, or a bug they were embarrassed to ask about. Agree on one small thing they will finish by a date. If that doesn’t work, tell your instructor. This isn’t getting someone in trouble. We can only help while there is still time.\n\n\nWhen you disagree\nTwo good engineers will often want different things. If the decision is easy to change later, pick one and move on. If it is expensive to change, give each option a short test: “Let’s both try it for two hours, and compare on Thursday with the same ten photos.” Then write down the decision and the reason, as in Chapter 7.\nIf you still can’t agree, the owner of that part decides, and everyone supports the decision.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nWrite your team’s agreement in five lines or fewer, using the four questions above. Then each person says one thing they are good at and one thing they want to learn. Use the answers to choose owners. (20 minutes)",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Working as a Team</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/03-working-as-a-team.html#common-pitfalls",
+    "href": "part1-starting/03-working-as-a-team.html#common-pitfalls",
+    "title": "3  Working as a Team",
+    "section": "3.3 Common pitfalls",
+    "text": "3.3 Common pitfalls\n\nOne person does everything. It feels faster in week 3. By week 8 that person is tired, and nobody else understands the code.\nSplitting by layers and meeting at the end. The app, the server and the model all work alone, and nothing works together. Connect them in the first weeks.\nTalking about a teammate, and not with them.\nWaiting for the peer evaluation to say that something is wrong. Please say it when it happens.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Working as a Team</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/03-working-as-a-team.html#check-your-understanding",
+    "href": "part1-starting/03-working-as-a-team.html#check-your-understanding",
+    "title": "3  Working as a Team",
+    "section": "3.4 Check your understanding",
+    "text": "3.4 Check your understanding\n\nWhat does the owner of a part do? What don’t they have to do?\nLook at your repository. Who hasn’t finished anything in the last two weeks?\nWrite the first message you would send to that person.\nYour team disagrees about which database to use. How will you decide?",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Working as a Team</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/04-planning-in-short-cycles.html",
+    "href": "part1-starting/04-planning-in-short-cycles.html",
+    "title": "4  Planning in Short Cycles",
+    "section": "",
+    "text": "4.1 Why it matters\nAt the beginning of a project you know less about it than you ever will again. If you make a detailed plan for six months at that moment, most of it will be wrong, and you will find out late.\nThe usual answer in industry is to plan a little, build a little, show it to someone, and plan again. Scrum is the best-known way of doing this. In Scrum, the work is divided into sprints, short periods of a month or less, and each one ends with something that works (Schwaber and Sutherland 2020). For a student team, two weeks is a good length.\nYou don’t need all of Scrum. You have other courses, and nobody works on this project every day. This chapter keeps the parts that help a team like yours.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Planning in Short Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/04-planning-in-short-cycles.html#concepts",
+    "href": "part1-starting/04-planning-in-short-cycles.html#concepts",
+    "title": "4  Planning in Short Cycles",
+    "section": "4.2 Concepts",
+    "text": "4.2 Concepts\n\nThe backlog\nThe backlog is one list with everything you might do, with the most important at the top. It starts with the user stories from your PRD. Then you add the other work: set up the server, collect photos, fix a bug.\nKeep it in one tool that everyone uses. GitHub Issues with a simple board is enough. Four columns work well: Backlog, This sprint, In progress, Done. The tool matters much less than using it every week.\n\n\nPlanning a sprint\nEvery two weeks, take about 45 minutes with the whole team:\n\nChoose a goal in one sentence. “A volunteer can photograph a shelf and see a number.”\nTake stories from the top of the backlog until the sprint is full.\nSplit them into tasks that one person can finish in one or two days.\nPut a name on each task.\n\nHow do you know when it is full? Start with the hours you really have. If five people have about eight hours a week each, and a good part goes to meetings, writing and things you didn’t expect, plan for half of the total. In ShelfCount’s case that was 40 hours for two weeks. It looks like very little, but they finished what they planned, and that was much better for the team than finishing half of a long list.\n\n\nTasks you can finish\n\n\n\n\n\n\n\nToo big or unclear\nBetter\n\n\n\n\nBackend\nAPI receives a photo and saves it\n\n\nWork on the model\nRun the ready-made model on 20 of our photos and write down the errors\n\n\nTesting\nAutomated test: the same photo sent twice is counted once\n\n\nResearch databases\nDecide between two databases by Thursday, one paragraph with the reason\n\n\n\nIf a task has been in progress for a week, it was too big or someone is stuck. Both are good reasons to talk.\n\n\nWhat “done” means\n“It’s done, I just have to test it” means it isn’t done. Agree on one definition for all the tasks, and write it at the top of your board:\n\nDone means: the code is merged, another person reviewed it, the tests pass, and we saw it working in the shared version, not only on one laptop.\n\n\n\nChecking in\nA short check-in helps the team find problems early. Each person answers three questions: What did I finish? What will I do next? What is blocking me? Professional teams do this every day in 15 minutes. For you, twice a week is enough, and one of them can be in writing.\nIf someone says “I’m still working on the same thing” two times in a row, ask who can help them.\n\n\nReview and retrospective\nAt the end of the sprint, do two things that are easy to skip.\nReview. Show what works, on the real system and without slides. Invite your partner if they can come. Their questions will change your backlog, and that is the point.\nRetrospective. Take 15 minutes with only the team. What should we start doing, stop doing, and continue? Choose one change and try it in the next sprint. This is what ShelfCount’s team wrote after their second sprint:\n\nStop: starting new tasks when others are waiting for review.\nStart: reviewing within one day.\nContinue: testing in the storage room on Fridays.\n\n\n\nRisks\nA risk is something that hasn’t happened yet and could hurt the project. List the three biggest ones and, for each, do something small and early to find out if it is real:\n\n\n\n\n\n\n\n\nRisk\nHow we find out early\nIf it happens\n\n\n\n\nThe model doesn’t work with our photos\nTry 20 real photos in week 3\nAsk volunteers to confirm more counts\n\n\nThe partner’s data arrives late\nAsk for a small sample now\nStart with invented data in the same format\n\n\nNobody on the team has made a phone app\nBuild one screen in the first sprint\nUse a web page that opens on the phone\n\n\n\nDo the risky part first. It is tempting to begin with the login page because you know how to do it, but the login page was never the risk.\n\n\nWhen the plan changes\nYour partner will ask for new things, and some of them will be good ideas. You have a fixed number of weeks, so when something comes in, something else has to go out:\n\n“We can add the low-stock alert. It takes about as long as the export to Excel, so we would do the alert first and the export only if there is time. Is that OK with you?”\n\nDecide also when to stop adding features. Leave at least the last three weeks for testing, fixing and preparing the presentation. Teams that skip this step usually spend the night before the Expo fixing bugs.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nWrite the goal of your next sprint in one sentence. List the tasks, each with a name and small enough for two days. Add up the hours and compare them with half of the hours your team really has. What will you take out? (20 minutes)",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Planning in Short Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/04-planning-in-short-cycles.html#common-pitfalls",
+    "href": "part1-starting/04-planning-in-short-cycles.html#common-pitfalls",
+    "title": "4  Planning in Short Cycles",
+    "section": "4.3 Common pitfalls",
+    "text": "4.3 Common pitfalls\n\nTasks without a name. Everyone thinks that someone else is doing it.\nEverything is 90% done. Finish one thing before you start the next.\nA beautiful board that nobody updates. Use fewer columns and look at it together every week.\nFollowing the method more than the project. If a meeting doesn’t help you, change it.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Planning in Short Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/04-planning-in-short-cycles.html#check-your-understanding",
+    "href": "part1-starting/04-planning-in-short-cycles.html#check-your-understanding",
+    "title": "4  Planning in Short Cycles",
+    "section": "4.4 Check your understanding",
+    "text": "4.4 Check your understanding\n\nWhy should you not plan the whole project in detail in week 1?\nRewrite “work on the frontend” as three tasks you could finish.\nWhat is your team’s definition of done?\nWhat is the biggest risk in your project, and how could you test it this week?",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Planning in Short Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "part1-starting/04-planning-in-short-cycles.html#further-reading",
+    "href": "part1-starting/04-planning-in-short-cycles.html#further-reading",
+    "title": "4  Planning in Short Cycles",
+    "section": "4.5 Further reading",
+    "text": "4.5 Further reading\n\nK. Schwaber and J. Sutherland, The Scrum Guide (Schwaber and Sutherland 2020). It is short, and it is the official description.\nH. Kniberg, Scrum and XP from the Trenches (Kniberg 2015). How a real team did it, with photos of their boards.\n\n\n\n\n\nKniberg, Henrik. 2015. Scrum and XP from the Trenches. 2nd ed. C4Media. https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2/.\n\n\nSchwaber, Ken, and Jeff Sutherland. 2020. “The Scrum Guide.” https://scrumguides.org/scrum-guide.html.",
+    "crumbs": [
+      "Part I — Starting the Project",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Planning in Short Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/05-vision-page.html",
+    "href": "part2-prd/05-vision-page.html",
+    "title": "5  The Vision Page",
+    "section": "",
+    "text": "5.1 Why it matters\nAsk each person on a new team, separately, to write one sentence about what they are building. The answers are often quite different. One person is building an inventory system, another one a computer vision model, and another one a phone app. They may have been meeting for two weeks without noticing.\nThe vision page helps you find this out early. It is one page that the whole team agrees on. It is the first page of the PRD, the product requirements document, which says what you will build, for whom and why. It is also the page your partner will read.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The Vision Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/05-vision-page.html#concepts",
+    "href": "part2-prd/05-vision-page.html#concepts",
+    "title": "5  The Vision Page",
+    "section": "5.2 Concepts",
+    "text": "5.2 Concepts\n\nFive questions, one page\n\n\n\n\n\n\n\nQuestion\nShelfCount’s answer\n\n\n\n\nWho has the problem?\nVolunteers who count stock at a food bank every Friday\n\n\nWhat do they do today, and what does it cost?\nFour people count by hand for three hours\n\n\nWhat will you build?\nA phone app that photographs a shelf, counts the cases and updates the total\n\n\nHow will you know it worked?\nBy June, one volunteer finishes the Friday count in 45 minutes\n\n\nWhat will you not do?\nExpiry dates, ordering, and anything outside the storage room\n\n\n\nAnswer them in order, in full sentences, and you have a first draft.\n\n\nProblem first\nThis is the hardest part for many of us, because we like to build things and we already have a solution in mind. Compare these two:\n\nWeak: “Food banks lack a modern AI-powered inventory platform.”\n\nThis one describes a solution. It doesn’t tell us who has a problem, or what happens to them because of it.\n\nBetter: “Every Friday, four volunteers count about 400 shelves by hand. It takes them three hours, and they make enough mistakes that the manager orders extra to be safe.”\n\nNow the reader can picture the problem, and could even think of another way to solve it. That is a good sign. If your problem statement only works with the solution you have in mind, please try again.\n\n\nA goal you could miss\nWith a goal like “improve efficiency” you will never know if you got there. A useful goal has a number, a unit and a date:\n\nBy June, one volunteer finishes the Friday count in 45 minutes or less, with no more mistakes than today.\n\nTo write this, the team had to find out how long the count takes today. In June, anyone with a watch can check it. You may not reach your goal, and that is fine. If you know by how much you missed it and why, you still have a good result to explain.\n\n\nWhat you will not do\nTeams often skip this part, and I think it is one of the most useful. It is much easier to agree now on what you won’t do than to discuss it in April, when you are short of time.\nWrite down things that someone could reasonably expect from you, and say why you are leaving them out. For example: “We will not read expiry dates, because they are printed in too many places and the food bank checks them by hand anyway.”\n\n\nA finished example\n\nShelfCount: counting food bank stock with a phone\nEvery Friday, volunteers at the Eastside Food Bank count what is on about 400 shelves. Four people do it by hand, and it takes them three hours. Counts are often wrong, so Maria Ortiz, who runs the storage room, orders extra to be safe, and some of it is thrown away.\nWe are building a phone app for those volunteers. They take a photo of a shelf, the app counts the cases, and the total updates. If the count is wrong, they fix it by hand.\nBy June, one volunteer should finish the Friday count in 45 minutes or less, with no more mistakes than today. We will time real Friday counts to find out.\nWe will not read expiry dates, place orders, or count anything outside the storage room.\n\nIt is about 120 words. There is no mention of React Native, neural networks or the cloud. Those go in the architecture section, for the readers who need them.\n\n\nTest it on a stranger\nGive the page to someone who doesn’t know the project. Take it back after a minute and ask: who is it for, and what are they building? Try not to help them or explain anything. If they get it wrong, that is useful to know, and you can fix the page.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nEach person on the team writes one sentence, alone: “We are building ___ for ___ so that ___.” Read them aloud. Where they differ, you have found the first thing to discuss. (10 minutes)",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The Vision Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/05-vision-page.html#common-pitfalls",
+    "href": "part2-prd/05-vision-page.html#common-pitfalls",
+    "title": "5  The Vision Page",
+    "section": "5.3 Common pitfalls",
+    "text": "5.3 Common pitfalls\n\nToo many users. If your list says “volunteers, managers, donors and the general public,” choose the most important one and start there.\nA sales pitch. Your partner already agreed. They want to know that you understood.\nMade-up numbers. If you don’t know how long it takes today, go and time it, or say you don’t know yet.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The Vision Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/05-vision-page.html#check-your-understanding",
+    "href": "part2-prd/05-vision-page.html#check-your-understanding",
+    "title": "5  The Vision Page",
+    "section": "5.4 Check your understanding",
+    "text": "5.4 Check your understanding\n\nWhat is wrong with “users lack a mobile app for tracking inventory” as a problem statement?\nWhat three things does a checkable goal have?\nWrite two things your project will not do, with the reason for each.\nWhy does the vision page leave out the technology?",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The Vision Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/06-requirements.html",
+    "href": "part2-prd/06-requirements.html",
+    "title": "6  Requirements Someone Can Test",
+    "section": "",
+    "text": "6.1 Why it matters\nThe partner said, “It should be fast and easy to use.” The team wrote that down as requirement number one. In March, the app takes a minute per shelf. The team thinks that is fast, because it used to be three. Maria thinks it is slow. They can’t agree, because nobody wrote down what “fast” means.\nA good requirement prevents this conversation. Anyone can read it, look at the app, and say if it is done.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Requirements Someone Can Test</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/06-requirements.html#concepts",
+    "href": "part2-prd/06-requirements.html#concepts",
+    "title": "6  Requirements Someone Can Test",
+    "section": "6.2 Concepts",
+    "text": "6.2 Concepts\n\nUser stories\nA user story is one thing one kind of user can do, and why:\n\nAs a [user], I can [do something], so that [reason].\n\n\nAs a volunteer, I can photograph a shelf and see the updated count, so that I don’t have to write it down.\n\nPlease don’t skip the reason. It helps you find a simpler way to give people what they need, and sometimes it shows you that nobody needs the story.\nGood stories are small, can be built mostly in any order, and can be tested. Wake’s checklist for this is INVEST: independent, negotiable, valuable, estimable, small and testable (Wake 2003). If a story takes more than a week or two, split it.\n\n\nDone when\nA story tells you what to build. Acceptance criteria tell you when to stop. The simplest way is a short list that begins with “Done when”:\n\nDone when:\n\nA shelf of 20 cases is counted in under 30 seconds, from opening the camera to seeing the number.\nA wrong count can be corrected by hand in two taps.\nIf there is no signal, the photo is kept and sent later.\n\n\nFor behavior with several steps, Given, When, Then works well (North, n.d.):\n\nGiven a volunteer has no signal, when they photograph a shelf, then the app says the photo is saved, and the count appears once the phone is connected again.\n\nAsk of each line: could someone who isn’t on the team check this, yes or no? Write the test for your top five stories at the same time, in a sentence. If you can’t say how you would test it, you haven’t finished the requirement.\n\n\nFinding ambiguity\nEveryday language hides choices. Look for these:\n\n\n\n\n\n\n\nThe requirement says\nIt could mean\n\n\n\n\n“Volunteers can type or photograph a count.”\nEither one? Both for the same shelf? Which one wins?\n\n\n“Show recent counts.”\nToday’s? The last ten? Since the last login?\n\n\n“Send an alert when stock is low.”\nTo whom, how, and how low?\n\n\n“The manager can edit and delete counts.”\nAlso other people’s? Can it be undone?\n\n\n\nIt is hard to see these in your own writing, because you know what you meant. Ask someone from another team to read your requirements and tell you what they understood.\n\n\nLimits that aren’t features\nSome requirements describe the conditions, not the behavior. They are easy to forget and expensive to add later. Go through this list once and keep the ones that matter:\n\nSpeed: how long can someone wait?\nDevices and places: old phones, no signal, gloves, poor light?\nPrivacy: will you store names, faces or anything about people?\nCost: who pays for the servers after June?\nAccessibility: can someone use it with a screen reader, or without seeing color?\n\nFor ShelfCount, two of these decided the design: the storage room has no Wi-Fi, and the volunteers use phones that are five years old.\n\n\nPut them in order\nYou will probably run out of time before you run out of ideas, so the order matters. Order the stories so that if you stop after any one of them, you have the most useful product you could have built by then.\nThe first story should go through the whole system, even if it does very little. For ShelfCount that is one shelf, one photo and one number on the screen. You will learn much more from this than from a perfect login page.\n\n\nA worked example\nAt the first meeting, Maria said: “I just want to know what we have without bothering people all Friday. And please don’t lose the counts like the last spreadsheet did.”\nThe team got three stories and one limit from those two sentences:\n\nAs a volunteer, I can photograph a shelf and see the updated count, so that I don’t have to write it down.\nAs the manager, I can see the current total for each product, so that I can order without asking anyone.\nAs the manager, I can see who changed a count and when, so that a mistake can be traced and fixed.\nLimit: No count is lost if a phone dies or has no signal.\n\nNotice that “don’t lose the counts” became both a feature and a limit. Partners often mention important things like this very quickly, so take notes, and ask when you are not sure.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nTake your most important story. Give it to another team without explaining it, and ask them to write how they would test it. Compare that with what you had in mind. (15 minutes)",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Requirements Someone Can Test</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/06-requirements.html#common-pitfalls",
+    "href": "part2-prd/06-requirements.html#common-pitfalls",
+    "title": "6  Requirements Someone Can Test",
+    "section": "6.3 Common pitfalls",
+    "text": "6.3 Common pitfalls\n\nStories about your code. “As a developer, I want a database” is a task, not a story.\nThe user is always “the user.” Name the kind of person.\nForty stories. Ten good stories in the right order are enough to start.\nNever changing them. When you learn something, edit the list and say what changed.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Requirements Someone Can Test</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/06-requirements.html#check-your-understanding",
+    "href": "part2-prd/06-requirements.html#check-your-understanding",
+    "title": "6  Requirements Someone Can Test",
+    "section": "6.4 Check your understanding",
+    "text": "6.4 Check your understanding\n\nRewrite “the app should be easy to use” so that someone could test it.\nWhat does the “so that” part of a story give you?\nFind two ambiguities in: “Users can share their results with their team.”\nWhich limits matter for your project? What would happen if you found out in week 9?",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Requirements Someone Can Test</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/06-requirements.html#further-reading",
+    "href": "part2-prd/06-requirements.html#further-reading",
+    "title": "6  Requirements Someone Can Test",
+    "section": "6.5 Further reading",
+    "text": "6.5 Further reading\n\nB. Wake, INVEST in Good Stories, and SMART Tasks (Wake 2003).\nD. North, What’s in a Story? (North, n.d.).\nH. Kniberg, Scrum and XP from the Trenches, on how a real team turned stories into a plan (Kniberg 2015).\n\n\n\n\n\nKniberg, Henrik. 2015. Scrum and XP from the Trenches. 2nd ed. C4Media. https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2/.\n\n\nNorth, Dan. n.d. “What’s in a Story?” https://dannorth.net/whats-in-a-story/.\n\n\nWake, Bill. 2003. “INVEST in Good Stories, and SMART Tasks.” https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Requirements Someone Can Test</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/07-architecture.html",
+    "href": "part2-prd/07-architecture.html",
+    "title": "7  Architecture on One Page",
+    "section": "",
+    "text": "7.1 Why it matters\nHere is a common architecture diagram: a box called Frontend, a box called Backend, a cylinder called Database, and three logos in a row. It could describe almost any web application, so it doesn’t tell the reader much about yours.\nA useful diagram answers the questions a new teammate asks on the first day. What are the parts? What moves between them? Where does it break? It should fit on one page, and you should be able to explain it in one paragraph.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Architecture on One Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/07-architecture.html#concepts",
+    "href": "part2-prd/07-architecture.html#concepts",
+    "title": "7  Architecture on One Page",
+    "section": "7.2 Concepts",
+    "text": "7.2 Concepts\n\nBoxes run, arrows carry\nTwo rules fix most diagrams:\n\nA box is something that runs or stores: an app, a service, a worker, a database. React is not a box. The web page you wrote with React is.\nAn arrow is data that moves, and it has a label saying what. Without a label, the reader has to guess.\n\nFigure 7.1 follows both. Notice that you can tell what happens when a volunteer takes a photo, and what is still possible without a signal.\n\n\n\n\n\n\nFigure 7.1: ShelfCount’s architecture. Every box runs or stores something, and every arrow says what moves.\n\n\n\nDraw the system you have. If a part isn’t built yet, you can show it with a dashed outline.\n\n\nFollow one request\nNext to the diagram, write one paragraph that follows the most important action from beginning to end:\n\nA volunteer photographs a shelf. The app keeps the photo on the phone until the API confirms that it arrived, so nothing is lost without a signal. The API stores the photo and puts a job in the queue. The counting worker takes the job, counts the cases and sends back a number and how sure it is. The API saves the count and the phone shows it. If the worker isn’t sure, the app asks the volunteer to check.\n\nI recommend writing this paragraph even if nobody asks for it. If you get stuck in the middle, you have probably found a problem in the design, and it is much easier to fix it now.\n\n\nWrite down decisions\nIn April someone will ask why the counting doesn’t run on the phone, and by then it is hard to remember. A decision record helps with this. It is a few lines you write when you decide: the situation, the choice, and what it costs you (Nygard 2011).\n\nDecision: count on the server, not on the phone (February 3)\nSituation. The volunteers’ phones are about five years old. Our model took 14 seconds per photo on one of them, and we need the whole shelf under 30.\nChoice. The phone sends the photo and a server counts. We also considered a smaller model on the phone, which was fast enough but got one count in three wrong.\nCost. We need a server someone pays for, and counts wait until there is a signal. We accept the wait, because the manager only needs totals at the end of the day.\n\nPlease don’t skip the cost. Every choice has one, so if you can’t find it, look again or ask your mentor. Write down the option you rejected too, so the team doesn’t have to discuss it again every month.\nYou don’t need many. Record the ones that would be expensive to change: where data lives, what runs where, what you buy and what you build.\n\n\nSay how you will test it\nEnd with a line for each of your most important requirements:\n\n\n\n\n\n\n\nRequirement\nHow we will test it\n\n\n\n\nA 20-case shelf in under 30 seconds\nTime 30 real scans in the storage room, report the median\n\n\nCounts are right\nRun every new model on the same 240 photos, counted by hand\n\n\nNo count lost without a signal\nAirplane mode, five photos, restart the phone, reconnect\n\n\nWrong counts can be corrected\nAutomated test, plus watch two volunteers do it\n\n\n\nIt takes about ten minutes to write this table, and it helps you plan. For example, the team found out that they needed 240 photos counted by hand, which takes several Fridays.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nGive your diagram to another team and say nothing. Ask them to explain your system back to you. Write down every point where they hesitate or get it wrong, and fix the diagram there. (15 minutes)",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Architecture on One Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/07-architecture.html#design-trade-offs",
+    "href": "part2-prd/07-architecture.html#design-trade-offs",
+    "title": "7  Architecture on One Page",
+    "section": "7.3 Design trade-offs",
+    "text": "7.3 Design trade-offs\n\n\n\n\n\n\n\n\nKind of diagram\nUse it when\nSkip it when\n\n\n\n\nSystem diagram, as above\nAlways. Start here\n\n\n\nSequence diagram\nThe order of messages is the hard part, such as login or payments\nOne request goes straight through\n\n\nData model\nRelations between data are complicated\nYou have four tables\n\n\nScreen flow\nYou are discussing the design with users\nThe reader is a developer\n\n\n\nI prefer one diagram that is up to date over five that are not.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Architecture on One Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/07-architecture.html#common-pitfalls",
+    "href": "part2-prd/07-architecture.html#common-pitfalls",
+    "title": "7  Architecture on One Page",
+    "section": "7.4 Common pitfalls",
+    "text": "7.4 Common pitfalls\n\nLogos in place of names. Write what each part does in your system.\nOne box called “AI.” Say what goes in and what comes out.\nA diagram from a generator that nobody checked. Make sure that every part in it exists in your project.\nText too small to read. If it doesn’t fit on a page, show less.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Architecture on One Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/07-architecture.html#check-your-understanding",
+    "href": "part2-prd/07-architecture.html#check-your-understanding",
+    "title": "7  Architecture on One Page",
+    "section": "7.5 Check your understanding",
+    "text": "7.5 Check your understanding\n\nWhat should every arrow in the diagram have?\nWrite the “cost” line for one decision your team already made.\nFollow your most important user action through your diagram. Where did you hesitate?\nWhich of your requirements would be hardest to test? What do you need to prepare now?",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Architecture on One Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/07-architecture.html#further-reading",
+    "href": "part2-prd/07-architecture.html#further-reading",
+    "title": "7  Architecture on One Page",
+    "section": "7.6 Further reading",
+    "text": "7.6 Further reading\n\nM. Nygard, Documenting Architecture Decisions (Nygard 2011). Two pages, and itself written as a decision record.\n\n\n\n\n\nNygard, Michael. 2011. “Documenting Architecture Decisions.” https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Architecture on One Page</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/08-reviewing.html",
+    "href": "part2-prd/08-reviewing.html",
+    "title": "8  Reviewing Each Other’s Work",
+    "section": "",
+    "text": "8.1 Why it matters\n“Looks good!” “Nice work!” “Maybe add more detail?” We have all written comments like these. They are kind, but the author doesn’t know what to do with them.\nYou can’t review your own writing well, because you know what you meant. Your classmates only have what is on the page, so they can see problems that you can’t. You will also do this for the rest of your career, in every pull request you review, so it is worth learning to do it well.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Reviewing Each Other's Work</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/08-reviewing.html#concepts",
+    "href": "part2-prd/08-reviewing.html#concepts",
+    "title": "8  Reviewing Each Other’s Work",
+    "section": "8.2 Concepts",
+    "text": "8.2 Concepts\n\nWhere, what, and one suggestion\nA useful comment says where you are, what happened when you read it and why it is a problem, and one thing to try.\n\n\n\n\n\n\n\nComment\nBetter\n\n\n\n\n“Confusing.”\n“In the diagram, I can’t tell what starts the counting worker. Is it the API or a timer? A label on that arrow would fix it.”\n\n\n“Too long.”\n“The vision page has two paragraphs on the history of food banks. I lost track of what you are building. Could it start at the third paragraph?”\n\n\n“Good job!”\n“The ‘will not do’ list answered my first two questions. Keep it.”\n\n\n“Add more detail.”\n“Story 4 says ‘handle errors.’ Which ones? I would name the two most likely.”\n\n\n\nThe third row is a positive comment, and it follows the same idea. Please write some of these too. Authors need to know what works, so they keep it.\n\n\nReport what happened, before you judge\nTell the author what happened to you as a reader. “I read this twice and I still don’t know who the user is” is very useful to them. “This is badly written” is not, and it makes people defensive.\n\n\nBig things first\nRead the whole document once before you comment. Then go in this order:\n\nDo I understand what this is and who it is for? If not, tell them that first.\nIs something missing or wrong? A requirement nobody could test, a diagram that contradicts the text.\nIs it clear? Sentences I had to read twice.\nSmall things. Spelling and format. One comment for all of them is enough.\n\nIf you only have time for three comments, take them from the first two groups.\n\n\nReceiving comments\nWhen someone comments on your work:\n\nDon’t explain. It is a natural reaction, but the next reader won’t have you there. Write the explanation into the document instead.\nLook for the problem behind the suggestion. A reviewer who says “add a glossary” may be telling you that you use three names for the same thing.\nYou don’t have to accept everything. You do have to decide. For each comment: fix it, or write one line saying why not.\nWhen several people trip in the same place, change it, even if you think it is clear.\n\n\n\nA worked example\nAnother team reviewed the first ShelfCount PRD. Here is one comment, and what happened with it:\n\nComment. Requirement 2 says “counts must be accurate.” I don’t know how you would show that in March. Compared with what? Maybe use a set of photos you counted by hand?\nReply. You’re right, we had no way to check. Changed to: “On 240 photos counted by hand, the app gets at least 90% exactly right.” Ben is collecting the photos on Fridays, starting this week.\n\nThis comment took the reviewer two minutes, and it gave the team a clear number and a way to test it.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nSwap PRDs with another team. Read all of it first. Then write exactly three comments, each with a place, a problem and a suggestion. At least one should be about something that works. (20 minutes)",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Reviewing Each Other's Work</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/08-reviewing.html#common-pitfalls",
+    "href": "part2-prd/08-reviewing.html#common-pitfalls",
+    "title": "8  Reviewing Each Other’s Work",
+    "section": "8.3 Common pitfalls",
+    "text": "8.3 Common pitfalls\n\nRewriting the document for the author. Show the problem and suggest one change.\nBeing too polite. If you see a problem, please say it while your classmates can still fix it.\nPasting the document into an AI tool and sending what comes back. The author can do that too. What they need from you is a real reader.\nLeaving comments unanswered. Reviewers stop trying.",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Reviewing Each Other's Work</span>"
+    ]
+  },
+  {
+    "objectID": "part2-prd/08-reviewing.html#check-your-understanding",
+    "href": "part2-prd/08-reviewing.html#check-your-understanding",
+    "title": "8  Reviewing Each Other’s Work",
+    "section": "8.4 Check your understanding",
+    "text": "8.4 Check your understanding\n\nWhat are the parts of a useful comment?\nRewrite “the architecture section needs work” as a useful comment.\nWhy read the whole document before you comment?\nA reviewer suggests something you disagree with. What do you do?",
+    "crumbs": [
+      "Part II — Deciding What to Build",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Reviewing Each Other's Work</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/09-designing-parts.html",
+    "href": "part3-building/09-designing-parts.html",
+    "title": "9  Designing Parts That Fit Together",
+    "section": "",
+    "text": "9.1 Why it matters\nIn the first month, Ana is building the phone app and Dev is building the API. Ana can’t test her part until the API is ready, so she waits. Dev finishes, and they find out that the app sends the photo and the shelf number separately, while the API expects them together. They lose a week.\nNobody did anything wrong. They just started coding before they agreed on how the two parts would talk to each other. Good design is what lets five people work at the same time.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Designing Parts That Fit Together</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/09-designing-parts.html#concepts",
+    "href": "part3-building/09-designing-parts.html#concepts",
+    "title": "9  Designing Parts That Fit Together",
+    "section": "9.2 Concepts",
+    "text": "9.2 Concepts\n\nModules\nA module is a part of the system with one clear job: a class, a file, a service. You use it through its interface, which is the small part that the others can see. How it works inside is its own business.\nThere are two words that you will hear in every design discussion:\n\nCoupling is how much one module depends on the others. You want it low, so you can change one without breaking the rest.\nCohesion is how well the things inside a module belong together. You want it high. If you need the word “and” three times to describe a module, it is probably several modules.\n\n\n\nHide what is likely to change\nHow do you decide where to cut? Many teams follow the steps of the program: first read, then process, then save. In 1972, David Parnas proposed a different idea that still works very well: look for the decisions that are difficult or likely to change, and hide each one inside a module (Parnas 1972).\nFor ShelfCount, what could change?\n\n\n\n\n\n\n\n\nIt could change\nSo we hide it in\nWhat the others see\n\n\n\n\nWhich model counts the cases\ncounter\ncount(photo) returns a number and how sure it is\n\n\nWhere the photos are stored\nphoto_store\nsave(photo), load(id)\n\n\nHow photos wait without a signal\noutbox, in the app\nadd(photo), pending()\n\n\n\nEmi changed the model three times during the project. Nobody else had to change a line, because count(photo) stayed the same.\n\n\nAgree on the interface first\nBefore two people start on two parts that talk to each other, sit together for half an hour and write down the exact messages. For an API, an example is enough:\nPOST /counts\n{\n  \"photo_id\": \"b7c1-0042\",\n  \"shelf\": \"A-14\",\n  \"taken_at\": \"2027-02-05T10:12:00-08:00\"\n}\n\n201 Created\n{ \"photo_id\": \"b7c1-0042\", \"cases\": 34, \"confidence\": 0.91, \"needs_check\": false }\n\n409 Conflict          (this photo_id was already counted; nothing changes)\n422 Unprocessable     (unknown shelf)\nDon’t forget the errors. Most of the surprises are there.\nNow Dev can write a first version of the API that always answers 34, in ten minutes. Ana builds the app against it from the first day, and Dev replaces the fake answer with the real one when it is ready. Put this file in the repository, and if someone needs to change it, both people should review the change.\n\n\nStart from the data\nIf you get the data right, the code is usually simple. Draw your main tables or objects before you write functions. For each one, ask what identifies it, what can never be empty, and what happens to the history.\nShelfCount first had one number for each product, and each new count replaced the old one. Then they remembered requirement 6: the manager wants to see who changed a count and when. So they changed the design:\nproduct (id, name, code)\nshelf   (id, name, product_id)\ncount   (id, shelf_id, cases, source, person_id, photo_id, created_at)\n        source is \"photo\" or \"corrected by hand\"\n        rows are added, never changed\nThe current total is the last count of each shelf. The history comes for free. It took them one hour on a whiteboard, and it would have taken a week in April.\n\n\nHow much design is enough?\nDesign the parts that are expensive to change: the data, the interfaces between people, and anything that a partner will depend on. For the inside of one module, start with the simplest code that works. You can improve it later, and nobody else will notice.\nBefore you add something for the future, ask if a requirement needs it. Your project doesn’t need microservices because a large company uses them.\n\n\nUsing what already exists\nMost of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your partner use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (Chapter 7).\nIf an AI assistant suggests a design or a library, check it in the same way, and make sure it exists. You will have to explain it to your mentor, and to live with it until June.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nChoose two parts of your system that different people are building. Write one example of the message between them, with a success and two errors. Do both people agree on every field? (15 minutes)",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Designing Parts That Fit Together</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/09-designing-parts.html#common-pitfalls",
+    "href": "part3-building/09-designing-parts.html#common-pitfalls",
+    "title": "9  Designing Parts That Fit Together",
+    "section": "9.3 Common pitfalls",
+    "text": "9.3 Common pitfalls\n\nA file called utils with 900 lines. Its job is “everything else.”\nTwo modules that write to the same table. Choose one owner for each table.\nCopying the design of a tutorial that solves a different problem.\nDesigning for a million users when you have eleven volunteers.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Designing Parts That Fit Together</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/09-designing-parts.html#check-your-understanding",
+    "href": "part3-building/09-designing-parts.html#check-your-understanding",
+    "title": "9  Designing Parts That Fit Together",
+    "section": "9.4 Check your understanding",
+    "text": "9.4 Check your understanding\n\nName one decision in your project that is likely to change. Where is it hidden?\nDescribe one of your modules in a sentence. Did you need the word “and”?\nWhat happens in your system if the same request arrives twice?\nWhich part of your data would be the most difficult to change in two months?",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Designing Parts That Fit Together</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/09-designing-parts.html#further-reading",
+    "href": "part3-building/09-designing-parts.html#further-reading",
+    "title": "9  Designing Parts That Fit Together",
+    "section": "9.5 Further reading",
+    "text": "9.5 Further reading\n\nD. L. Parnas, On the Criteria to Be Used in Decomposing Systems into Modules (Parnas 1972). It is old, short and still worth reading.\n\n\n\n\n\nParnas, David L. 1972. “On the Criteria to Be Used in Decomposing Systems into Modules.” Communications of the ACM 15 (12): 1053–58. https://doi.org/10.1145/361598.361623.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Designing Parts That Fit Together</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/10-git-and-code-review.html",
+    "href": "part3-building/10-git-and-code-review.html",
+    "title": "10  Git and Code Review",
+    "section": "",
+    "text": "10.1 Why it matters\nYou probably know Git already, at least for your own code. In a team, Git does something else for you: it keeps a version that always works, and it makes sure that at least two people have seen every change.\nIt is also the record of who did what. Your instructor will look at it, and maybe a recruiter too.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Git and Code Review</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/10-git-and-code-review.html#concepts",
+    "href": "part3-building/10-git-and-code-review.html#concepts",
+    "title": "10  Git and Code Review",
+    "section": "10.2 Concepts",
+    "text": "10.2 Concepts\n\nOne workflow\nThere are many Git workflows, and teams can spend a long time discussing them. For a team of five I recommend the simplest one, usually called GitHub flow (GitHub, n.d.):\n\nmain always works. Nobody pushes to it directly.\nFor each task, create a branch from main.\nCommit your changes, and push the branch.\nOpen a pull request and ask one person to review it.\nWhen it is approved and the checks pass, merge it and delete the branch.\n\ngit switch main && git pull\ngit switch -c keep-photos-after-restart\n# ...work, with small commits...\ngit push -u origin keep-photos-after-restart\nA branch should live for one to three days. After two weeks it will be very different from main, and merging it will be painful. If the feature isn’t finished, merge the part that works and hide the button.\nOn the first day, protect main in the repository settings, so that a review is required. Then nobody has to remember the rule.\n\n\nSmall pull requests\nGoogle’s advice to its engineers is that about 100 lines is usually a reasonable size for a change, and 1,000 lines is usually too large (Google, n.d.). The reason is simple. A person can review 100 lines carefully. With 1,000 lines, they will look at the first file and write “LGTM.”\nA good description answers what, why, and how to check it:\n\nKeep unsent photos after the phone restarts\nPhotos were kept in memory, so they were lost if the phone restarted without a signal. Now they are saved in the app’s database until the server confirms them.\nTo check: turn on airplane mode, take a photo, restart the phone, open the app. The photo should say “waiting.”\nCloses #41. Not included: a limit on how many photos can wait (#47).\n\n\n\nReviewing code\nThe advice in Chapter 8 works for code too: say where, say what and why, and suggest one thing. When you review, look for the following, in this order:\n\nDoes it do what the description says? Get the branch and try it, at least for anything a user can see.\nWhat happens when something goes wrong? No signal, an empty list, the same request twice.\nWill I understand this in two months? Names, a function that is too long, a missing comment about why.\nIs there a test for the part that could break?\n\nLet a tool take care of spaces and quotes. Don’t spend a human review on them.\n\n\n\n\n\n\n\nComment\nBetter\n\n\n\n\n“This is wrong.”\n“If photos is empty, line 32 fails. Can we return early?”\n\n\n“Why did you do it like this?”\n“I expected this to use outbox.add. Is there a reason to write directly to the table?”\n\n\n“LGTM”\n“I tried it with airplane mode and a restart, and it works. I like the name pending.”\n\n\n\nPlease review within one day. A teammate who waits three days for a review will start something else, and then you will have five things open and none finished.\n\n\nConflicts\nA merge conflict only means that two people changed the same lines. Don’t guess which version is right. Call the other person, look at it together, and run the tests after you fix it. If you have conflicts every week, your branches live too long, or two people own the same file.\n\n\nLet the computer check\nContinuous integration (CI) runs your checks every time someone opens a pull request. GitHub Actions can do it with a small file:\n# .github/workflows/checks.yml\nname: checks\non: [pull_request]\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.11\"\n      - run: pip install -r requirements.txt\n      - run: ruff check .\n      - run: pytest\nSet this up in the first two weeks, even if you only have one test. It is easy to add tests later, and difficult to add the habit.\n\n\nCode from AI assistants\nMany of you will write part of your code with an AI assistant. The rule is the same as for any other code: the person who opens the pull request has read it, has run it, and can explain every line. “The AI wrote it” is not an answer in a review, and it won’t be one in an interview either.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nLook at the last three pull requests of your team. How many lines did each one have? Does the description say how to check it? What did the reviewer write? Choose one thing to improve this week. (10 minutes)",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Git and Code Review</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/10-git-and-code-review.html#common-pitfalls",
+    "href": "part3-building/10-git-and-code-review.html#common-pitfalls",
+    "title": "10  Git and Code Review",
+    "section": "10.3 Common pitfalls",
+    "text": "10.3 Common pitfalls\n\nApproving without opening the code, because the author is your friend or the deadline is tonight.\nOne huge pull request in the last week, called “final changes.”\nWorking under a teammate’s account, or never setting your name in Git. Then nobody can see your work. Check it with git config user.email.\nCommitting keys or passwords. See Chapter 16 for what to do.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Git and Code Review</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/10-git-and-code-review.html#check-your-understanding",
+    "href": "part3-building/10-git-and-code-review.html#check-your-understanding",
+    "title": "10  Git and Code Review",
+    "section": "10.4 Check your understanding",
+    "text": "10.4 Check your understanding\n\nWhy should a branch live only a few days?\nWrite the “to check” part for the last change you made.\nRewrite “LGTM” as a useful comment on a real pull request.\nWhat does your CI check today? What should it check?",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Git and Code Review</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/10-git-and-code-review.html#further-reading",
+    "href": "part3-building/10-git-and-code-review.html#further-reading",
+    "title": "10  Git and Code Review",
+    "section": "10.5 Further reading",
+    "text": "10.5 Further reading\n\nGitHub Docs, GitHub Flow (GitHub, n.d.).\nGoogle Engineering Practices, Small CLs (Google, n.d.).\n\n\n\n\n\nGitHub. n.d. “GitHub Flow.” https://docs.github.com/en/get-started/using-github/github-flow.\n\n\nGoogle. n.d. “Small CLs.” Google Engineering Practices Documentation. https://google.github.io/eng-practices/review/developer/small-cls.html.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Git and Code Review</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/11-testing.html",
+    "href": "part3-building/11-testing.html",
+    "title": "11  Testing What Matters",
+    "section": "",
+    "text": "11.1 Why it matters\nEvery team tests. The question is when, and who is watching. If you don’t look for the problems, your partner will find them, or they will appear during the demo.\nYou won’t have time to test everything, and you don’t need to. Think about what would hurt the most if it failed, and begin there.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Testing What Matters</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/11-testing.html#concepts",
+    "href": "part3-building/11-testing.html#concepts",
+    "title": "11  Testing What Matters",
+    "section": "11.2 Concepts",
+    "text": "11.2 Concepts\n\nStart from your requirements\nIn your PRD you wrote how you will test the most important requirements (Chapter 7). That is your test plan. For each one, ask two questions: how likely is it to break, and how bad would it be?\nFor ShelfCount, a wrong color on a button is annoying. A lost count means that the manager orders the wrong food and stops trusting the app. So the team wrote most of their tests around the counts, and almost none around the buttons.\n\n\nThree levels\n\n\n\n\n\n\n\n\n\nLevel\nWhat it checks\nSpeed\nHow many\n\n\n\n\nUnit\nOne function or class, alone\nVery fast\nMany\n\n\nIntegration\nTwo or more parts together, with a real database or queue\nSeconds\nSome\n\n\nEnd to end\nThe whole path, as a user would do it\nSlow, and breaks easily\nA few, for the main path\n\n\n\nUnit tests alone are not enough. In many student projects every part works, and the problem is between the parts. If you only have time for one automated test this week, write one that goes from the photo to the total on the web page.\n\n\nA unit test\nA good test has a name that says what should happen, and three parts: prepare, do, check.\ndef test_same_photo_sent_twice_is_counted_once():\n    store = CountStore()                                # prepare\n    store.add(photo_id=\"p1\", shelf=\"A-14\", cases=34)\n\n    store.add(photo_id=\"p1\", shelf=\"A-14\", cases=34)    # do\n\n    assert store.total(\"A-14\") == 34                    # check\n    assert len(store.history(\"A-14\")) == 1\nWhen this test fails, its name already tells you what is broken.\n\n\nWriting the test first\nIn test-driven development (TDD) you write the test before the code (Beck 2002):\n\nWrite a small test and see it fail (red).\nWrite the simplest code that makes it pass (green).\nClean up the code, with the test protecting you (refactor).\n\nIt feels slow at first. It helps because you have to decide what the code should do before you think about how. I suggest trying it for logic with clear rules, such as adding up counts or checking permissions. For a screen that you are still designing, it is usually too early.\nThere is one moment when you should always write the test first: when you fix a bug. Write a test that shows the bug, see it fail, and then fix it. That bug won’t come back without telling you.\n\n\nTry to break it\nUsers will do things that you didn’t imagine. Before they do, spend one hour as a team trying to break your own system. Give each person a different part from the one they built, because we are all too kind to our own code.\n\nNo signal, slow signal, or losing the signal in the middle\nPress the button twice, quickly\nNothing in the list, or ten thousand things in it\nNames with accents, emoji, or an apostrophe\nTwo people changing the same thing at the same time\nThe phone restarts, or the battery dies\n\nWrite each problem as an issue, with the steps to see it again.\n\n\nTesting with real people\nThree or four real users will show you things that no automated test can. You don’t need a laboratory:\n\nGive them a task and not instructions: “Please count this shelf.”\nAsk them to think aloud.\nStay quiet. This is the difficult part. When they get stuck, count to ten before you help.\nWrite down where they stopped and what they said.\n\n\nFriday April 30, volunteer 3. Took the photo and then waited. Didn’t see that the number at the top had changed. Asked: “Did it work?” Idea: show the new count large, in the middle, for two seconds.\n\nThat note is worth more than a survey where everyone gives you four stars out of five. Ask for permission before you record anyone, and don’t write down names if you don’t need them.\n\n\nParts that use AI\nA model is never simply right or wrong. It is right some of the time, so test it with numbers:\n\nKeep a fixed set of examples with the correct answers, and never use them for training. ShelfCount keeps 240 photos, counted by hand, only for this.\nMeasure every new version on the same set, and write down the result. Then you know if it really got better.\nLook at the errors one by one. ShelfCount’s total was 92%, but almost all the errors were loose produce. The average didn’t show it.\nDecide what the system does when the model is wrong, because it will be. ShelfCount asks the volunteer to check when the model isn’t sure.\n\nIf you use a large language model through an API, the same idea works. Save 30 to 50 real questions with a description of a good answer, and run them again each time you change the prompt or the model.\n\n\nBefore a release\nBefore a demo or a delivery to your partner, one person who didn’t write the code goes through a short list, on a real device and not on the developer’s laptop:\n\n\nFresh install, following the README.\nMain path: photo, count, correction, total on the web page.\nAirplane mode, two photos, reconnect.\nThe three bugs we fixed last week.\n\nMay 20, Chloe. All fine except 3: the second photo took four minutes. Issue #88.\n\nThis takes twenty minutes, and it goes directly into your progress report as evidence.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nWhat is the worst thing that could happen if one part of your system failed without anyone noticing? Write one automated test for it this week. Then swap with another team, and try to break each other’s system for 15 minutes.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Testing What Matters</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/11-testing.html#common-pitfalls",
+    "href": "part3-building/11-testing.html#common-pitfalls",
+    "title": "11  Testing What Matters",
+    "section": "11.3 Common pitfalls",
+    "text": "11.3 Common pitfalls\n\nTesting only the case that works. Your demo already covers that one.\nTests that depend on each other, or on the internet. They fail for no reason, and people stop looking at them.\nChasing a coverage number. 90% coverage of the easy parts is worth less than one test of the difficult part.\nLeaving all the testing for the end, when there is no time to fix what you find.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Testing What Matters</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/11-testing.html#check-your-understanding",
+    "href": "part3-building/11-testing.html#check-your-understanding",
+    "title": "11  Testing What Matters",
+    "section": "11.4 Check your understanding",
+    "text": "11.4 Check your understanding\n\nWhich failure would hurt your partner the most? Do you have a test for it?\nWhy can all the unit tests pass while the system doesn’t work?\nYou found a bug. What do you write first?\nIf your project uses a model, what is your fixed set of examples?",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Testing What Matters</span>"
+    ]
+  },
+  {
+    "objectID": "part3-building/11-testing.html#further-reading",
+    "href": "part3-building/11-testing.html#further-reading",
+    "title": "11  Testing What Matters",
+    "section": "11.5 Further reading",
+    "text": "11.5 Further reading\n\nK. Beck, Test-Driven Development: By Example (Beck 2002).\n\n\n\n\n\nBeck, Kent. 2002. Test-Driven Development: By Example. Addison-Wesley.",
+    "crumbs": [
+      "Part III — Building It",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Testing What Matters</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/12-pitch.html",
+    "href": "part4-presenting/12-pitch.html",
+    "title": "12  The One-Minute Pitch",
+    "section": "",
+    "text": "12.1 Why it matters\n“So, what are you working on?” You will hear it from recruiters, from your partner’s boss, at the Expo and at family dinners. You will usually have about a minute to answer.\nYou don’t need to explain everything in that minute. If the other person asks you a second question, your pitch worked.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The One-Minute Pitch</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/12-pitch.html#concepts",
+    "href": "part4-presenting/12-pitch.html#concepts",
+    "title": "12  The One-Minute Pitch",
+    "section": "12.2 Concepts",
+    "text": "12.2 Concepts\n\nAn order that works\n\nWho has the problem, and what it costs them.\nWhat you built, in one sentence.\nThe hardest part, and what you did about it.\nWhat works today.\n\nSpoken by Ben, it takes about 45 seconds:\n\nYou know how food banks run on volunteers? At the one we work with, four people spend three hours every Friday counting boxes on shelves. We built a phone app that does it from a photo. The hard part was that the storage room has no signal and the phones are old, so I wrote the piece that keeps photos on the phone and sends them later without losing or repeating any. Last Friday one person did the whole count in under an hour.\n\nHe says “I” for his own work and “we” for the team’s. He uses numbers a listener can picture. He stops at a point where the obvious next question is “how does it count from a photo?”\n\n\nSame project, different listener\nKeep the order and change the third part.\n\n\n\n\n\n\n\n\nListener\nWhat they want to know\nSo Ben says\n\n\n\n\nRecruiter\nWhat can you do?\n“I designed how the app works offline and tested it by killing the phone in the middle of a scan.”\n\n\nEngineer\nWas it hard, and why?\n“Every photo gets an ID on the phone, so if it is sent twice the server counts it once.”\n\n\nPartner’s boss\nWhat do we get?\n“Eleven volunteer hours back every Friday.”\n\n\nYour neighbor\nWhat is it?\n“You take a photo of a shelf and it tells you how many boxes there are.”\n\n\n\nWhen you don’t know who you are talking to, start with the neighbor version. You can always add more detail if they ask.\n\n\nYour story in an interview\nInterviewers ask for stories: “Tell me about a hard problem you solved,” “Tell me about a disagreement in your team.” A common way to structure the answer is STAR: situation, task, action, result (MIT Career Advising & Professional Development, n.d.). Spend most of the time on the action, because that is the part about you.\n\nSituation. Our app lost counts when the storage room had no signal.\nTask. I was responsible for making sure that never happened.\nAction. I first reproduced it, by scanning in airplane mode and restarting the phone. Then I gave each photo an ID when it is taken and kept it on the phone until the server confirmed that exact ID. I wrote a test that cuts the connection at each step, and it found one more case, where the confirmation itself got lost.\nResult. In three Friday counts, about 1,200 photos, we lost none.\n\nI recommend writing down three or four of these stories while you still remember the details. Include one about something that went wrong and what you changed. Interviewers often ask about it.\n\n\nPracticing\nIt is normal to feel strange the first time. Please practice aloud, with another person and a timer. Reading it silently is not the same, because we write longer sentences than we speak. Don’t memorize it word by word. Memorize the four points and the first sentence, and let the rest change every time.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nIn groups of three from different teams: one speaks for a minute, one listens, one keeps time. The listener then says who has the problem and what was built. If they can’t, the speaker tries again. Rotate. (15 minutes)",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The One-Minute Pitch</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/12-pitch.html#common-pitfalls",
+    "href": "part4-presenting/12-pitch.html#common-pitfalls",
+    "title": "12  The One-Minute Pitch",
+    "section": "12.3 Common pitfalls",
+    "text": "12.3 Common pitfalls\n\nStarting with the technology. “It’s a React Native app with a Python backend” is not very interesting yet, even for an engineer. Start with the person who has the problem.\n“We” all the way through. The recruiter wants to know what you did.\nGoing on after a minute. Stop, and let them ask.\nHiding what doesn’t work. “It still has trouble with loose produce, and that’s what I’m on now” makes the rest more believable.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The One-Minute Pitch</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/12-pitch.html#check-your-understanding",
+    "href": "part4-presenting/12-pitch.html#check-your-understanding",
+    "title": "12  The One-Minute Pitch",
+    "section": "12.4 Check your understanding",
+    "text": "12.4 Check your understanding\n\nWhat are the four parts of the pitch?\nWrite your first sentence. Does it mention a person?\nGive the third part of your pitch twice, for a recruiter and for an engineer.\nIn a STAR answer, which part should be longest, and why?",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The One-Minute Pitch</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/12-pitch.html#further-reading",
+    "href": "part4-presenting/12-pitch.html#further-reading",
+    "title": "12  The One-Minute Pitch",
+    "section": "12.5 Further reading",
+    "text": "12.5 Further reading\n\nMIT Career Advising & Professional Development, Using the STAR Method (MIT Career Advising & Professional Development, n.d.), with a worksheet.\n\n\n\n\n\nMIT Career Advising & Professional Development. n.d. “Using the STAR Method for Your Next Behavioral Interview.” https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The One-Minute Pitch</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/13-slides-and-demo.html",
+    "href": "part4-presenting/13-slides-and-demo.html",
+    "title": "13  Slides and the Live Demo",
+    "section": "",
+    "text": "13.1 Why it matters\nIn a five-minute talk, people will remember one idea and one thing they saw working. Many teams prepare twelve slides, go through them very fast, and get to the demo when there are forty seconds left. It is a pity, because the demo is usually the best part.\nBefore you make any slides, decide which two things you want people to remember. Then remove everything that doesn’t help with those.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Slides and the Live Demo</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/13-slides-and-demo.html#concepts",
+    "href": "part4-presenting/13-slides-and-demo.html#concepts",
+    "title": "13  Slides and the Live Demo",
+    "section": "13.2 Concepts",
+    "text": "13.2 Concepts\n\nThe title is the message\nLook at the titles of your slides. If they say Introduction, Architecture and Results, they only tell the audience which part of the talk this is. Instead, write the title as a full sentence that says your point, and use the rest of the slide to support it.\nThere is research behind this advice. In one study, 110 engineering students saw the same talk with one of two kinds of slides. Those who saw full-sentence titles supported by visuals understood it better and had fewer misconceptions than those who saw typical slides with short titles and bullets (Garner and Alley 2013).\n\n\n\nLabel\nMessage\n\n\n\n\nProblem\nFour volunteers lose three hours every Friday\n\n\nArchitecture\nPhotos wait on the phone until there is a signal\n\n\nResults\nOne person now counts everything in 52 minutes\n\n\nFuture work\nLoose produce is still counted wrong\n\n\n\nRead only the titles, in order. They should tell the whole story.\n\n\n\n\n\n\nFigure 13.1: The same result on two slides. The second one can be understood before anyone speaks.\n\n\n\n\n\nOne idea, one picture\nFor each slide, ask what would convince someone that the title is true. That is what goes on it: a photo, a chart, a screenshot of the relevant part, a number in large type.\n\nIf you need two ideas, make two slides. It takes the same time.\nText at 24 points or larger. If it doesn’t fit, it is too much text.\nCrop screenshots to the part you talk about.\nExplain a chart before you give the result: what each axis is, then what to look at.\nDon’t rely on color alone to tell things apart.\n\n\n\nA five-minute plan\n\n\n\nTime\nWhat\n\n\n\n\n0:00\nYour one-minute pitch, one or two slides\n\n\n1:00\nDemo\n\n\n3:00\nThe hardest technical part, one or two slides\n\n\n4:15\nWhat doesn’t work yet and what comes next\n\n\n5:00\nStop\n\n\n\nI suggest putting the demo in the middle, so you don’t run out of time for it. Four or five slides are enough.\n\n\nThe demo\nA demo shows one person doing one thing. Follow the story from your pitch: a volunteer takes a photo, the count appears, one is wrong, they fix it. Skip the login and the settings. I know there are other parts you worked hard on, but save them for the questions.\nSay what will happen before you do it. “I’m going to photograph this shelf, and the number at the top should change from 14 to 34.” Now the audience knows where to look.\nPrepare for it to fail:\n\nReal-looking data, loaded in advance. No “test123.”\nEverything open before you start: logged in, right screen, notifications off, text enlarged.\nA recording of the same demo, on the laptop and not in the cloud.\nA rule. If it isn’t working after ten seconds, say “here is the recording” and go on. Please don’t debug in front of the audience.\n\nPractice at least once with the network off.\n\n\nSpeaking\nIt is normal to be nervous. Practicing aloud a few times helps a lot. Look at the people and not at the screen. The person who built a part should explain it. It is fine if not everyone speaks, but everyone should be ready for questions. If you don’t know an answer, say so, and say how you would find out.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nBring three slides. Another team looks at each one for ten seconds and says what the point was. Rewrite the title of the one they got most wrong, and delete one of the three. (15 minutes)",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Slides and the Live Demo</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/13-slides-and-demo.html#common-pitfalls",
+    "href": "part4-presenting/13-slides-and-demo.html#common-pitfalls",
+    "title": "13  Slides and the Live Demo",
+    "section": "13.3 Common pitfalls",
+    "text": "13.3 Common pitfalls\n\nReading the slides. People read faster than you speak, so they stop listening.\nAn agenda slide in a five-minute talk. You need that time for the demo.\nArchitecture as the first slide. Nobody knows yet why they should care.\nEnding with “that’s it.” End with your result, and leave that slide on the screen during questions.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Slides and the Live Demo</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/13-slides-and-demo.html#check-your-understanding",
+    "href": "part4-presenting/13-slides-and-demo.html#check-your-understanding",
+    "title": "13  Slides and the Live Demo",
+    "section": "13.4 Check your understanding",
+    "text": "13.4 Check your understanding\n\nTurn “System Overview” into a title that says something about your project.\nWhat two things should people remember from your talk?\nWhat is your rule for when the demo fails?\nWhich slide could you delete today?",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Slides and the Live Demo</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/13-slides-and-demo.html#further-reading",
+    "href": "part4-presenting/13-slides-and-demo.html#further-reading",
+    "title": "13  Slides and the Live Demo",
+    "section": "13.5 Further reading",
+    "text": "13.5 Further reading\n\nJ. K. Garner and M. P. Alley, How the Design of Presentation Slides Affects Audience Comprehension (Garner and Alley 2013).\n\n\n\n\n\nGarner, Joanna K., and Michael P. Alley. 2013. “How the Design of Presentation Slides Affects Audience Comprehension: A Case for the Assertion-Evidence Approach.” International Journal of Engineering Education 29 (6): 1564–79. https://www.ijee.ie/articles/Vol29-6/23_ijee2791ns.pdf.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Slides and the Live Demo</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/14-progress-report.html",
+    "href": "part4-presenting/14-progress-report.html",
+    "title": "14  The Progress Report",
+    "section": "",
+    "text": "14.1 Why it matters\nMany progress reports say something like “the project is about 80% complete.” It sounds good, but it doesn’t help the reader much. 80% of what? Maybe the most difficult part is still missing.\nA progress report answers three questions. What works? What changed? What happens next? Your instructor and your partner want to help you, and with these three answers they will know where you need it.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The Progress Report</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/14-progress-report.html#concepts",
+    "href": "part4-presenting/14-progress-report.html#concepts",
+    "title": "14  The Progress Report",
+    "section": "14.2 Concepts",
+    "text": "14.2 Concepts\n\nIt grows from the PRD\nYou don’t start from zero. The PRD says what you planned. The progress report goes after it, in the same file, and says where you are. At the end, both become the final report, as in Figure 14.1.\n\n\n\n\n\n\nFigure 14.1: One file for the whole project. Each document builds on the one before it.\n\n\n\nCorrect the PRD where it is no longer true. If the reader finds the old design on page 3 and the new one on page 7, they won’t know which one is right.\n\n\nStatus by requirement\nGo through your requirements and give each one a state and the evidence for it. Use only three states:\n\n\n\n\n\n\n\n\n\n#\nRequirement\nState\nEvidence\n\n\n\n\n1\nPhotograph a shelf and see the count\nWorks\nDemo at 1:20 in the recording\n\n\n2\nCorrect a wrong count by hand\nWorks\nAutomated test, watched two volunteers\n\n\n3\nNo count lost without a signal\nPartly\nWorks in airplane mode, fails if the phone restarts\n\n\n4\nManager sees totals\nWorks\nLink to the page\n\n\n5\nCounts are right 90% of the time\nPartly\n78% now (47 of 60 photos)\n\n\n6\nExport to Excel\nNot started\nWaiting for the product codes\n\n\n\n“Partly” always needs a sentence saying which part. If something works only on Dev’s laptop, it is “partly.”\n\n\nWhat went wrong, plainly\nEvery project has something to write here, so please don’t leave it out. People who build software expect problems, and they will trust you more if you talk about them. Say what happened, what you did, and what it changed:\n\nOur first model was trained on supermarket photos from the web, where shelves are neat and well lit. In the storage room it got half the counts wrong. We are now taking our own photos on Fridays, some to train the model and some only to test it. We have 60 test photos and want 240. This took two weeks we had planned for the export, so the export moves to spring.\n\nThis paragraph doesn’t blame anyone. It shows that the team understands the problem and is already working on it.\n\n\nChanges\nList them in a few lines. For each one, say what changed and why.\n\n\nCounting moved from the phone to a server, because it took 14 seconds on the volunteers’ phones.\nWe count cases, not single items, because that is what the food bank does.\nExpiry dates are out. They were never in the PRD, but the partner asked in February and we agreed to leave them for next year.\n\n\n\n\nA plan you could follow\n“Finish the app, improve accuracy, test” is not a plan yet. Add the order, the names and the dates:\n\n\nFinish the 240 test photos, and retrain the model with the others (Ben and Emi, by April 16).\nFix the restart problem (Ana, by April 9).\nExport to Excel (Dev, by April 23).\nTime three real Friday counts (everyone, May 7, 14 and 21).\n\nIf we run out of time, we drop the export. Maria agreed on March 11.\nBiggest risk: the model doesn’t reach 90%. Then the app will ask volunteers to confirm more shelves, which costs time but not accuracy.\n\nPlease include the last two lines. They show that you have thought about what could go wrong.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nEach person writes the state of every requirement alone: works, partly or not started. Compare. Any row where you disagree is one where someone should open the app and look. (15 minutes)",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The Progress Report</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/14-progress-report.html#common-pitfalls",
+    "href": "part4-presenting/14-progress-report.html#common-pitfalls",
+    "title": "14  The Progress Report",
+    "section": "14.3 Common pitfalls",
+    "text": "14.3 Common pitfalls\n\nListing activity. “Held weekly meetings and researched frameworks” is what you did, not what you have.\nPercentages without a count. 78% of what? Say 47 of 60.\nA plan with more in it than you did last quarter. You have the same number of hours, and now there is a poster too.\nSurprises. If your partner learns about a big problem from the report, you waited too long.",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The Progress Report</span>"
+    ]
+  },
+  {
+    "objectID": "part4-presenting/14-progress-report.html#check-your-understanding",
+    "href": "part4-presenting/14-progress-report.html#check-your-understanding",
+    "title": "14  The Progress Report",
+    "section": "14.4 Check your understanding",
+    "text": "14.4 Check your understanding\n\nWhat is wrong with “80% complete”?\nWrite one honest “partly” line for your project.\nWhat will you drop if you run out of time? Who agreed to it?\nWhy correct the PRD when you write the progress report?",
+    "crumbs": [
+      "Part IV — Presenting and Reporting",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The Progress Report</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/15-poster.html",
+    "href": "part5-finishing/15-poster.html",
+    "title": "15  The Poster and the Expo",
+    "section": "",
+    "text": "15.1 Why it matters\nAt an Expo there are dozens of posters in one room. A visitor walks by yours in a few seconds and decides whether to stop. Many posters lose visitors at that moment, because they look like a report printed on a large page, with six columns, small text, and a title that is just the name of the app.\nYour poster only needs to start the conversation. You will be there to explain the rest.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The Poster and the Expo</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/15-poster.html#concepts",
+    "href": "part5-finishing/15-poster.html#concepts",
+    "title": "15  The Poster and the Expo",
+    "section": "15.2 Concepts",
+    "text": "15.2 Concepts\n\nThree distances\n\n\n\n\n\n\n\n\n\nDistance\nTime\nWhat the visitor should get\nWhat does it\n\n\n\n\nWalking past\n10 seconds\nWhat it is and who it is for\nTitle and one large picture\n\n\nStanding in front\n60 seconds\nThe problem, your solution, one result\nShort text, one number\n\n\nTalking with you\n3 minutes\nHow it works and how you know\nDiagram, chart, demo\n\n\n\nDesign them in that order, because a visitor who walks past will never see the details.\n\n\n\n\n\n\nFigure 15.1: A poster sketch. One picture dominates, and each of the other sections has a single job.\n\n\n\n\n\nThe title\nThe title is the largest text on the poster, so it has to do the most work:\n\nName: what it does, for whom\n\n\n\n\n\n\n\n\nWeak\nBetter\n\n\n\n\nShelfCount\nShelfCount: counting food bank shelves from a phone photo\n\n\nAn AI-Powered Inventory Management Solution\nOne volunteer, one phone, one hour: a faster stock count for food banks\n\n\n\n\n\nOne big picture\nChoose the one image that shows what your project does: the app over a real shelf, a before and after, the device in someone’s hand. Give it about a third of the poster. Please avoid login screens and logos.\n\n\nFour to six sections\nMore than six and the visitor doesn’t know where to start. Take them from your report, and change their form:\n\n\n\n\n\n\n\nIn the report\nOn the poster\n\n\n\n\nTwo paragraphs on the problem\nOne sentence and one number\n\n\nArchitecture section\nThe diagram, simplified, with labels you can read from a meter away\n\n\nResults section\nOne chart and one sentence saying what it means\n\n\nLimitations\nOne honest line\n\n\nRepository and video links\nA QR code\n\n\n\nThen cut half the words. Paragraphs become labels. If a sentence doesn’t help the visitor decide where to look next, it goes.\n\n\nSay how you know\nIt is not enough to say that you built it. Put at least one number or observation on the poster, and say what it means:\n\n52 minutes instead of 12 hours of work. Average of three real Friday counts, one volunteer.\n\n\n\nReady to print\n\nUse one main color and one accent. Keep the accent for the thing you most want seen.\nSet the page size before you start, not at the end.\nCheck every image at 100% zoom. If it is blurry on the screen, it will be blurry in print.\nPrint it on letter paper and hold it at arm’s length. If you can’t read it, neither can a visitor.\n\n\n\nAt the Expo\nThe Expo is an exciting day, and you have worked hard to get there. Invite your friends and family, and enjoy it.\nStand beside the poster and not in front of it. Let people look for a few seconds, then ask something easy: “Have you ever volunteered at a food bank?” Give the 30-second version and stop. If they stay, show the demo. If they ask how it works, go to the diagram.\nJudges, partners and children will all come. Watch their faces and change your words. Take turns, so that two people are always there and nobody stands for the whole event. Have the demo running before the doors open, with the recording ready.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nSketch your poster on paper: the title, one big picture and at most six boxes. Hold it up for another team for ten seconds, then hide it. Ask what the project does and for whom. (15 minutes)",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The Poster and the Expo</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/15-poster.html#common-pitfalls",
+    "href": "part5-finishing/15-poster.html#common-pitfalls",
+    "title": "15  The Poster and the Expo",
+    "section": "15.3 Common pitfalls",
+    "text": "15.3 Common pitfalls\n\nStarting in the design tool. It is easy to spend two hours on fonts before you know what the poster has to say. Start on paper.\nEqual boxes. If everything has the same size, nothing is important.\nTiny screenshots. Crop to the part that matters and make it big.\nEverything about the technology, nothing about the person. Who is it for?",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The Poster and the Expo</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/15-poster.html#check-your-understanding",
+    "href": "part5-finishing/15-poster.html#check-your-understanding",
+    "title": "15  The Poster and the Expo",
+    "section": "15.4 Check your understanding",
+    "text": "15.4 Check your understanding\n\nWrite your title in the form “name: what it does, for whom.”\nWhat is your one big picture? Why that one?\nWhat number will you show, and how did you measure it?\nA visitor says “So it’s just a camera app?” What do you say?",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The Poster and the Expo</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/16-repository.html",
+    "href": "part5-finishing/16-repository.html",
+    "title": "16  The Repository as Evidence",
+    "section": "",
+    "text": "16.1 Why it matters\nAfter the last day of the course, the repository is what remains. A partner’s developer opens it in July. Next year’s team opens it in January. A recruiter opens it during your interview. You won’t be there to tell them which branch is the right one.\nYou have worked hard on this code. A good README makes sure that other people can run it and see what you did.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The Repository as Evidence</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/16-repository.html#concepts",
+    "href": "part5-finishing/16-repository.html#concepts",
+    "title": "16  The Repository as Evidence",
+    "section": "16.2 Concepts",
+    "text": "16.2 Concepts\n\nThe first minute\nSomeone who opens your repository should find these without scrolling much:\n\nWhat it is, and who it is for.\nA picture or a link to the video.\nWhat works and what doesn’t.\nHow to run it.\nWhere things are.\n\nAll of this goes in the README. More people will read it than any other document in your project, so please take some time to write it well.\n\n\nA run section that works\n\nWeak: Install the dependencies and run the app.\n\nWhich dependencies? Which version? In which folder? What should I see?\n## Run it on your computer\n\nYou need Node 20, Python 3.11 and Docker.\n\n```bash\ngit clone https://github.com/example/shelfcount.git\ncd shelfcount\ncp .env.example .env          # the defaults work for local use\ndocker compose up -d          # database and queue\nnpm --prefix web install\nnpm --prefix web run dev\n```\n\nOpen http://localhost:3000 and log in as `demo` / `demo`.\nYou should see 12 products and a total of 340 cases.\n\n**If the page is empty,** the database is still starting. Wait ten seconds and reload.\nWhat makes it good: exact versions, commands you can copy, and what you should see at the end. The last line is there because someone tried it and got stuck.\n\n\nConfiguration without secrets\nYour project needs keys and passwords. Your repository must not have them. Commit a file with the names and harmless values, and keep the real one out:\n# .env.example   (committed)\nDATABASE_URL=postgres://demo:demo@localhost:5432/shelfcount\nSTORAGE_KEY=ask-the-team-lead\nMODEL_PATH=./models/small.pt\n# .gitignore\n.env\n\n\nIf a secret was committed\nThis happens to many people, so don’t panic and don’t hide it. Deleting the key in the next commit is not enough, because it is still in the history. Do this:\n\nRevoke the key and create a new one, right away. GitHub’s own guidance puts this step first, and it is often enough (GitHub, n.d.).\nTell the team, and the partner if the key was theirs.\nPut the new key in .env, and check that .env is ignored.\n\nRewriting the history is a separate and harder step. It matters most for things you can’t revoke, such as personal data. Ask for help before you try.\n\n\nStructure and history\nGive folders names that say what is in them, and list them in the README in five lines. Delete old/, test2/ and final_v3/. Git remembers them for you.\nYour history is evidence too. Small commits with clear messages, pull requests with a review and issues that were closed show how the team worked, and who did what. If there is only one commit called “final version,” nobody can see all the work you did before.\n\n\n\nCommit message\nBetter\n\n\n\n\nfix\nKeep unsent photos after the phone restarts\n\n\nupdates\nRetrain model with our own storage room photos\n\n\nasdf\nRemove unused login screen\n\n\n\n\n\nThe newcomer test\nA repository is ready when someone outside your team can do this without asking you anything:\n\nOpen it, in a private browser window, so that you find permission problems.\nUnderstand what it does from the README.\nRun it with your instructions only.\nSee it do the thing you say it does.\n\nSit next to them and try not to help. Each time they get stuck, write down where, and add what was missing to the README. When the ShelfCount team did this, their tester stopped three times: the Python version was missing, the database wasn’t ready, and the demo password was in a chat message.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nSwap repositories with another team. Follow their README exactly, for 15 minutes, and write down the first place you get stuck. They do the same with yours. Fix that one thing before you leave.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The Repository as Evidence</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/16-repository.html#common-pitfalls",
+    "href": "part5-finishing/16-repository.html#common-pitfalls",
+    "title": "16  The Repository as Evidence",
+    "section": "16.3 Common pitfalls",
+    "text": "16.3 Common pitfalls\n\n“It works on my machine.” Find out what is installed on your machine and write it down.\nThe working code is on a branch called dev-ana-2. Merge it.\nA generated README that describes tests and features you don’t have.\nLeaving it for the last week. Do the newcomer test while you can still fix what it finds.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The Repository as Evidence</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/16-repository.html#check-your-understanding",
+    "href": "part5-finishing/16-repository.html#check-your-understanding",
+    "title": "16  The Repository as Evidence",
+    "section": "16.4 Check your understanding",
+    "text": "16.4 Check your understanding\n\nWhat five things should a visitor find in the first minute?\nYour teammate committed an API key yesterday and deleted it today. What do you do first?\nWrite the “you should see” line for your project.\nWho could do the newcomer test on your repository this week?",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The Repository as Evidence</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/16-repository.html#further-reading",
+    "href": "part5-finishing/16-repository.html#further-reading",
+    "title": "16  The Repository as Evidence",
+    "section": "16.5 Further reading",
+    "text": "16.5 Further reading\n\nGitHub Docs, Removing Sensitive Data from a Repository (GitHub, n.d.).\n\n\n\n\n\nGitHub. n.d. “Removing Sensitive Data from a Repository.” https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The Repository as Evidence</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/17-final-report-and-video.html",
+    "href": "part5-finishing/17-final-report-and-video.html",
+    "title": "17  The Final Report and the Demo Video",
+    "section": "",
+    "text": "17.1 Why it matters\nIn September, a new team gets your project. They have the report, the repository and the video. By then you may have a new job, and they may not be able to reach you, so they depend on what you wrote down.\nPlease keep that team in mind when you write. If the report works for them, it will also work for your partner and your instructor.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The Final Report and the Demo Video</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/17-final-report-and-video.html#concepts",
+    "href": "part5-finishing/17-final-report-and-video.html#concepts",
+    "title": "17  The Final Report and the Demo Video",
+    "section": "17.2 Concepts",
+    "text": "17.2 Concepts\n\nFrom plan to result\nMost of the text exists. Your work is to change its tense, from what you intended to what is true:\n\n\n\n\n\n\n\nYou have\nWhat to do with it\n\n\n\n\nVision page\nKeep the problem. Replace the goal with what happened\n\n\nRequirements\nMark each one: done, partly or dropped, and why\n\n\nArchitecture\nRedraw it from the code as it is today\n\n\nDecisions\nKeep them. Add what you would choose differently now\n\n\nProgress report\nTake the evidence and the changes, delete the old plans\n\n\n\nThen read it from the beginning and take out every “we will.”\n\n\nEvery claim has a link\nUnderline each claim in your report. Next to each one, write where the reader can check it. If you can’t, get the evidence or remove the claim.\n\n\n\n\n\n\n\nClaim\nEvidence\n\n\n\n\nCounting a shelf takes 22 seconds\n30 timed scans, median, table in docs/timing.csv\n\n\nThe app counts correctly 92% of the time\n221 of 240 photos, tests/accuracy.md\n\n\nNo photo is lost without a signal\nTest offline_restart, and three Friday counts\n\n\nVolunteers can use it without training\nFour of five finished a first count without help, notes in docs/visits.md\n\n\n\nSay how you measured and on how many cases. “221 of 240 photos” tells the reader much more than “92%” alone.\n\n\nWhen you missed the goal\nShelfCount’s goal was one volunteer in 45 minutes. This is what the report says:\n\nThe Friday count now takes one volunteer 52 minutes on average (48, 55 and 53 minutes on three Fridays in May). Before, it took four people three hours, so the work went from 12 hours to under one.\nWe did not reach our goal of 45 minutes. Most of the extra time is loose produce, which the app counts wrong and volunteers correct by hand. Without those 30 shelves the average would be about 43 minutes. The next team should start there.\n\nThe team gives the three measurements, says clearly that they didn’t reach the goal, explains why, and tells the next team where to start. I like this paragraph much more than one that only says the project was a success. Going from 12 hours to 52 minutes is something to be proud of, and the honest part makes it more believable.\n\n\nThe handoff\nWrite it for the September team:\n\nWhat you are getting. The parts, and where each one lives.\nHow to run it. Point to the README. Don’t copy it, or one of the two will be wrong by October.\nAccounts, costs and access. Who owns the server and the domain, what it costs a month, when something expires. Never the passwords.\nWhat is broken. Every known problem, with how to see it.\nWhat we would do next, in order, and why.\n\nPlease spend some time on number four. I know it isn’t fun to write about what doesn’t work, but you can save the next team a lot of time.\n\n\nThe video\nThree minutes is short. This plan fits:\n\n\n\n\n\n\n\nTime\nShow\n\n\n\n\n0:00 to 0:30\nThe problem and who has it. Real place or real people, if you may\n\n\n0:30 to 2:00\nThe system working, one task from beginning to end\n\n\n2:00 to 2:45\nThe hardest technical part\n\n\n2:45 to 3:00\nWhat is next, and where to find the code\n\n\n\nSome practical advice:\n\nRecord the demo when the main features work, not in the last week.\nSound matters more than image. Use a headset, in a quiet room.\nZoom in. Text you can read on your monitor is unreadable on a phone.\nWrite one line for each part, not a script. It sounds more natural when you are not reading.\nCheck with your partner before you show their data, their name or their people.\nWatch it once without sound and once without looking. Both should make sense.\n\n\n\nQuestions you should expect\nAt the Expo, in the final presentation and in interviews, someone will ask the question you hope they don’t. Write down the five worst ones and answer them before that day. For most projects they include:\n\nHow is this different from what already exists?\nWhat happens when it is wrong?\nHow do you know it works?\nWhat would it cost with a thousand users?\nWhat part did you do?\n\n“I don’t know, but here is how I would find out” is a good answer, and much better than inventing one.\n\n\n\n\n\n\nTipTry it on your project\n\n\n\nChoose the three most important claims in your report. For each, open the evidence and show it to another team. If it takes you more than a minute to find, it isn’t linked well enough. (15 minutes)",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The Final Report and the Demo Video</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/17-final-report-and-video.html#common-pitfalls",
+    "href": "part5-finishing/17-final-report-and-video.html#common-pitfalls",
+    "title": "17  The Final Report and the Demo Video",
+    "section": "17.3 Common pitfalls",
+    "text": "17.3 Common pitfalls\n\nA report that still promises. Look for “will,” “plan to” and “in the future.”\nScreenshots without a sentence. Say what the reader should notice.\nAn old diagram. Compare it with the running system, part by part.\nLinks that only work for you. Open them all in a private window.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The Final Report and the Demo Video</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/17-final-report-and-video.html#check-your-understanding",
+    "href": "part5-finishing/17-final-report-and-video.html#check-your-understanding",
+    "title": "17  The Final Report and the Demo Video",
+    "section": "17.4 Check your understanding",
+    "text": "17.4 Check your understanding\n\nPick a claim in your report. Where can a reader check it?\nWrite two sentences about a goal your project didn’t reach.\nWhat will the next team wish you had told them?\nWhat is the worst question someone could ask about your project? Answer it.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The Final Report and the Demo Video</span>"
+    ]
+  },
+  {
+    "objectID": "part5-finishing/17-final-report-and-video.html#one-last-thing",
+    "href": "part5-finishing/17-final-report-and-video.html#one-last-thing",
+    "title": "17  The Final Report and the Demo Video",
+    "section": "17.5 One last thing",
+    "text": "17.5 One last thing\nWhen you finish this chapter, your project is probably almost finished too. You started with a page about someone else’s problem, and now there is a system that works and that you can explain to anyone. Not everything went as planned, and you know why. You will use all of this in your next job, whatever it is.\nCongratulations. You should be proud of this work.",
+    "crumbs": [
+      "Part V — Finishing",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The Final Report and the Demo Video</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/A-example-prd.html",
+    "href": "appendices/A-example-prd.html",
+    "title": "Appendix A — A Complete Example PRD",
+    "section": "",
+    "text": "1. Vision\nThis is ShelfCount’s PRD as the team turned it in, in week 7. It is an example of the length and level of detail to aim for, not a form to fill in. The food bank, the people and the numbers are invented. It isn’t perfect. At the end there are some questions to help you find what could be better.\nShelfCount: counting food bank stock with a phone\nAna Ruiz (lead), Ben Carter, Chloe Tran, Dev Shah, Emi Sato. Partner: Maria Ortiz, Eastside Food Bank. February 19.\nEvery Friday, volunteers at the Eastside Food Bank count what is on about 400 shelves. Four people do it by hand, and it takes them three hours. Counts are often wrong, so Maria Ortiz, who runs the storage room, orders extra to be safe, and some of it is thrown away.\nWe are building a phone app for those volunteers. They take a photo of a shelf, the app counts the cases, and the total updates. If the count is wrong, they fix it by hand.\nBy June, one volunteer should finish the Friday count in 45 minutes or less, with no more mistakes than today. We will time real Friday counts to find out.\nWe will not read expiry dates, place orders, or count anything outside the storage room.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>A Complete Example PRD</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/A-example-prd.html#requirements",
+    "href": "appendices/A-example-prd.html#requirements",
+    "title": "Appendix A — A Complete Example PRD",
+    "section": "2. Requirements",
+    "text": "2. Requirements\nMost important first.\n\nAs a volunteer, I can photograph a shelf and see the updated count, so that I don’t have to write it down. Done when a shelf of 20 cases is counted in under 30 seconds, from opening the camera to seeing the number.\nAs a volunteer, I can correct a wrong count, so that the total is right even when the app isn’t. Done when a correction takes two taps, and the total changes right away.\nAs a volunteer, I can keep working without a signal, so that I don’t lose counts. Done when photos taken in airplane mode are sent and counted after reconnecting, once each, even if the phone restarts.\nAs the manager, I can see the current total for each product, so that I can order without asking anyone. Done when a new count appears on the web page within a minute.\nAs the manager, I can trust the counts, so that I can stop ordering extra. Done when the app gets at least 90% of 240 hand-counted photos exactly right.\nAs the manager, I can see who changed a count and when, so that a mistake can be traced.\nAs the manager, I can export totals to Excel, so that I can send them to the regional office.\nAs a volunteer, I can see which shelves are still to be counted, so that two people don’t do the same one.\nAs the manager, I can add a new product, so that I don’t need a developer.\nAs a volunteer, I can use the app in Spanish.\n\nLimits. The storage room has no Wi-Fi and a weak signal. Volunteers use phones about five years old. Photos may show people by accident, so we delete them after 30 days. The food bank can pay up to $20 a month for hosting.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>A Complete Example PRD</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/A-example-prd.html#architecture",
+    "href": "appendices/A-example-prd.html#architecture",
+    "title": "Appendix A — A Complete Example PRD",
+    "section": "3. Architecture",
+    "text": "3. Architecture\nThe diagram is Figure 7.1 in Chapter 7.\nA volunteer photographs a shelf. The app keeps the photo on the phone until the API confirms that it arrived. The API stores the photo and puts a job in the queue. The counting worker takes the job, counts the cases and sends back a number and how sure it is. The API saves the count and the phone shows it. If the worker isn’t sure, the app asks the volunteer to check.\nDecision: count on the server, not on the phone. The volunteers’ phones are about five years old, and our model took 14 seconds per photo on one of them. A smaller model was fast enough but got one count in three wrong. Cost: we need a server, and counts wait until there is a signal.\nDecision: count cases, not single items. That is how the food bank orders and stores food. Counting single items would need several photos per shelf. Cost: open cases count as full ones, so totals are a little high. Maria said this is fine.\nHow we will test the top five\n\n\n\n\n\n\n\n#\nTest\n\n\n\n\n1\nTime 30 real scans in the storage room and report the median\n\n\n2\nAutomated test, and watch two volunteers do it\n\n\n3\nAirplane mode, five photos, restart the phone, reconnect, compare\n\n\n4\nAutomated test from count to web page\n\n\n5\nRun each new model on the same 240 photos, counted by hand",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>A Complete Example PRD</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/A-example-prd.html#plan",
+    "href": "appendices/A-example-prd.html#plan",
+    "title": "Appendix A — A Complete Example PRD",
+    "section": "4. Plan",
+    "text": "4. Plan\nBy the final presentation in March: requirements 1, 2 and 4 work from beginning to end with a real shelf.\n\n\n\nWho\nResponsible for\n\n\n\n\nAna\nPhone app, partner contact\n\n\nBen\nSending photos without a signal, photo collection\n\n\nChloe\nWeb page, database\n\n\nDev\nAPI, hosting, export\n\n\nEmi\nCounting model, accuracy tests\n\n\n\nRisks. (1) The model is trained on photos from the web, and the storage room is darker and messier. We will know after the first 60 real photos, on February 26. (2) We have one test phone. If it breaks, we can’t check speed.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>A Complete Example PRD</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/A-example-prd.html#ai-use",
+    "href": "appendices/A-example-prd.html#ai-use",
+    "title": "Appendix A — A Complete Example PRD",
+    "section": "AI use",
+    "text": "AI use\nWe used an AI assistant to fix grammar and to suggest missing requirements. It suggested number 8, which we kept after asking Maria, and a loyalty program, which we didn’t.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>A Complete Example PRD</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/A-example-prd.html#questions-for-a-reviewer",
+    "href": "appendices/A-example-prd.html#questions-for-a-reviewer",
+    "title": "Appendix A — A Complete Example PRD",
+    "section": "Questions for a reviewer",
+    "text": "Questions for a reviewer\n\nRequirement 5 says 90% must be “exactly right.” What does the vision page promise about mistakes? Do the two match? Has the team measured today’s mistakes?\nRequirements 6 to 10 have no “done when.” Is that a problem in week 7?\nWhich person has too much to do?\nWhat happens to the project if the first 60 photos go badly? Does the plan say?\nWhat would you ask Maria before agreeing to this?",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>A Complete Example PRD</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html",
+    "href": "appendices/B-templates.html",
+    "title": "Appendix B — Templates",
+    "section": "",
+    "text": "First email to a partner\nCopy these and change them. They are under the MIT License. If your course gives you a template, use that one.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#first-email-to-a-partner",
+    "href": "appendices/B-templates.html#first-email-to-a-partner",
+    "title": "Appendix B — Templates",
+    "section": "",
+    "text": "Subject: [University] student team for [project]: 30 minutes next week?\n\nDear [name],\n\nWe are the [number] students who will work on [project] until [month].\nI am [name], the team lead, and my teammates are copied here.\n\nCould we meet for 30 minutes next week to see [how you do it today]\nand what a good result would look like for you? We are free [two times].\n\nThank you,\n[name]",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#meeting-notes",
+    "href": "appendices/B-templates.html#meeting-notes",
+    "title": "Appendix B — Templates",
+    "section": "Meeting notes",
+    "text": "Meeting notes\nNotes, [date], with [people]\n\nAgreed:\nTo do:        [who] [what] by [when]\nOpen:\nNext meeting:\n\nPlease reply if we got something wrong.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#something-is-late",
+    "href": "appendices/B-templates.html#something-is-late",
+    "title": "Appendix B — Templates",
+    "section": "Something is late",
+    "text": "Something is late\nHi [name], [thing] won't be ready on [date] as we said.\n[One sentence on why.] For you this means [effect].\n\nWe see two options: [A], or [B].\nWe would choose [A], because [reason]. Which do you prefer?",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#user-story",
+    "href": "appendices/B-templates.html#user-story",
+    "title": "Appendix B — Templates",
+    "section": "User story",
+    "text": "User story\nAs a [kind of person], I can [do something], so that [reason].\n\nDone when:\n- [something anyone could check]\n- [what happens when it goes wrong]\n\nTest: [one sentence]",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#decision-record",
+    "href": "appendices/B-templates.html#decision-record",
+    "title": "Appendix B — Templates",
+    "section": "Decision record",
+    "text": "Decision record\n# [Number]. [What we decided]\nDate:\n\n**Situation.** What forced us to decide, with numbers if we have them.\n**Choice.** What we will do, and what else we considered.\n**Cost.** What gets worse, and why we accept it.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#review-comment",
+    "href": "appendices/B-templates.html#review-comment",
+    "title": "Appendix B — Templates",
+    "section": "Review comment",
+    "text": "Review comment\nIn [place], [what happened when I read it], because [reason].\nYou could [one suggestion].",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#readme",
+    "href": "appendices/B-templates.html#readme",
+    "title": "Appendix B — Templates",
+    "section": "README",
+    "text": "README\n# [Name]: [what it does, for whom]\n\n[Picture, or link to the video]\n\n**Status.** [What works. What doesn't.]\n\n## Run it on your computer\nYou need [exact versions].\n\n```bash\n[commands to copy]\n```\n\nOpen [address]. You should see [what].\n**If [common problem],** [what to do].\n\n## Where things are\n- `app/`   [one line]\n- `api/`   [one line]\n- `docs/`  [one line]\n\n## Tests\n[One command, and what a good result looks like]\n\n## Known problems\n- [Problem, and how to see it]\n\n## Team and license",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/B-templates.html#before-you-send-anything",
+    "href": "appendices/B-templates.html#before-you-send-anything",
+    "title": "Appendix B — Templates",
+    "section": "Before you send anything",
+    "text": "Before you send anything\n\nDoes the first paragraph say what the reader needs?\nCan every claim be checked?\nDoes every link open in a private window?\nIs each thing called by the same name everywhere?\nHas someone outside the team read it?",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Templates</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Beck, Kent. 2002. Test-Driven Development: By\nExample. Addison-Wesley.\n\n\nGarner, Joanna K., and Michael P. Alley. 2013. “How the Design of Presentation Slides Affects Audience\nComprehension: A Case for the Assertion-Evidence\nApproach.” International Journal of Engineering\nEducation 29 (6): 1564–79. https://www.ijee.ie/articles/Vol29-6/23_ijee2791ns.pdf.\n\n\nGitHub. n.d.-a. “GitHub Flow.” https://docs.github.com/en/get-started/using-github/github-flow.\n\n\nGitHub. n.d.-b. “Removing Sensitive Data from\na Repository.” https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository.\n\n\nGoogle. n.d. “Small CLs.” Google Engineering\nPractices Documentation. https://google.github.io/eng-practices/review/developer/small-cls.html.\n\n\nKniberg, Henrik. 2015. Scrum and XP from the\nTrenches. 2nd ed. C4Media. https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2/.\n\n\nMIT Career Advising & Professional Development. n.d. “Using the STAR Method for Your Next Behavioral\nInterview.” https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/.\n\n\nNorth, Dan. n.d. “What’s in a\nStory?” https://dannorth.net/whats-in-a-story/.\n\n\nNygard, Michael. 2011. “Documenting Architecture\nDecisions.” https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.\n\n\nParnas, David L. 1972. “On the Criteria to Be\nUsed in Decomposing Systems into Modules.”\nCommunications of the ACM 15 (12): 1053–58. https://doi.org/10.1145/361598.361623.\n\n\nSchwaber, Ken, and Jeff Sutherland. 2020. “The Scrum\nGuide.” https://scrumguides.org/scrum-guide.html.\n\n\nWake, Bill. 2003. “INVEST in Good Stories,\nand SMART Tasks.” https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/.",
+    "crumbs": [
+      "Appendices",
+      "References"
+    ]
+  }
+]
