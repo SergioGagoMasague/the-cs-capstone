@@ -1,0 +1,129 @@
+# The Repository as Evidence {#sec-ch11}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Write a README that lets a stranger run your project.
+2. Document configuration without publishing secrets.
+3. Respond correctly when a secret has been committed.
+4. Test your repository the way a newcomer would.
+:::
+
+## Why it matters
+
+After the last day of the course, the repository is what remains. A sponsor's developer opens it in July. Next year's team opens it in January. A recruiter opens it during your interview. You won't be there to tell them which branch is the right one.
+
+You have worked hard on this code. A good README makes sure that other people can run it and see what you did.
+
+## Concepts
+
+### The first minute
+
+Someone who opens your repository should find these without scrolling much:
+
+1. What it is, and who it is for.
+2. A picture or a link to the video.
+3. What works and what doesn't.
+4. How to run it.
+5. Where things are.
+
+All of this goes in the README. More people will read it than any other document in your project, so please take some time to write it well.
+
+### A run section that works
+
+> **Weak:** Install the dependencies and run the app.
+
+Which dependencies? Which version? In which folder? What should I see?
+
+````markdown
+## Run it on your computer
+
+You need Node 20, Python 3.11 and Docker.
+
+```bash
+git clone https://github.com/example/shelfcount.git
+cd shelfcount
+cp .env.example .env          # the defaults work for local use
+docker compose up -d          # database and queue
+npm --prefix web install
+npm --prefix web run dev
+```
+
+Open http://localhost:3000 and log in as `demo` / `demo`.
+You should see 12 products and a total of 340 cases.
+
+**If the page is empty,** the database is still starting. Wait ten seconds and reload.
+````
+
+What makes it good: exact versions, commands you can copy, and what you should see at the end. The last line is there because someone tried it and got stuck.
+
+### Configuration without secrets
+
+Your project needs keys and passwords. Your repository must not have them. Commit a file with the names and harmless values, and keep the real one out:
+
+```bash
+# .env.example   (committed)
+DATABASE_URL=postgres://demo:demo@localhost:5432/shelfcount
+STORAGE_KEY=ask-the-team-lead
+MODEL_PATH=./models/small.pt
+```
+
+```bash
+# .gitignore
+.env
+```
+
+### If a secret was committed
+
+This happens to many people, so don't panic and don't hide it. Deleting the key in the next commit is not enough, because it is still in the history. Do this:
+
+1. **Revoke the key and create a new one**, right away. GitHub's own guidance puts this step first, and it is often enough [@github_sensitive_data].
+2. Tell the team, and the sponsor if the key was theirs.
+3. Put the new key in `.env`, and check that `.env` is ignored.
+
+Rewriting the history is a separate and harder step. It matters most for things you can't revoke, such as personal data. Ask for help before you try.
+
+### Structure and history
+
+Give folders names that say what is in them, and list them in the README in five lines. Delete `old/`, `test2/` and `final_v3/`. Git remembers them for you.
+
+Your history is evidence too. Small commits with clear messages, pull requests with a review and issues that were closed show how the team worked, and who did what. If there is only one commit called "final version," nobody can see all the work you did before.
+
+| Commit message | Better |
+|---|---|
+| fix | Keep unsent photos after the phone restarts |
+| updates | Retrain model on 240 storage room photos |
+| asdf | Remove unused login screen |
+
+### The newcomer test
+
+A repository is ready when someone outside your team can do this without asking you anything:
+
+1. **Open** it, in a private browser window, so that you find permission problems.
+2. **Understand** what it does from the README.
+3. **Run** it with your instructions only.
+4. **See** it do the thing you say it does.
+
+Sit next to them and try not to help. Each time they get stuck, write down where, and add what was missing to the README. When the ShelfCount team did this, their tester stopped three times: the Python version was missing, the database wasn't ready, and the demo password was in a chat message.
+
+::: {.callout-tip title="Try it on your project"}
+Swap repositories with another team. Follow their README exactly, for 15 minutes, and write down the first place you get stuck. They do the same with yours. Fix that one thing before you leave.
+:::
+
+## Common pitfalls
+
+- **"It works on my machine."** Find out what is installed on your machine and write it down.
+- **The working code is on a branch called `dev-ana-2`.** Merge it.
+- **A generated README** that describes tests and features you don't have.
+- **Leaving it for the last week.** Do the newcomer test while you can still fix what it finds.
+
+## Check your understanding
+
+1. What five things should a visitor find in the first minute?
+2. Your teammate committed an API key yesterday and deleted it today. What do you do first?
+3. Write the "you should see" line for your project.
+4. Who could do the newcomer test on your repository this week?
+
+## Further reading
+
+- GitHub Docs, *Removing Sensitive Data from a Repository* [@github_sensitive_data].

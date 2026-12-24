@@ -1,0 +1,82 @@
+# Reviewing Each Other's Work {#sec-ch06}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Write a comment the author can act on.
+2. Decide what to comment on first.
+3. Respond to comments without arguing or obeying blindly.
+:::
+
+## Why it matters
+
+"Looks good!" "Nice work!" "Maybe add more detail?" We have all written comments like these. They are kind, but the author doesn't know what to do with them.
+
+You can't review your own writing well, because you know what you meant. Your classmates only have what is on the page, so they can see problems that you can't. You will also do this for the rest of your career, in every pull request you review, so it is worth learning to do it well.
+
+## Concepts
+
+### Where, what, and one suggestion
+
+A useful comment says **where** you are, **what** happened when you read it and **why** it is a problem, and **one thing to try**.
+
+| Comment | Better |
+|---|---|
+| "Confusing." | "In the diagram, I can't tell what starts the counting worker. Is it the API or a timer? A label on that arrow would fix it." |
+| "Too long." | "The vision page has two paragraphs on the history of food banks. I lost track of what you are building. Could it start at the third paragraph?" |
+| "Good job!" | "The 'will not do' list answered my first two questions. Keep it." |
+| "Add more detail." | "Story 4 says 'handle errors.' Which ones? I would name the two most likely." |
+
+The third row is a positive comment, and it follows the same idea. Please write some of these too. Authors need to know what works, so they keep it.
+
+### Report what happened, before you judge
+
+Tell the author what happened to you as a reader. "I read this twice and I still don't know who the user is" is very useful to them. "This is badly written" is not, and it makes people defensive.
+
+### Big things first
+
+Read the whole document once before you comment. Then go in this order:
+
+1. **Do I understand what this is and who it is for?** If not, tell them that first.
+2. **Is something missing or wrong?** A requirement nobody could test, a diagram that contradicts the text.
+3. **Is it clear?** Sentences I had to read twice.
+4. **Small things.** Spelling and format. One comment for all of them is enough.
+
+If you only have time for three comments, take them from the first two groups.
+
+### Receiving comments
+
+When someone comments on your work:
+
+- **Don't explain.** It is a natural reaction, but the next reader won't have you there. Write the explanation into the document instead.
+- **Look for the problem behind the suggestion.** A reviewer who says "add a glossary" may be telling you that you use three names for the same thing.
+- **You don't have to accept everything.** You do have to decide. For each comment: fix it, or write one line saying why not.
+- **When several people trip in the same place, change it**, even if you think it is clear.
+
+### A worked example
+
+Another team reviewed the first ShelfCount PRD. Here is one comment, and what happened with it:
+
+> **Comment.** Requirement 2 says "counts must be accurate." I don't know how you would show that in March. Compared with what? Maybe use a set of photos you counted by hand?
+>
+> **Reply.** You're right, we had no way to check. Changed to: "On 240 photos counted by hand, the app gets at least 90% exactly right." Ben is collecting the photos on Fridays, starting this week.
+
+This comment took the reviewer two minutes, and it gave the team a clear number and a way to test it.
+
+::: {.callout-tip title="Try it on your project"}
+Swap PRDs with another team. Read all of it first. Then write exactly three comments, each with a place, a problem and a suggestion. At least one should be about something that works. (20 minutes)
+:::
+
+## Common pitfalls
+
+- **Rewriting the document for the author.** Show the problem and suggest one change.
+- **Being too polite.** If you see a problem, please say it while your classmates can still fix it.
+- **Pasting the document into an AI tool and sending what comes back.** The author can do that too. What they need from you is a real reader.
+- **Leaving comments unanswered.** Reviewers stop trying.
+
+## Check your understanding
+
+1. What are the parts of a useful comment?
+2. Rewrite "the architecture section needs work" as a useful comment.
+3. Why read the whole document before you comment?
+4. A reviewer suggests something you disagree with. What do you do?

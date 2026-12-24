@@ -1,0 +1,29 @@
+# Preface {.unnumbered}
+
+In a capstone project you will spend most of your time building, and that is how it should be. But most of the people who decide what happens with your project will never see the code. Your sponsor will read your emails, their manager will read one page, and a visitor at the Expo will look at your poster for a few seconds. I wrote this book to help you explain your work to all of them.
+
+The book follows one team from the first message to their sponsor until the day someone else takes over the repository. Along the way it covers each thing you will have to write or present.
+
+## Who this book is for
+
+It was written for computer science students building a real project in a team, usually for an outside sponsor. You should know how to program and have used Git. You don't need to be a good writer already. If English is not your first language, you are in good company, and the advice here is the same: short sentences and clear facts.
+
+## How to use it
+
+Read each chapter just before you need it. They are short on purpose, about ten minutes each. Every chapter has a worked example, a short exercise for your own project, and a few questions to check yourself. Appendix A is a complete example PRD. Appendix B has templates you can copy.
+
+Your course decides page limits, dates and grading. When this book and your assignment page disagree, follow the assignment page.
+
+## The example project
+
+The same project appears in every chapter. A food bank counts its stock by hand every Friday, and a team of five students builds a phone app, ShelfCount, to do it faster. The food bank, the students and all the numbers are invented. I kept the numbers consistent from chapter to chapter so you can see how a claim in the vision page becomes a requirement, then a test, then a sentence in the final report. The team also misses one of its goals. This happens in real projects, and I want you to see how to write about it.
+
+I hope this book helps you show your work the way it deserves. Good luck with your projects!
+
+## License and contributions
+
+The text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Templates and code are licensed under the MIT License, so copy them freely into your projects. Corrections are welcome as issues or pull requests in the book's repository.
+
+## Sources
+
+Outside sources are cited where they are used. The poster title formula, the 10-second, 60-second and 3-minute reading levels, the what, why and suggestion pattern for feedback, and the idea of testing a repository with a newcomer come from the slides and notes of a capstone writing and communication course taught at UC Irvine in Spring 2026 with **Jennifer Wong-Ma**.

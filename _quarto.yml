@@ -1,0 +1,63 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Explaining What You Build"
+  subtitle: "Writing and presenting a software project, from the vision page to the handoff"
+  author: "Sergio Gago-Masagué"
+  date: last-modified
+  date-format: "MMMM YYYY"
+  repo-url: https://github.com/SergioGagoMasague/explaining-what-you-build
+  repo-actions: [edit, issue]
+  downloads: [pdf]
+  license: "CC BY 4.0"
+  search: true
+  page-footer:
+    left: "© Sergio Gago-Masagué · Text CC BY 4.0 · Code MIT"
+  chapters:
+    - index.qmd
+    - part: "Part I — Before You Write"
+      chapters:
+        - part1-foundations/01-writing-for-a-reader.qmd
+        - part1-foundations/02-working-with-a-sponsor.qmd
+    - part: "Part II — The PRD"
+      chapters:
+        - part2-prd/03-vision-page.qmd
+        - part2-prd/04-requirements.qmd
+        - part2-prd/05-architecture.qmd
+        - part2-prd/06-reviewing.qmd
+    - part: "Part III — Presenting and Reporting"
+      chapters:
+        - part3-presenting/07-pitch.qmd
+        - part3-presenting/08-slides-and-demo.qmd
+        - part3-presenting/09-progress-report.qmd
+    - part: "Part IV — Finishing"
+      chapters:
+        - part4-finishing/10-poster.qmd
+        - part4-finishing/11-repository.qmd
+        - part4-finishing/12-final-report-and-video.qmd
+  appendices:
+    - appendices/A-example-prd.qmd
+    - appendices/B-templates.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [darkly, theme.scss]
+    code-copy: true
+    code-overflow: wrap
+    number-depth: 2
+    toc-depth: 3
+    callout-appearance: default
+  typst:
+    papersize: us-letter
+    toc: true
+    section-numbering: "1.1"
+
+execute:
+  enabled: false

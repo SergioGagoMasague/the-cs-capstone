@@ -1,0 +1,123 @@
+# The Final Report and the Demo Video {#sec-ch12}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Connect each claim in a report to evidence.
+2. Report a result that missed its goal.
+3. Write a handoff that someone can use without you.
+4. Plan a three-minute demo video.
+:::
+
+## Why it matters
+
+In September, a new team gets your project. They have the report, the repository and the video. By then you may have a new job, and they may not be able to reach you, so they depend on what you wrote down.
+
+Please keep that team in mind when you write. If the report works for them, it will also work for your sponsor and your instructor.
+
+## Concepts
+
+### From plan to result
+
+Most of the text exists. Your work is to change its tense, from what you intended to what is true:
+
+| You have | What to do with it |
+|---|---|
+| Vision page | Keep the problem. Replace the goal with what happened |
+| Requirements | Mark each one: done, partly or dropped, and why |
+| Architecture | Redraw it from the code as it is today |
+| Decisions | Keep them. Add what you would choose differently now |
+| Progress report | Take the evidence and the changes, delete the old plans |
+
+Then read it from the beginning and take out every "we will."
+
+### Every claim has a link
+
+Underline each claim in your report. Next to each one, write where the reader can check it. If you can't, get the evidence or remove the claim.
+
+| Claim | Evidence |
+|---|---|
+| Counting a shelf takes 22 seconds | 30 timed scans, median, table in `docs/timing.csv` |
+| The app counts correctly 92% of the time | 221 of 240 photos, `tests/accuracy.md` |
+| No photo is lost without a signal | Test `offline_restart`, and three Friday counts |
+| Volunteers can use it without training | Four of five finished a first count without help, notes in `docs/visits.md` |
+
+Say how you measured and on how many cases. "221 of 240 photos" tells the reader much more than "92%" alone.
+
+### When you missed the goal
+
+ShelfCount's goal was one volunteer in 45 minutes. This is what the report says:
+
+> The Friday count now takes one volunteer 52 minutes on average (48, 55 and 53 minutes on three Fridays in May). Before, it took four people three hours, so the work went from 12 hours to under one.
+>
+> We did not reach our goal of 45 minutes. Most of the extra time is loose produce, which the app counts wrong and volunteers correct by hand. Without those 30 shelves the average would be about 43 minutes. The next team should start there.
+
+The team gives the three measurements, says clearly that they didn't reach the goal, explains why, and tells the next team where to start. I like this paragraph much more than one that only says the project was a success. Going from 12 hours to 52 minutes is something to be proud of, and the honest part makes it more believable.
+
+### The handoff
+
+Write it for the September team:
+
+1. **What you are getting.** The parts, and where each one lives.
+2. **How to run it.** Point to the README. Don't copy it, or one of the two will be wrong by October.
+3. **Accounts, costs and access.** Who owns the server and the domain, what it costs a month, when something expires. Never the passwords.
+4. **What is broken.** Every known problem, with how to see it.
+5. **What we would do next**, in order, and why.
+
+Please spend some time on number four. I know it isn't fun to write about what doesn't work, but you can save the next team a lot of time.
+
+### The video
+
+Three minutes is short. This plan fits:
+
+| Time | Show |
+|---|---|
+| 0:00 to 0:30 | The problem and who has it. Real place or real people, if you may |
+| 0:30 to 2:00 | The system working, one task from beginning to end |
+| 2:00 to 2:45 | The hardest technical part |
+| 2:45 to 3:00 | What is next, and where to find the code |
+
+Some practical advice:
+
+- Record the demo when the main features work, not in the last week.
+- Sound matters more than image. Use a headset, in a quiet room.
+- Zoom in. Text you can read on your monitor is unreadable on a phone.
+- Write one line for each part, not a script. It sounds more natural when you are not reading.
+- Check with your sponsor before you show their data, their name or their people.
+- Watch it once without sound and once without looking. Both should make sense.
+
+### Questions you should expect
+
+At the Expo, in the final presentation and in interviews, someone will ask the question you hope they don't. Write down the five worst ones and answer them before that day. For most projects they include:
+
+- How is this different from what already exists?
+- What happens when it is wrong?
+- How do you know it works?
+- What would it cost with a thousand users?
+- What part did you do?
+
+"I don't know, but here is how I would find out" is a good answer, and much better than inventing one.
+
+::: {.callout-tip title="Try it on your project"}
+Choose the three most important claims in your report. For each, open the evidence and show it to another team. If it takes you more than a minute to find, it isn't linked well enough. (15 minutes)
+:::
+
+## Common pitfalls
+
+- **A report that still promises.** Look for "will," "plan to" and "in the future."
+- **Screenshots without a sentence.** Say what the reader should notice.
+- **An old diagram.** Compare it with the running system, part by part.
+- **Links that only work for you.** Open them all in a private window.
+
+## Check your understanding
+
+1. Pick a claim in your report. Where can a reader check it?
+2. Write two sentences about a goal your project didn't reach.
+3. What will the next team wish you had told them?
+4. What is the worst question someone could ask about your project? Answer it.
+
+## One last thing
+
+When you finish this chapter, your project is probably almost finished too. You started with a page about someone else's problem, and now there is a system that works and that you can explain to anyone. Not everything went as planned, and you know why. You will use all of this in your next job, whatever it is.
+
+Congratulations. You should be proud of this work.

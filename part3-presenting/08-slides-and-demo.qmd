@@ -1,0 +1,98 @@
+# Slides and the Live Demo {#sec-ch08}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Write slide titles that say something.
+2. Support a title with one picture, chart or number.
+3. Plan a short talk around a demo.
+4. Run a demo that survives a bad network.
+:::
+
+## Why it matters
+
+In a five-minute talk, people will remember one idea and one thing they saw working. Many teams prepare twelve slides, go through them very fast, and get to the demo when there are forty seconds left. It is a pity, because the demo is usually the best part.
+
+Before you make any slides, decide which two things you want people to remember. Then remove everything that doesn't help with those.
+
+## Concepts
+
+### The title is the message
+
+Look at the titles of your slides. If they say Introduction, Architecture and Results, they only tell the audience which part of the talk this is. Instead, write the title as a full sentence that says your point, and use the rest of the slide to support it.
+
+There is research behind this advice. In one study, 110 engineering students saw the same talk with one of two kinds of slides. Those who saw full-sentence titles supported by visuals understood it better and had fewer misconceptions than those who saw typical slides with short titles and bullets [@garner_alley_2013].
+
+| Label | Message |
+|---|---|
+| Problem | Four volunteers lose three hours every Friday |
+| Architecture | Photos wait on the phone until there is a signal |
+| Results | One person now counts everything in 52 minutes |
+| Future work | Loose produce is still counted wrong |
+
+Read only the titles, in order. They should tell the whole story.
+
+![The same result on two slides. The second one can be understood before anyone speaks.](/images/slide-before-after.svg){#fig-slides fig-alt="Two slides side by side. The first is titled Results and has five bullet points. The second is titled One person now does the Friday count in 52 minutes and shows two horizontal bars, 720 person-minutes before and 52 now."}
+
+### One idea, one picture
+
+For each slide, ask what would convince someone that the title is true. That is what goes on it: a photo, a chart, a screenshot of the relevant part, a number in large type.
+
+- If you need two ideas, make two slides. It takes the same time.
+- Text at 24 points or larger. If it doesn't fit, it is too much text.
+- Crop screenshots to the part you talk about.
+- Explain a chart before you give the result: what each axis is, then what to look at.
+- Don't rely on color alone to tell things apart.
+
+### A five-minute plan
+
+| Time | What |
+|---|---|
+| 0:00 | Your one-minute pitch, one or two slides |
+| 1:00 | Demo |
+| 3:00 | The hardest technical part, one or two slides |
+| 4:15 | What doesn't work yet and what comes next |
+| 5:00 | Stop |
+
+I suggest putting the demo in the middle, so you don't run out of time for it. Four or five slides are enough.
+
+### The demo
+
+A demo shows one person doing one thing. Follow the story from your pitch: a volunteer takes a photo, the count appears, one is wrong, they fix it. Skip the login and the settings. I know there are other parts you worked hard on, but save them for the questions.
+
+Say what will happen before you do it. "I'm going to photograph this shelf, and the number at the top should change from 14 to 34." Now the audience knows where to look.
+
+Prepare for it to fail:
+
+1. **Real-looking data, loaded in advance.** No "test123."
+2. **Everything open before you start**: logged in, right screen, notifications off, text enlarged.
+3. **A recording of the same demo**, on the laptop and not in the cloud.
+4. **A rule.** If it isn't working after ten seconds, say "here is the recording" and go on. Please don't debug in front of the audience.
+
+Practice at least once with the network off.
+
+### Speaking
+
+It is normal to be nervous. Practicing aloud a few times helps a lot. Look at the people and not at the screen. The person who built a part should explain it. It is fine if not everyone speaks, but everyone should be ready for questions. If you don't know an answer, say so, and say how you would find out.
+
+::: {.callout-tip title="Try it on your project"}
+Bring three slides. Another team looks at each one for ten seconds and says what the point was. Rewrite the title of the one they got most wrong, and delete one of the three. (15 minutes)
+:::
+
+## Common pitfalls
+
+- **Reading the slides.** People read faster than you speak, so they stop listening.
+- **An agenda slide in a five-minute talk.** You need that time for the demo.
+- **Architecture as the first slide.** Nobody knows yet why they should care.
+- **Ending with "that's it."** End with your result, and leave that slide on the screen during questions.
+
+## Check your understanding
+
+1. Turn "System Overview" into a title that says something about your project.
+2. What two things should people remember from your talk?
+3. What is your rule for when the demo fails?
+4. Which slide could you delete today?
+
+## Further reading
+
+- J. K. Garner and M. P. Alley, *How the Design of Presentation Slides Affects Audience Comprehension* [@garner_alley_2013].

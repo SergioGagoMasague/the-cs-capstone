@@ -1,0 +1,114 @@
+# Requirements Someone Can Test {#sec-ch04}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Turn something a sponsor said into a user story.
+2. Write acceptance criteria that anyone can check.
+3. Find the ambiguity in a requirement.
+4. Put a list of requirements in order.
+:::
+
+## Why it matters
+
+The sponsor said, "It should be fast and easy to use." The team wrote that down as requirement number one. In March, the app takes a minute per shelf. The team thinks that is fast, because it used to be three. Maria thinks it is slow. They can't agree, because nobody wrote down what "fast" means.
+
+A good requirement prevents this conversation. Anyone can read it, look at the app, and say if it is done.
+
+## Concepts
+
+### User stories
+
+A user story is one thing one kind of user can do, and why:
+
+> As a **[user]**, I can **[do something]**, so that **[reason]**.
+
+> As a volunteer, I can photograph a shelf and see the updated count, so that I don't have to write it down.
+
+Please don't skip the reason. It helps you find a simpler way to give people what they need, and sometimes it shows you that nobody needs the story.
+
+Good stories are small, can be built mostly in any order, and can be tested. Wake's checklist for this is INVEST: independent, negotiable, valuable, estimable, small and testable [@wake_invest_2003]. If a story takes more than a week or two, split it.
+
+### Done when
+
+A story tells you what to build. Acceptance criteria tell you when to stop. The simplest way is a short list that begins with "Done when":
+
+> **Done when:**
+>
+> - A shelf of 20 cases is counted in under 30 seconds, from opening the camera to seeing the number.
+> - A wrong count can be corrected by hand in two taps.
+> - If there is no signal, the photo is kept and sent later.
+
+For behavior with several steps, Given, When, Then works well [@north_story]:
+
+> **Given** a volunteer has no signal, **when** they photograph a shelf, **then** the app says the photo is saved, and the count appears once the phone is connected again.
+
+Ask of each line: could someone who isn't on the team check this, yes or no? Write the test for your top five stories at the same time, in a sentence. If you can't say how you would test it, you haven't finished the requirement.
+
+### Finding ambiguity
+
+Everyday language hides choices. Look for these:
+
+| The requirement says | It could mean |
+|---|---|
+| "Volunteers can type or photograph a count." | Either one? Both for the same shelf? Which one wins? |
+| "Show recent counts." | Today's? The last ten? Since the last login? |
+| "Send an alert when stock is low." | To whom, how, and how low? |
+| "The manager can edit and delete counts." | Also other people's? Can it be undone? |
+
+It is hard to see these in your own writing, because you know what you meant. Ask someone from another team to read your requirements and tell you what they understood.
+
+### Limits that aren't features
+
+Some requirements describe the conditions, not the behavior. They are easy to forget and expensive to add later. Go through this list once and keep the ones that matter:
+
+- **Speed:** how long can someone wait?
+- **Devices and places:** old phones, no signal, gloves, poor light?
+- **Privacy:** will you store names, faces or anything about people?
+- **Cost:** who pays for the servers after June?
+- **Accessibility:** can someone use it with a screen reader, or without seeing color?
+
+For ShelfCount, two of these decided the design: the storage room has no Wi-Fi, and the volunteers use phones that are five years old.
+
+### Put them in order
+
+You will probably run out of time before you run out of ideas, so the order matters. Order the stories so that if you stop after any one of them, you have the most useful product you could have built by then.
+
+The first story should go through the whole system, even if it does very little. For ShelfCount that is one shelf, one photo and one number on the screen. You will learn much more from this than from a perfect login page.
+
+### A worked example
+
+At the first meeting, Maria said: *"I just want to know what we have without bothering people all Friday. And please don't lose the counts like the last spreadsheet did."*
+
+The team got three stories and one limit from those two sentences:
+
+1. As a volunteer, I can photograph a shelf and see the updated count, so that I don't have to write it down.
+2. As the manager, I can see the current total for each product, so that I can order without asking anyone.
+3. As the manager, I can see who changed a count and when, so that a mistake can be traced and fixed.
+4. *Limit:* No count is lost if a phone dies or has no signal.
+
+Notice that "don't lose the counts" became both a feature and a limit. Sponsors often mention important things like this very quickly, so take notes, and ask when you are not sure.
+
+::: {.callout-tip title="Try it on your project"}
+Take your most important story. Give it to another team without explaining it, and ask them to write how they would test it. Compare that with what you had in mind. (15 minutes)
+:::
+
+## Common pitfalls
+
+- **Stories about your code.** "As a developer, I want a database" is a task, not a story.
+- **The user is always "the user."** Name the kind of person.
+- **Forty stories.** Ten good stories in the right order are enough to start.
+- **Never changing them.** When you learn something, edit the list and say what changed.
+
+## Check your understanding
+
+1. Rewrite "the app should be easy to use" so that someone could test it.
+2. What does the "so that" part of a story give you?
+3. Find two ambiguities in: "Users can share their results with their team."
+4. Which limits matter for your project? What would happen if you found out in week 9?
+
+## Further reading
+
+- B. Wake, *INVEST in Good Stories, and SMART Tasks* [@wake_invest_2003].
+- D. North, *What's in a Story?* [@north_story].
+- H. Kniberg, *Scrum and XP from the Trenches*, on how a real team turned stories into a plan [@kniberg_scrum].

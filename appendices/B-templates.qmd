@@ -1,0 +1,114 @@
+# Templates {#sec-appB}
+
+Copy these and change them. They are under the MIT License. If your course gives you a template, use that one.
+
+## First email to a sponsor {.unnumbered}
+
+```text
+Subject: [University] student team for [project]: 30 minutes next week?
+
+Dear [name],
+
+We are the [number] students who will work on [project] until [month].
+I am [name], the team lead, and my teammates are copied here.
+
+Could we meet for 30 minutes next week to see [how you do it today]
+and what a good result would look like for you? We are free [two times].
+
+Thank you,
+[name]
+```
+
+## Meeting notes {.unnumbered}
+
+```text
+Notes, [date], with [people]
+
+Agreed:
+To do:        [who] [what] by [when]
+Open:
+Next meeting:
+
+Please reply if we got something wrong.
+```
+
+## Something is late {.unnumbered}
+
+```text
+Hi [name], [thing] won't be ready on [date] as we said.
+[One sentence on why.] For you this means [effect].
+
+We see two options: [A], or [B].
+We would choose [A], because [reason]. Which do you prefer?
+```
+
+## User story {.unnumbered}
+
+```text
+As a [kind of person], I can [do something], so that [reason].
+
+Done when:
+- [something anyone could check]
+- [what happens when it goes wrong]
+
+Test: [one sentence]
+```
+
+## Decision record {.unnumbered}
+
+```markdown
+# [Number]. [What we decided]
+Date:
+
+**Situation.** What forced us to decide, with numbers if we have them.
+**Choice.** What we will do, and what else we considered.
+**Cost.** What gets worse, and why we accept it.
+```
+
+## Review comment {.unnumbered}
+
+```text
+In [place], [what happened when I read it], because [reason].
+You could [one suggestion].
+```
+
+## README {.unnumbered}
+
+````markdown
+# [Name]: [what it does, for whom]
+
+[Picture, or link to the video]
+
+**Status.** [What works. What doesn't.]
+
+## Run it on your computer
+You need [exact versions].
+
+```bash
+[commands to copy]
+```
+
+Open [address]. You should see [what].
+**If [common problem],** [what to do].
+
+## Where things are
+- `app/`   [one line]
+- `api/`   [one line]
+- `docs/`  [one line]
+
+## Tests
+[One command, and what a good result looks like]
+
+## Known problems
+- [Problem, and how to see it]
+
+## Team and license
+````
+
+## Before you send anything {.unnumbered}
+
+- Does the first paragraph say what the reader needs?
+- Can every claim be checked?
+- Does every link open in a private window?
+- Is each thing called by the same name everywhere?
+- Has someone outside the team read it?

@@ -1,0 +1,102 @@
+# Working with a Sponsor {#sec-ch02}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Write a first email that gets a meeting.
+2. Leave a first meeting with the answers you need.
+3. Send meeting notes people use.
+4. Deliver bad news early and clearly.
+:::
+
+## Why it matters
+
+A sponsor agreed to help because the problem is real for them. They also have a full-time job, so your project is one of many things they have to think about. When something goes wrong between a team and a sponsor, it often starts with silence. The team is waiting for access to some data, the sponsor thinks everything is fine, and a month goes by.
+
+You can prevent most of this with short and regular messages. This chapter shows you how to write them.
+
+## Concepts
+
+### The first email
+
+One person sends it, with everyone copied. It has to say who you are, what you want and when. Offer specific times, because "let us know when you are free" gives the other person work to do.
+
+> **Subject:** UC Irvine student team for the stock count project: 30 minutes next week?
+>
+> Dear Ms. Ortiz,
+>
+> We are the five students who will work on your stock count project until June. I am Ana Ruiz, the team lead, and my teammates are copied here.
+>
+> Could we meet for 30 minutes next week to see how you count today and what a good result would look like for you? We are free Tuesday after 2:00, or Thursday from 9:00 to 11:00. We can come to you, and it would help us to see the shelves.
+>
+> Thank you,
+> Ana
+
+Notice the subject line. Maria knows what the email is about before she opens it.
+
+### The first meeting
+
+Use the first meeting to learn about the problem. I know it is tempting to show your ideas right away, but then you will spend the 30 minutes talking about your ideas.
+
+Leave with four answers:
+
+1. **Who will use this**, and can we meet one of them?
+2. **What should they be able to do that they can't do now?**
+3. **What do we need from you**: data, accounts, devices, permission? Who gives it?
+4. **How often do we talk**, and how?
+
+If you only have time for one request, ask them to show you how they do it today. When the ShelfCount team asked it, they saw that volunteers count cases, not cans, and that the storage room has no Wi-Fi. Neither was in the project description, and both changed the design.
+
+### Notes after every meeting
+
+Send them the same day. It takes five minutes, and it helps you find misunderstandings before you build the wrong thing.
+
+> **Notes, Thursday January 21, with Maria Ortiz**
+>
+> **Agreed:** We count cases, not single items. The Friday count is the only one that matters for this year.
+>
+> **To do:** Maria sends the product list by Monday. Ben tests the camera in the storage room by Wednesday.
+>
+> **Open:** Do volunteers use their own phones? Maria will ask.
+>
+> **Next meeting:** Thursday February 4, 10:00, by phone.
+>
+> Please reply if we got something wrong.
+
+What you agreed, who does what by when, what is still open, when you meet next. You don't need to write down the whole conversation.
+
+### Saying something is late
+
+Every project has delays, so don't be afraid of this one. Please say it as soon as you know. In March a sponsor still has time to adjust, but in June there is very little anyone can do.
+
+Say what happened, what it means for them, and what you propose. One apology is enough.
+
+> Hi Maria, the Excel export won't be ready on Friday as we said. The product list has two different codes for about a third of the items, so our export mixes them up. The app still counts correctly, and you can see the numbers on the web page.
+>
+> We see two options. We can finish the export by February 26, if someone can tell us which code is the right one. Or we drop the export for now and work on reading handwritten labels first. We would do the export first. Which do you prefer?
+
+Maria can answer this in one line, and the team can go on.
+
+### When the sponsor goes quiet
+
+Write again after a week, with a shorter message and one question. If a second week passes, tell your instructor. We can often help, but only if we know about it. In the meantime, keep building. Write down the assumption you are making, tell the sponsor in one line, and go on:
+
+> We haven't heard back about the codes, so we are using the six-digit ones for now. Changing it later takes about a day.
+
+::: {.callout-tip title="Try it on your project"}
+Write the notes for your last sponsor or team meeting in the format above, in under 120 words. Send them to someone who was there. Did they agree with everything? (10 minutes)
+:::
+
+## Common pitfalls
+
+- **Asking five questions in one email.** You get one answer. Send the most important one.
+- **Agreeing to a new feature in the meeting.** Say "let us look at what it would replace and tell you on Friday."
+- **Everyone writes to the sponsor.** Choose one person and copy the rest.
+- **Signing something you didn't expect**, such as an NDA. Ask your instructor first.
+
+## Check your understanding
+
+1. Why offer specific times in the first email?
+2. What four answers should you bring back from a first meeting?
+3. Which three things belong in a message about a delay?
+4. Your sponsor asks for a chat feature in week 6. Write your reply.

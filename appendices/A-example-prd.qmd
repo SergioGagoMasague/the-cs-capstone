@@ -1,0 +1,89 @@
+# A Complete Example PRD {#sec-appA}
+
+This is ShelfCount's PRD as the team turned it in, in week 7. It is an example of the length and level of detail to aim for, not a form to fill in. The food bank, the people and the numbers are invented. It isn't perfect. At the end there are some questions to help you find what could be better.
+
+---
+
+**ShelfCount: counting food bank stock with a phone**
+
+*Ana Ruiz (lead), Ben Carter, Chloe Tran, Dev Shah, Emi Sato. Sponsor: Maria Ortiz, Eastside Food Bank. February 19.*
+
+## 1. Vision {.unnumbered}
+
+Every Friday, volunteers at the Eastside Food Bank count what is on about 400 shelves. Four people do it by hand, and it takes them three hours. Counts are often wrong, so Maria Ortiz, who runs the storage room, orders extra to be safe, and some of it is thrown away.
+
+We are building a phone app for those volunteers. They take a photo of a shelf, the app counts the cases, and the total updates. If the count is wrong, they fix it by hand.
+
+By June, one volunteer should finish the Friday count in 45 minutes or less, with no more mistakes than today. We will time real Friday counts to find out.
+
+We will not read expiry dates, place orders, or count anything outside the storage room.
+
+## 2. Requirements {.unnumbered}
+
+Most important first.
+
+1. As a volunteer, I can photograph a shelf and see the updated count, so that I don't have to write it down.
+   *Done when* a shelf of 20 cases is counted in under 30 seconds, from opening the camera to seeing the number.
+2. As a volunteer, I can correct a wrong count, so that the total is right even when the app isn't.
+   *Done when* a correction takes two taps, and the total changes right away.
+3. As a volunteer, I can keep working without a signal, so that I don't lose counts.
+   *Done when* photos taken in airplane mode are sent and counted after reconnecting, once each, even if the phone restarts.
+4. As the manager, I can see the current total for each product, so that I can order without asking anyone.
+   *Done when* a new count appears on the web page within a minute.
+5. As the manager, I can trust the counts, so that I can stop ordering extra.
+   *Done when* the app gets at least 90% of 240 hand-counted photos exactly right.
+6. As the manager, I can see who changed a count and when, so that a mistake can be traced.
+7. As the manager, I can export totals to Excel, so that I can send them to the regional office.
+8. As a volunteer, I can see which shelves are still to be counted, so that two people don't do the same one.
+9. As the manager, I can add a new product, so that I don't need a developer.
+10. As a volunteer, I can use the app in Spanish.
+
+**Limits.** The storage room has no Wi-Fi and a weak signal. Volunteers use phones about five years old. Photos may show people by accident, so we delete them after 30 days. The food bank can pay up to $20 a month for hosting.
+
+## 3. Architecture {.unnumbered}
+
+The diagram is @fig-shelfcount in [Chapter 5](/part2-prd/05-architecture.qmd).
+
+A volunteer photographs a shelf. The app keeps the photo on the phone until the API confirms that it arrived. The API stores the photo and puts a job in the queue. The counting worker takes the job, counts the cases and sends back a number and how sure it is. The API saves the count and the phone shows it. If the worker isn't sure, the app asks the volunteer to check.
+
+**Decision: count on the server, not on the phone.** The volunteers' phones are about five years old, and our model took 14 seconds per photo on one of them. A smaller model was fast enough but got one count in three wrong. *Cost:* we need a server, and counts wait until there is a signal.
+
+**Decision: count cases, not single items.** That is how the food bank orders and stores food. Counting single items would need several photos per shelf. *Cost:* open cases count as full ones, so totals are a little high. Maria said this is fine.
+
+**How we will test the top five**
+
+| # | Test |
+|--|------------------------|
+| 1 | Time 30 real scans in the storage room and report the median |
+| 2 | Automated test, and watch two volunteers do it |
+| 3 | Airplane mode, five photos, restart the phone, reconnect, compare |
+| 4 | Automated test from count to web page |
+| 5 | Run each new model on the same 240 photos, counted by hand |
+
+## 4. Plan {.unnumbered}
+
+**By the final presentation in March:** requirements 1, 2 and 4 work from beginning to end with a real shelf.
+
+| Who | Responsible for |
+|---|---|
+| Ana | Phone app, sponsor contact |
+| Ben | Sending photos without a signal, photo collection |
+| Chloe | Web page, database |
+| Dev | API, hosting, export |
+| Emi | Counting model, accuracy tests |
+
+**Risks.** (1) The model is trained on photos from the web, and the storage room is darker and messier. We will know after the first 60 real photos, on February 26. (2) We have one test phone. If it breaks, we can't check speed.
+
+## AI use {.unnumbered}
+
+We used an AI assistant to fix grammar and to suggest missing requirements. It suggested number 8, which we kept after asking Maria, and a loyalty program, which we didn't.
+
+---
+
+## Questions for a reviewer {.unnumbered}
+
+1. Requirement 5 says 90% must be "exactly right." What does the vision page promise about mistakes? Do the two match? Has the team measured today's mistakes?
+2. Requirements 6 to 10 have no "done when." Is that a problem in week 7?
+3. Which person has too much to do?
+4. What happens to the project if the first 60 photos go badly? Does the plan say?
+5. What would you ask Maria before agreeing to this?

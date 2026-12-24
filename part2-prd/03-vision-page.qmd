@@ -1,0 +1,91 @@
+# The Vision Page {#sec-ch03}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Describe a problem without mentioning your solution.
+2. State a goal with a number and a date.
+3. Say what your project will not do.
+4. Test a vision page on someone outside your team.
+:::
+
+## Why it matters
+
+Ask each person on a new team, separately, to write one sentence about what they are building. The answers are often quite different. One person is building an inventory system, another one a computer vision model, and another one a phone app. They may have been meeting for two weeks without noticing.
+
+The vision page helps you find this out early. It is one page that the whole team agrees on. It is the first page of the **PRD**, the product requirements document, which says what you will build, for whom and why. It is also the page your sponsor will read.
+
+## Concepts
+
+### Five questions, one page
+
+| Question | ShelfCount's answer |
+|---|---|
+| Who has the problem? | Volunteers who count stock at a food bank every Friday |
+| What do they do today, and what does it cost? | Four people count by hand for three hours |
+| What will you build? | A phone app that photographs a shelf, counts the cases and updates the total |
+| How will you know it worked? | By June, one volunteer finishes the Friday count in 45 minutes |
+| What will you not do? | Expiry dates, ordering, and anything outside the storage room |
+
+Answer them in order, in full sentences, and you have a first draft.
+
+### Problem first
+
+This is the hardest part for many of us, because we like to build things and we already have a solution in mind. Compare these two:
+
+> **Weak:** "Food banks lack a modern AI-powered inventory platform."
+
+This one describes a solution. It doesn't tell us who has a problem, or what happens to them because of it.
+
+> **Better:** "Every Friday, four volunteers count about 400 shelves by hand. It takes them three hours, and they make enough mistakes that the manager orders extra to be safe."
+
+Now the reader can picture the problem, and could even think of another way to solve it. That is a good sign. If your problem statement only works with the solution you have in mind, please try again.
+
+### A goal you could miss
+
+With a goal like "improve efficiency" you will never know if you got there. A useful goal has a number, a unit and a date:
+
+> By June, one volunteer finishes the Friday count in 45 minutes or less, with no more mistakes than today.
+
+To write this, the team had to find out how long the count takes today. In June, anyone with a watch can check it. You may not reach your goal, and that is fine. If you know by how much you missed it and why, you still have a good result to explain.
+
+### What you will not do
+
+Teams often skip this part, and I think it is one of the most useful. It is much easier to agree now on what you won't do than to discuss it in April, when you are short of time.
+
+Write down things that someone could reasonably expect from you, and say why you are leaving them out. For example: "We will not read expiry dates, because they are printed in too many places and the food bank checks them by hand anyway."
+
+### A finished example
+
+> **ShelfCount: counting food bank stock with a phone**
+>
+> Every Friday, volunteers at the Eastside Food Bank count what is on about 400 shelves. Four people do it by hand, and it takes them three hours. Counts are often wrong, so Maria Ortiz, who runs the storage room, orders extra to be safe, and some of it is thrown away.
+>
+> We are building a phone app for those volunteers. They take a photo of a shelf, the app counts the cases, and the total updates. If the count is wrong, they fix it by hand.
+>
+> By June, one volunteer should finish the Friday count in 45 minutes or less, with no more mistakes than today. We will time real Friday counts to find out.
+>
+> We will not read expiry dates, place orders, or count anything outside the storage room.
+
+It is about 120 words. There is no mention of React Native, neural networks or the cloud. Those go in the architecture section, for the readers who need them.
+
+### Test it on a stranger
+
+Give the page to someone who doesn't know the project. Take it back after a minute and ask: who is it for, and what are they building? Try not to help them or explain anything. If they get it wrong, that is useful to know, and you can fix the page.
+
+::: {.callout-tip title="Try it on your project"}
+Each person on the team writes one sentence, alone: "We are building ___ for ___ so that ___." Read them aloud. Where they differ, you have found the first thing to discuss. (10 minutes)
+:::
+
+## Common pitfalls
+
+- **Too many users.** If your list says "volunteers, managers, donors and the general public," choose the most important one and start there.
+- **A sales pitch.** Your sponsor already agreed. They want to know that you understood.
+- **Made-up numbers.** If you don't know how long it takes today, go and time it, or say you don't know yet.
+
+## Check your understanding
+
+1. What is wrong with "users lack a mobile app for tracking inventory" as a problem statement?
+2. What three things does a checkable goal have?
+3. Write two things your project will not do, with the reason for each.
+4. Why does the vision page leave out the technology?

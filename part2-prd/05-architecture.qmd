@@ -1,0 +1,101 @@
+# Architecture on One Page {#sec-ch05}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Draw a system diagram that a developer outside your team can read.
+2. Walk a reader through it by following one request.
+3. Record a design decision with its reason and its cost.
+4. Say how the most important parts will be tested.
+:::
+
+## Why it matters
+
+Here is a common architecture diagram: a box called Frontend, a box called Backend, a cylinder called Database, and three logos in a row. It could describe almost any web application, so it doesn't tell the reader much about yours.
+
+A useful diagram answers the questions a new teammate asks on the first day. What are the parts? What moves between them? Where does it break? It should fit on one page, and you should be able to explain it in one paragraph.
+
+## Concepts
+
+### Boxes run, arrows carry
+
+Two rules fix most diagrams:
+
+1. **A box is something that runs or stores**: an app, a service, a worker, a database. React is not a box. The web page you wrote with React is.
+2. **An arrow is data that moves**, and it has a label saying what. Without a label, the reader has to guess.
+
+@fig-shelfcount follows both. Notice that you can tell what happens when a volunteer takes a photo, and what is still possible without a signal.
+
+![ShelfCount's architecture. Every box runs or stores something, and every arrow says what moves.](/images/shelfcount-architecture.svg){#fig-shelfcount fig-alt="Diagram. The phone app sends shelf photos to the API. The API stores photos and puts jobs in a queue. The counting worker takes a job, reads the photo and returns a count. The API saves counts in the database. The manager's web page reads totals from the API. The phone keeps unsent photos when there is no signal."}
+
+Draw the system you have. If a part isn't built yet, you can show it with a dashed outline.
+
+### Follow one request
+
+Next to the diagram, write one paragraph that follows the most important action from beginning to end:
+
+> A volunteer photographs a shelf. The app keeps the photo on the phone until the API confirms that it arrived, so nothing is lost without a signal. The API stores the photo and puts a job in the queue. The counting worker takes the job, counts the cases and sends back a number and how sure it is. The API saves the count and the phone shows it. If the worker isn't sure, the app asks the volunteer to check.
+
+I recommend writing this paragraph even if nobody asks for it. If you get stuck in the middle, you have probably found a problem in the design, and it is much easier to fix it now.
+
+### Write down decisions
+
+In April someone will ask why the counting doesn't run on the phone, and by then it is hard to remember. A decision record helps with this. It is a few lines you write when you decide: the situation, the choice, and what it costs you [@nygard_adr_2011].
+
+> **Decision: count on the server, not on the phone** (February 3)
+>
+> **Situation.** The volunteers' phones are about five years old. Our model took 14 seconds per photo on one of them, and we need the whole shelf under 30.
+>
+> **Choice.** The phone sends the photo and a server counts. We also considered a smaller model on the phone, which was fast enough but got one count in three wrong.
+>
+> **Cost.** We need a server someone pays for, and counts wait until there is a signal. We accept the wait, because the manager only needs totals at the end of the day.
+
+Please don't skip the cost. Every choice has one, so if you can't find it, look again or ask your mentor. Write down the option you rejected too, so the team doesn't have to discuss it again every month.
+
+You don't need many. Record the ones that would be expensive to change: where data lives, what runs where, what you buy and what you build.
+
+### Say how you will test it
+
+End with a line for each of your most important requirements:
+
+| Requirement | How we will test it |
+|---|---|
+| A 20-case shelf in under 30 seconds | Time 30 real scans in the storage room, report the median |
+| Counts are right | Run every new model on the same 240 photos, counted by hand |
+| No count lost without a signal | Airplane mode, five photos, restart the phone, reconnect |
+| Wrong counts can be corrected | Automated test, plus watch two volunteers do it |
+
+It takes about ten minutes to write this table, and it helps you plan. For example, the team found out that they needed 240 photos counted by hand, which takes several Fridays.
+
+::: {.callout-tip title="Try it on your project"}
+Give your diagram to another team and say nothing. Ask them to explain your system back to you. Write down every point where they hesitate or get it wrong, and fix the diagram there. (15 minutes)
+:::
+
+## Design trade-offs
+
+| Kind of diagram | Use it when | Skip it when |
+|---|---|---|
+| System diagram, as above | Always. Start here | |
+| Sequence diagram | The order of messages is the hard part, such as login or payments | One request goes straight through |
+| Data model | Relations between data are complicated | You have four tables |
+| Screen flow | You are discussing the design with users | The reader is a developer |
+
+I prefer one diagram that is up to date over five that are not.
+
+## Common pitfalls
+
+- **Logos in place of names.** Write what each part does in your system.
+- **One box called "AI."** Say what goes in and what comes out.
+- **A diagram from a generator that nobody checked.** Make sure that every part in it exists in your project.
+- **Text too small to read.** If it doesn't fit on a page, show less.
+
+## Check your understanding
+
+1. What should every arrow in the diagram have?
+2. Write the "cost" line for one decision your team already made.
+3. Follow your most important user action through your diagram. Where did you hesitate?
+4. Which of your requirements would be hardest to test? What do you need to prepare now?
+
+## Further reading
+
+- M. Nygard, *Documenting Architecture Decisions* [@nygard_adr_2011]. Two pages, and itself written as a decision record.

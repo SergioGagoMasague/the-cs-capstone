@@ -1,0 +1,89 @@
+# The Progress Report {#sec-ch09}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Report status so that a reader can check it.
+2. Explain a change of plan without sounding defensive.
+3. Write a plan for the next period that you could actually follow.
+:::
+
+## Why it matters
+
+Many progress reports say something like "the project is about 80% complete." It sounds good, but it doesn't help the reader much. 80% of what? Maybe the most difficult part is still missing.
+
+A progress report answers three questions. What works? What changed? What happens next? Your instructor and your sponsor want to help you, and with these three answers they will know where you need it.
+
+## Concepts
+
+### It grows from the PRD
+
+You don't start from zero. The PRD says what you planned. The progress report goes after it, in the same file, and says where you are. At the end, both become the final report, as in @fig-onefile.
+
+![One file for the whole project. Each document builds on the one before it.](/images/one-file.svg){#fig-onefile fig-alt="Three stacked documents growing from left to right. The PRD has vision, requirements, architecture and plan. The progress report adds status, changes and next plan. The final report corrects the earlier sections and adds results and handoff."}
+
+Correct the PRD where it is no longer true. If the reader finds the old design on page 3 and the new one on page 7, they won't know which one is right.
+
+### Status by requirement
+
+Go through your requirements and give each one a state and the evidence for it. Use only three states:
+
+| # | Requirement | State | Evidence |
+|--|--------------|------|----------------|
+| 1 | Photograph a shelf and see the count | Works | Demo at 1:20 in the recording |
+| 2 | Correct a wrong count by hand | Works | Automated test, watched two volunteers |
+| 3 | No count lost without a signal | Partly | Works in airplane mode, fails if the phone restarts |
+| 4 | Manager sees totals | Works | Link to the page |
+| 5 | Counts are right 90% of the time | Partly | 78% now (47 of 60 photos) |
+| 6 | Export to Excel | Not started | Waiting for the product codes |
+
+"Partly" always needs a sentence saying which part. If something works only on Dev's laptop, it is "partly."
+
+### What went wrong, plainly
+
+Every project has something to write here, so please don't leave it out. People who build software expect problems, and they will trust you more if you talk about them. Say what happened, what you did, and what it changed:
+
+> Our first model was trained on supermarket photos from the web, where shelves are neat and well lit. In the storage room it got half the counts wrong. We are now collecting our own photos on Fridays. We have 60 and want 240. This took two weeks we had planned for the export, so the export moves to spring.
+
+This paragraph doesn't blame anyone. It shows that the team understands the problem and is already working on it.
+
+### Changes
+
+List them in a few lines. For each one, say what changed and why.
+
+> - **Counting moved from the phone to a server**, because it took 14 seconds on the volunteers' phones.
+> - **We count cases, not single items**, because that is what the food bank does.
+> - **Expiry dates are out.** They were never in the PRD, but the sponsor asked in February and we agreed to leave them for next year.
+
+### A plan you could follow
+
+"Finish the app, improve accuracy, test" is not a plan yet. Add the order, the names and the dates:
+
+> 1. Reach 240 photos and retrain the model (Ben and Emi, by April 16).
+> 2. Fix the restart problem (Ana, by April 9).
+> 3. Export to Excel (Dev, by April 23).
+> 4. Time three real Friday counts (everyone, May 7, 14 and 21).
+>
+> **If we run out of time**, we drop the export. Maria agreed on March 11.
+>
+> **Biggest risk:** the model doesn't reach 90%. Then the app will ask volunteers to confirm more shelves, which costs time but not accuracy.
+
+Please include the last two lines. They show that you have thought about what could go wrong.
+
+::: {.callout-tip title="Try it on your project"}
+Each person writes the state of every requirement alone: works, partly or not started. Compare. Any row where you disagree is one where someone should open the app and look. (15 minutes)
+:::
+
+## Common pitfalls
+
+- **Listing activity.** "Held weekly meetings and researched frameworks" is what you did, not what you have.
+- **Percentages without a count.** 78% of what? Say 47 of 60.
+- **A plan with more in it than you did last quarter.** You have the same number of hours, and now there is a poster too.
+- **Surprises.** If your sponsor learns about a big problem from the report, you waited too long.
+
+## Check your understanding
+
+1. What is wrong with "80% complete"?
+2. Write one honest "partly" line for your project.
+3. What will you drop if you run out of time? Who agreed to it?
+4. Why correct the PRD when you write the progress report?

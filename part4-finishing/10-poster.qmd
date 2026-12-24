@@ -1,0 +1,98 @@
+# The Poster and the Expo {#sec-ch10}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Design a poster for someone who is walking past.
+2. Write a title that explains the project.
+3. Turn report sections into pictures and short text.
+4. Talk with visitors who know a lot, a little or nothing about your field.
+:::
+
+## Why it matters
+
+At an Expo there are dozens of posters in one room. A visitor walks by yours in a few seconds and decides whether to stop. Many posters lose visitors at that moment, because they look like a report printed on a large page, with six columns, small text, and a title that is just the name of the app.
+
+Your poster only needs to start the conversation. You will be there to explain the rest.
+
+## Concepts
+
+### Three distances
+
+| Distance | Time | What the visitor should get | What does it |
+|---|---|---|---|
+| Walking past | 10 seconds | What it is and who it is for | Title and one large picture |
+| Standing in front | 60 seconds | The problem, your solution, one result | Short text, one number |
+| Talking with you | 3 minutes | How it works and how you know | Diagram, chart, demo |
+
+Design them in that order, because a visitor who walks past will never see the details.
+
+![A poster sketch. One picture dominates, and each of the other sections has a single job.](/images/poster-sketch.svg){#fig-poster fig-alt="Poster layout. A large title across the top reads ShelfCount: counting food bank shelves from a phone photo, for volunteers. A large photo area fills the center left. Around it are small sections for the problem, how it works, the result with the number 52 minutes, what doesn't work yet, and a QR code. A white box for the team number is in the top right corner."}
+
+### The title
+
+The title is the largest text on the poster, so it has to do the most work:
+
+> **Name: what it does, for whom**
+
+| Weak | Better |
+|---|---|
+| ShelfCount | ShelfCount: counting food bank shelves from a phone photo |
+| An AI-Powered Inventory Management Solution | One volunteer, one phone, one hour: a faster stock count for food banks |
+
+### One big picture
+
+Choose the one image that shows what your project does: the app over a real shelf, a before and after, the device in someone's hand. Give it about a third of the poster. Please avoid login screens and logos.
+
+### Four to six sections
+
+More than six and the visitor doesn't know where to start. Take them from your report, and change their form:
+
+| In the report | On the poster |
+|---|---|
+| Two paragraphs on the problem | One sentence and one number |
+| Architecture section | The diagram, simplified, with labels you can read from a meter away |
+| Results section | One chart and one sentence saying what it means |
+| Limitations | One honest line |
+| Repository and video links | A QR code |
+
+Then cut half the words. Paragraphs become labels. If a sentence doesn't help the visitor decide where to look next, it goes.
+
+### Say how you know
+
+It is not enough to say that you built it. Put at least one number or observation on the poster, and say what it means:
+
+> **52 minutes** instead of 12 hours of work. Average of three real Friday counts, one volunteer.
+
+### Ready to print
+
+- Use one main color and one accent. Keep the accent for the thing you most want seen.
+- Set the page size before you start, not at the end.
+- Check every image at 100% zoom. If it is blurry on the screen, it will be blurry in print.
+- Print it on letter paper and hold it at arm's length. If you can't read it, neither can a visitor.
+
+### At the Expo
+
+The Expo is an exciting day, and you have worked hard to get there. Invite your friends and family, and enjoy it.
+
+Stand beside the poster and not in front of it. Let people look for a few seconds, then ask something easy: "Have you ever volunteered at a food bank?" Give the 30-second version and stop. If they stay, show the demo. If they ask how it works, go to the diagram.
+
+Judges, sponsors and children will all come. Watch their faces and change your words. Take turns, so that two people are always there and nobody stands for the whole event. Have the demo running before the doors open, with the recording ready.
+
+::: {.callout-tip title="Try it on your project"}
+Sketch your poster on paper: the title, one big picture and at most six boxes. Hold it up for another team for ten seconds, then hide it. Ask what the project does and for whom. (15 minutes)
+:::
+
+## Common pitfalls
+
+- **Starting in the design tool.** It is easy to spend two hours on fonts before you know what the poster has to say. Start on paper.
+- **Equal boxes.** If everything has the same size, nothing is important.
+- **Tiny screenshots.** Crop to the part that matters and make it big.
+- **Everything about the technology, nothing about the person.** Who is it for?
+
+## Check your understanding
+
+1. Write your title in the form "name: what it does, for whom."
+2. What is your one big picture? Why that one?
+3. What number will you show, and how did you measure it?
+4. A visitor says "So it's just a camera app?" What do you say?

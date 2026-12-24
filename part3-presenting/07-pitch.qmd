@@ -1,0 +1,83 @@
+# The One-Minute Pitch {#sec-ch07}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Explain your project in one minute without slides.
+2. Change it for a recruiter, an engineer or a neighbor.
+3. Turn your part of the project into an interview answer.
+:::
+
+## Why it matters
+
+"So, what are you working on?" You will hear it from recruiters, from your sponsor's boss, at the Expo and at family dinners. You will usually have about a minute to answer.
+
+You don't need to explain everything in that minute. If the other person asks you a second question, your pitch worked.
+
+## Concepts
+
+### An order that works
+
+1. **Who has the problem, and what it costs them.**
+2. **What you built**, in one sentence.
+3. **The hardest part, and what you did about it.**
+4. **What works today.**
+
+Spoken by Ben, it takes about 45 seconds:
+
+> You know how food banks run on volunteers? At the one we work with, four people spend three hours every Friday counting boxes on shelves. We built a phone app that does it from a photo. The hard part was that the storage room has no signal and the phones are old, so I wrote the piece that keeps photos on the phone and sends them later without losing or repeating any. Last Friday one person did the whole count in under an hour.
+
+He says "I" for his own work and "we" for the team's. He uses numbers a listener can picture. He stops at a point where the obvious next question is "how does it count from a photo?"
+
+### Same project, different listener
+
+Keep the order and change the third part.
+
+| Listener | What they want to know | So Ben says |
+|---|---|---|
+| Recruiter | What can you do? | "I designed how the app works offline and tested it by killing the phone in the middle of a scan." |
+| Engineer | Was it hard, and why? | "Every photo gets an ID on the phone, so if it is sent twice the server counts it once." |
+| Sponsor's boss | What do we get? | "Eleven volunteer hours back every Friday." |
+| Your neighbor | What is it? | "You take a photo of a shelf and it tells you how many boxes there are." |
+
+When you don't know who you are talking to, start with the neighbor version. You can always add more detail if they ask.
+
+### Your story in an interview
+
+Interviewers ask for stories: "Tell me about a hard problem you solved," "Tell me about a disagreement in your team." A common way to structure the answer is STAR: situation, task, action, result [@mit_capd_star]. Spend most of the time on the action, because that is the part about you.
+
+> **Situation.** Our app lost counts when the storage room had no signal.
+>
+> **Task.** I was responsible for making sure that never happened.
+>
+> **Action.** I first reproduced it, by scanning in airplane mode and restarting the phone. Then I gave each photo an ID when it is taken and kept it on the phone until the server confirmed that exact ID. I wrote a test that cuts the connection at each step, and it found one more case, where the confirmation itself got lost.
+>
+> **Result.** In three Friday counts, about 1,200 photos, we lost none.
+
+I recommend writing down three or four of these stories while you still remember the details. Include one about something that went wrong and what you changed. Interviewers often ask about it.
+
+### Practicing
+
+It is normal to feel strange the first time. Please practice aloud, with another person and a timer. Reading it silently is not the same, because we write longer sentences than we speak. Don't memorize it word by word. Memorize the four points and the first sentence, and let the rest change every time.
+
+::: {.callout-tip title="Try it on your project"}
+In groups of three from different teams: one speaks for a minute, one listens, one keeps time. The listener then says who has the problem and what was built. If they can't, the speaker tries again. Rotate. (15 minutes)
+:::
+
+## Common pitfalls
+
+- **Starting with the technology.** "It's a React Native app with a Python backend" is not very interesting yet, even for an engineer. Start with the person who has the problem.
+- **"We" all the way through.** The recruiter wants to know what you did.
+- **Going on after a minute.** Stop, and let them ask.
+- **Hiding what doesn't work.** "It still has trouble with loose produce, and that's what I'm on now" makes the rest more believable.
+
+## Check your understanding
+
+1. What are the four parts of the pitch?
+2. Write your first sentence. Does it mention a person?
+3. Give the third part of your pitch twice, for a recruiter and for an engineer.
+4. In a STAR answer, which part should be longest, and why?
+
+## Further reading
+
+- MIT Career Advising & Professional Development, *Using the STAR Method* [@mit_capd_star], with a worksheet.
