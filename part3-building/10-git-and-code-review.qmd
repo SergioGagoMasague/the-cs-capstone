@@ -1,0 +1,126 @@
+# Git and Code Review {#sec-ch10}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Follow one simple Git workflow as a team.
+2. Make pull requests that someone can review in ten minutes.
+3. Review a teammate's code in a useful way.
+4. Let the computer check what it can check.
+:::
+
+## Why it matters
+
+You probably know Git already, at least for your own code. In a team, Git does something else for you: it keeps a version that always works, and it makes sure that at least two people have seen every change.
+
+It is also the record of who did what. Your instructor will look at it, and maybe a recruiter too.
+
+## Concepts
+
+### One workflow
+
+There are many Git workflows, and teams can spend a long time discussing them. For a team of five I recommend the simplest one, usually called GitHub flow [@github_flow]:
+
+1. `main` always works. Nobody pushes to it directly.
+2. For each task, create a **branch** from `main`.
+3. Commit your changes, and push the branch.
+4. Open a **pull request** and ask one person to review it.
+5. When it is approved and the checks pass, **merge** it and delete the branch.
+
+```bash
+git switch main && git pull
+git switch -c keep-photos-after-restart
+# ...work, with small commits...
+git push -u origin keep-photos-after-restart
+```
+
+A branch should live for one to three days. After two weeks it will be very different from `main`, and merging it will be painful. If the feature isn't finished, merge the part that works and hide the button.
+
+On the first day, protect `main` in the repository settings, so that a review is required. Then nobody has to remember the rule.
+
+### Small pull requests
+
+Google's advice to its engineers is that about 100 lines is usually a reasonable size for a change, and 1,000 lines is usually too large [@google_small_cls]. The reason is simple. A person can review 100 lines carefully. With 1,000 lines, they will look at the first file and write "LGTM."
+
+A good description answers what, why, and how to check it:
+
+> **Keep unsent photos after the phone restarts**
+>
+> Photos were kept in memory, so they were lost if the phone restarted without a signal. Now they are saved in the app's database until the server confirms them.
+>
+> **To check:** turn on airplane mode, take a photo, restart the phone, open the app. The photo should say "waiting."
+>
+> Closes #41. Not included: a limit on how many photos can wait (#47).
+
+### Reviewing code
+
+The advice in @sec-ch08 works for code too: say where, say what and why, and suggest one thing. When you review, look for the following, in this order:
+
+1. **Does it do what the description says?** Get the branch and try it, at least for anything a user can see.
+2. **What happens when something goes wrong?** No signal, an empty list, the same request twice.
+3. **Will I understand this in two months?** Names, a function that is too long, a missing comment about *why*.
+4. **Is there a test** for the part that could break?
+
+Let a tool take care of spaces and quotes. Don't spend a human review on them.
+
+| Comment | Better |
+|---|---|
+| "This is wrong." | "If `photos` is empty, line 32 fails. Can we return early?" |
+| "Why did you do it like this?" | "I expected this to use `outbox.add`. Is there a reason to write directly to the table?" |
+| "LGTM" | "I tried it with airplane mode and a restart, and it works. I like the name `pending`." |
+
+Please review within one day. A teammate who waits three days for a review will start something else, and then you will have five things open and none finished.
+
+### Conflicts
+
+A merge conflict only means that two people changed the same lines. Don't guess which version is right. Call the other person, look at it together, and run the tests after you fix it. If you have conflicts every week, your branches live too long, or two people own the same file.
+
+### Let the computer check
+
+**Continuous integration** (CI) runs your checks every time someone opens a pull request. GitHub Actions can do it with a small file:
+
+```yaml
+# .github/workflows/checks.yml
+name: checks
+on: [pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: ruff check .
+      - run: pytest
+```
+
+Set this up in the first two weeks, even if you only have one test. It is easy to add tests later, and difficult to add the habit.
+
+### Code from AI assistants
+
+Many of you will write part of your code with an AI assistant. The rule is the same as for any other code: the person who opens the pull request has read it, has run it, and can explain every line. "The AI wrote it" is not an answer in a review, and it won't be one in an interview either.
+
+::: {.callout-tip title="Try it on your project"}
+Look at the last three pull requests of your team. How many lines did each one have? Does the description say how to check it? What did the reviewer write? Choose one thing to improve this week. (10 minutes)
+:::
+
+## Common pitfalls
+
+- **Approving without opening the code**, because the author is your friend or the deadline is tonight.
+- **One huge pull request in the last week**, called "final changes."
+- **Working under a teammate's account**, or never setting your name in Git. Then nobody can see your work. Check it with `git config user.email`.
+- **Committing keys or passwords.** See @sec-ch16 for what to do.
+
+## Check your understanding
+
+1. Why should a branch live only a few days?
+2. Write the "to check" part for the last change you made.
+3. Rewrite "LGTM" as a useful comment on a real pull request.
+4. What does your CI check today? What should it check?
+
+## Further reading
+
+- GitHub Docs, *GitHub Flow* [@github_flow].
+- Google Engineering Practices, *Small CLs* [@google_small_cls].

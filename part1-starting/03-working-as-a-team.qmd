@@ -1,0 +1,90 @@
+# Working as a Team {#sec-ch03}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Agree with your team on how you will work, before there is a problem.
+2. Give every part of the project an owner.
+3. Notice early when someone is stuck or missing, and talk about it.
+4. Know when to ask your instructor for help.
+:::
+
+## Why it matters
+
+When students write about their capstone course at the end, the hardest complaints are rarely about the technology. They are about teammates: someone who did very little, someone who disappeared for weeks, someone who did everything alone and then felt angry about it.
+
+These problems are normal, and most of them are easier to solve in week 3 than in week 9. This chapter is about seeing them early.
+
+## Concepts
+
+### Four things to agree on in the first meeting
+
+It takes about twenty minutes. Write down the answers and put them where everyone can find them.
+
+1. **Where do we talk?** One channel for the team. If half of the messages are in Discord and the other half in texts, people will miss things.
+2. **How fast do we answer?** For example, within one day during the week.
+3. **When do we meet?** One fixed time every week, with everyone. Check it against exams and jobs now.
+4. **What do we do if someone can't finish something?** Agree that saying it early is always fine.
+
+ShelfCount's agreement fits in five lines:
+
+> We use the Discord channel `#shelfcount` for everything. We answer within a day, except on Sundays. We meet on Tuesdays at 5:00 in the library, 45 minutes. If you can't finish something, say it in the channel at least two days before. If someone doesn't answer for three days, Ana calls them, and after a week we tell our instructor.
+
+The last sentence looks strict, but nobody will feel singled out later, because everyone agreed to it when there was no problem.
+
+### Every part has an owner
+
+An owner is the person who knows the state of that part and makes sure it moves. It doesn't mean that they do all the work alone. For each part, choose an owner and a second person who understands it, so the project doesn't stop if someone gets sick.
+
+| Part | Owner | Second person |
+|---|---|---|
+| Phone app | Ana | Ben |
+| Working without a signal, photos | Ben | Ana |
+| Web page and database | Chloe | Dev |
+| API and hosting | Dev | Chloe |
+| Counting model and accuracy tests | Emi | Ben |
+
+One person is also the **team lead**. The lead is not the boss. They write to the sponsor, keep the meetings short, and ask about things that are not moving. You can rotate this role if you want, but at any moment it should be clear who has it.
+
+### Respect, inclusion and honesty
+
+You didn't choose each other, and you have different skills, schedules and ways of talking. Some people think aloud and some need time before they speak. A few simple habits help a lot:
+
+- Ask the quiet person directly: "Emi, what do you think?"
+- Don't give all the writing or all the design to the same person, and don't assume who wants what. Ask.
+- Say when you don't understand something. There is usually someone else who doesn't either.
+- Be honest about what you finished. "I didn't have time this week" is much better than "it's almost done."
+
+### When someone is missing
+
+First, look at facts and not at feelings. Open the repository. When was their last finished piece of work? If it has been two weeks, talk to them now. In one capstone team, two months went by before anyone noticed.
+
+Talk in private, and start with a question:
+
+> "Hi Dev, I saw that the export hasn't moved since the 8th. Is everything OK? Is there something blocking you, or should we split it differently?"
+
+Very often there is a reason: a sick parent, another course, or a bug they were embarrassed to ask about. Agree on one small thing they will finish by a date. If that doesn't work, tell your instructor. This isn't getting someone in trouble. We can only help while there is still time.
+
+### When you disagree
+
+Two good engineers will often want different things. If the decision is easy to change later, pick one and move on. If it is expensive to change, give each option a short test: "Let's both try it for two hours, and compare on Thursday with the same ten photos." Then write down the decision and the reason, as in @sec-ch07.
+
+If you still can't agree, the owner of that part decides, and everyone supports the decision.
+
+::: {.callout-tip title="Try it on your project"}
+Write your team's agreement in five lines or fewer, using the four questions above. Then each person says one thing they are good at and one thing they want to learn. Use the answers to choose owners. (20 minutes)
+:::
+
+## Common pitfalls
+
+- **One person does everything.** It feels faster in week 3. By week 8 that person is tired, and nobody else understands the code.
+- **Splitting by layers and meeting at the end.** The app, the server and the model all work alone, and nothing works together. Connect them in the first weeks.
+- **Talking about a teammate, and not with them.**
+- **Waiting for the peer evaluation** to say that something is wrong. Please say it when it happens.
+
+## Check your understanding
+
+1. What does the owner of a part do? What don't they have to do?
+2. Look at your repository. Who hasn't finished anything in the last two weeks?
+3. Write the first message you would send to that person.
+4. Your team disagrees about which database to use. How will you decide?

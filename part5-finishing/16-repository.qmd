@@ -1,4 +1,4 @@
-# The Repository as Evidence {#sec-ch11}
+# The Repository as Evidence {#sec-ch16}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:

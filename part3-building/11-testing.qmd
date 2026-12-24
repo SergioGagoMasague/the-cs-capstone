@@ -1,0 +1,136 @@
+# Testing What Matters {#sec-ch11}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Decide what to test first when you can't test everything.
+2. Write a unit test, and use test-driven development when it helps.
+3. Test the whole system, including what happens when something fails.
+4. Test with real users.
+5. Measure a part that uses AI.
+:::
+
+## Why it matters
+
+Every team tests. The question is when, and who is watching. If you don't look for the problems, your sponsor will find them, or they will appear during the demo.
+
+You won't have time to test everything, and you don't need to. Think about what would hurt the most if it failed, and begin there.
+
+## Concepts
+
+### Start from your requirements
+
+In your PRD you wrote how you will test the most important requirements (@sec-ch07). That is your test plan. For each one, ask two questions: how likely is it to break, and how bad would it be?
+
+For ShelfCount, a wrong color on a button is annoying. A lost count means that the manager orders the wrong food and stops trusting the app. So the team wrote most of their tests around the counts, and almost none around the buttons.
+
+### Three levels
+
+| Level | What it checks | Speed | How many |
+|---|---|---|---|
+| **Unit** | One function or class, alone | Very fast | Many |
+| **Integration** | Two or more parts together, with a real database or queue | Seconds | Some |
+| **End to end** | The whole path, as a user would do it | Slow, and breaks easily | A few, for the main path |
+
+Unit tests alone are not enough. In many student projects every part works, and the problem is between the parts. If you only have time for one automated test this week, write one that goes from the photo to the total on the web page.
+
+### A unit test
+
+A good test has a name that says what should happen, and three parts: prepare, do, check.
+
+```python
+def test_same_photo_sent_twice_is_counted_once():
+    store = CountStore()                                # prepare
+    store.add(photo_id="p1", shelf="A-14", cases=34)
+
+    store.add(photo_id="p1", shelf="A-14", cases=34)    # do
+
+    assert store.total("A-14") == 34                    # check
+    assert len(store.history("A-14")) == 1
+```
+
+When this test fails, its name already tells you what is broken.
+
+### Writing the test first
+
+In **test-driven development** (TDD) you write the test before the code [@beck_tdd]:
+
+1. Write a small test and see it fail (red).
+2. Write the simplest code that makes it pass (green).
+3. Clean up the code, with the test protecting you (refactor).
+
+It feels slow at first. It helps because you have to decide what the code should do before you think about how. I suggest trying it for logic with clear rules, such as adding up counts or checking permissions. For a screen that you are still designing, it is usually too early.
+
+There is one moment when you should always write the test first: when you fix a bug. Write a test that shows the bug, see it fail, and then fix it. That bug won't come back without telling you.
+
+### Try to break it
+
+Users will do things that you didn't imagine. Before they do, spend one hour as a team trying to break your own system. Give each person a different part from the one they built, because we are all too kind to our own code.
+
+- No signal, slow signal, or losing the signal in the middle
+- Press the button twice, quickly
+- Nothing in the list, or ten thousand things in it
+- Names with accents, emoji, or an apostrophe
+- Two people changing the same thing at the same time
+- The phone restarts, or the battery dies
+
+Write each problem as an issue, with the steps to see it again.
+
+### Testing with real people
+
+Three or four real users will show you things that no automated test can. You don't need a laboratory:
+
+1. Give them a task and not instructions: "Please count this shelf."
+2. Ask them to think aloud.
+3. Stay quiet. This is the difficult part. When they get stuck, count to ten before you help.
+4. Write down where they stopped and what they said.
+
+> **Friday April 30, volunteer 3.** Took the photo and then waited. Didn't see that the number at the top had changed. Asked: "Did it work?" *Idea: show the new count large, in the middle, for two seconds.*
+
+That note is worth more than a survey where everyone gives you four stars out of five. Ask for permission before you record anyone, and don't write down names if you don't need them.
+
+### Parts that use AI
+
+A model is never simply right or wrong. It is right some of the time, so test it with numbers:
+
+- **Keep a fixed set of examples with the correct answers**, and never use them for training. ShelfCount has 240 photos counted by hand.
+- **Measure every new version on the same set**, and write down the result. Then you know if it really got better.
+- **Look at the errors one by one.** ShelfCount's total was 92%, but almost all the errors were loose produce. The average didn't show it.
+- **Decide what the system does when the model is wrong**, because it will be. ShelfCount asks the volunteer to check when the model isn't sure.
+
+If you use a large language model through an API, the same idea works. Save 30 to 50 real questions with a description of a good answer, and run them again each time you change the prompt or the model.
+
+### Before a release
+
+Before a demo or a delivery to your sponsor, one person who didn't write the code goes through a short list, on a real device and not on the developer's laptop:
+
+> 1. Fresh install, following the README.
+> 2. Main path: photo, count, correction, total on the web page.
+> 3. Airplane mode, two photos, reconnect.
+> 4. The three bugs we fixed last week.
+>
+> *May 20, Chloe. All fine except 3: the second photo took four minutes. Issue #88.*
+
+This takes twenty minutes, and it goes directly into your progress report as evidence.
+
+::: {.callout-tip title="Try it on your project"}
+What is the worst thing that could happen if one part of your system failed without anyone noticing? Write one automated test for it this week. Then swap with another team, and try to break each other's system for 15 minutes.
+:::
+
+## Common pitfalls
+
+- **Testing only the case that works.** Your demo already covers that one.
+- **Tests that depend on each other**, or on the internet. They fail for no reason, and people stop looking at them.
+- **Chasing a coverage number.** 90% coverage of the easy parts is worth less than one test of the difficult part.
+- **Leaving all the testing for the end**, when there is no time to fix what you find.
+
+## Check your understanding
+
+1. Which failure would hurt your sponsor the most? Do you have a test for it?
+2. Why can all the unit tests pass while the system doesn't work?
+3. You found a bug. What do you write first?
+4. If your project uses a model, what is your fixed set of examples?
+
+## Further reading
+
+- K. Beck, *Test-Driven Development: By Example* [@beck_tdd].

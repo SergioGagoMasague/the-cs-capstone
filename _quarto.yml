@@ -4,7 +4,7 @@ project:
 
 book:
   title: "Explaining What You Build"
-  subtitle: "Writing and presenting a software project, from the vision page to the handoff"
+  subtitle: "Planning, building and presenting a software project with a team and a sponsor"
   author: "Sergio Gago-Masagué"
   date: last-modified
   date-format: "MMMM YYYY"
@@ -17,26 +17,33 @@ book:
     left: "© Sergio Gago-Masagué · Text CC BY 4.0 · Code MIT"
   chapters:
     - index.qmd
-    - part: "Part I — Before You Write"
+    - part: "Part I — Starting the Project"
       chapters:
-        - part1-foundations/01-writing-for-a-reader.qmd
-        - part1-foundations/02-working-with-a-sponsor.qmd
-    - part: "Part II — The PRD"
+        - part1-starting/01-writing-for-a-reader.qmd
+        - part1-starting/02-working-with-a-sponsor.qmd
+        - part1-starting/03-working-as-a-team.qmd
+        - part1-starting/04-planning-in-short-cycles.qmd
+    - part: "Part II — Deciding What to Build"
       chapters:
-        - part2-prd/03-vision-page.qmd
-        - part2-prd/04-requirements.qmd
-        - part2-prd/05-architecture.qmd
-        - part2-prd/06-reviewing.qmd
-    - part: "Part III — Presenting and Reporting"
+        - part2-prd/05-vision-page.qmd
+        - part2-prd/06-requirements.qmd
+        - part2-prd/07-architecture.qmd
+        - part2-prd/08-reviewing.qmd
+    - part: "Part III — Building It"
       chapters:
-        - part3-presenting/07-pitch.qmd
-        - part3-presenting/08-slides-and-demo.qmd
-        - part3-presenting/09-progress-report.qmd
-    - part: "Part IV — Finishing"
+        - part3-building/09-designing-parts.qmd
+        - part3-building/10-git-and-code-review.qmd
+        - part3-building/11-testing.qmd
+    - part: "Part IV — Presenting and Reporting"
       chapters:
-        - part4-finishing/10-poster.qmd
-        - part4-finishing/11-repository.qmd
-        - part4-finishing/12-final-report-and-video.qmd
+        - part4-presenting/12-pitch.qmd
+        - part4-presenting/13-slides-and-demo.qmd
+        - part4-presenting/14-progress-report.qmd
+    - part: "Part V — Finishing"
+      chapters:
+        - part5-finishing/15-poster.qmd
+        - part5-finishing/16-repository.qmd
+        - part5-finishing/17-final-report-and-video.qmd
   appendices:
     - appendices/A-example-prd.qmd
     - appendices/B-templates.qmd

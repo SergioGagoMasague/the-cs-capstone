@@ -1,4 +1,4 @@
-# The Final Report and the Demo Video {#sec-ch12}
+# The Final Report and the Demo Video {#sec-ch17}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:

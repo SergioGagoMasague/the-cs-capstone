@@ -1,6 +1,6 @@
 # Explaining What You Build
 
-*Writing and presenting a software project, from the vision page to the handoff.* A short open textbook for computer science students who build a real project in a team.
+*Planning, building and presenting a software project with a team and a sponsor.* A short open textbook for computer science students who build a real project in a team.
 
 - Text and figures: [CC BY 4.0](LICENSE-TEXT.md)
 - Templates and code: [MIT](LICENSE-CODE.md)
@@ -20,10 +20,11 @@ quarto render             # website (_book/) and PDF
 ```
 _quarto.yml            book configuration (chapter order, formats)
 index.qmd              preface
-part1-foundations/     writing for a reader, working with a sponsor
+part1-starting/        writing, sponsors, teamwork, planning
 part2-prd/             vision, requirements, architecture, reviewing
-part3-presenting/      pitch, slides and demo, progress report
-part4-finishing/       poster, repository, final report and video
+part3-building/        design, Git and code review, testing
+part4-presenting/      pitch, slides and demo, progress report
+part5-finishing/       poster, repository, final report and video
 appendices/            a complete example PRD, templates
 images/                figures (SVG)
 ```

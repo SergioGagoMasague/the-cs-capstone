@@ -1,0 +1,118 @@
+# Planning in Short Cycles {#sec-ch04}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Turn requirements into a backlog, and a backlog into two weeks of work.
+2. Write tasks that are small enough to finish.
+3. Agree on what "done" means.
+4. Run a short check-in, a review and a retrospective.
+5. Handle risks and changes of scope.
+:::
+
+## Why it matters
+
+At the beginning of a project you know less about it than you ever will again. If you make a detailed plan for six months at that moment, most of it will be wrong, and you will find out late.
+
+The usual answer in industry is to plan a little, build a little, show it to someone, and plan again. **Scrum** is the best-known way of doing this. In Scrum, the work is divided into **sprints**, short periods of a month or less, and each one ends with something that works [@scrum_guide_2020]. For a student team, two weeks is a good length.
+
+You don't need all of Scrum. You have other courses, and nobody works on this project every day. This chapter keeps the parts that help a team like yours.
+
+## Concepts
+
+### The backlog
+
+The **backlog** is one list with everything you might do, with the most important at the top. It starts with the user stories from your PRD. Then you add the other work: set up the server, collect photos, fix a bug.
+
+Keep it in one tool that everyone uses. GitHub Issues with a simple board is enough. Four columns work well: Backlog, This sprint, In progress, Done. The tool matters much less than using it every week.
+
+### Planning a sprint
+
+Every two weeks, take about 45 minutes with the whole team:
+
+1. **Choose a goal** in one sentence. "A volunteer can photograph a shelf and see a number."
+2. **Take stories from the top of the backlog** until the sprint is full.
+3. **Split them into tasks** that one person can finish in one or two days.
+4. **Put a name on each task.**
+
+How do you know when it is full? Start with the hours you really have. If five people have about eight hours a week each, and a good part goes to meetings, writing and things you didn't expect, plan for half of the total. In ShelfCount's case that was 40 hours for two weeks. It looks like very little, but they finished what they planned, and that was much better for the team than finishing half of a long list.
+
+### Tasks you can finish
+
+| Too big or unclear | Better |
+|---|---|
+| Backend | API receives a photo and saves it |
+| Work on the model | Run the ready-made model on 20 of our photos and write down the errors |
+| Testing | Automated test: the same photo sent twice is counted once |
+| Research databases | Decide between two databases by Thursday, one paragraph with the reason |
+
+If a task has been in progress for a week, it was too big or someone is stuck. Both are good reasons to talk.
+
+### What "done" means
+
+"It's done, I just have to test it" means it isn't done. Agree on one definition for all the tasks, and write it at the top of your board:
+
+> **Done** means: the code is merged, another person reviewed it, the tests pass, and we saw it working in the shared version, not only on one laptop.
+
+### Checking in
+
+A short check-in helps the team find problems early. Each person answers three questions: What did I finish? What will I do next? What is blocking me? Professional teams do this every day in 15 minutes. For you, twice a week is enough, and one of them can be in writing.
+
+If someone says "I'm still working on the same thing" two times in a row, ask who can help them.
+
+### Review and retrospective
+
+At the end of the sprint, do two things that are easy to skip.
+
+**Review.** Show what works, on the real system and without slides. Invite your sponsor if they can come. Their questions will change your backlog, and that is the point.
+
+**Retrospective.** Take 15 minutes with only the team. What should we start doing, stop doing, and continue? Choose one change and try it in the next sprint. This is what ShelfCount's team wrote after their second sprint:
+
+> **Stop:** starting new tasks when others are waiting for review.
+>
+> **Start:** reviewing within one day.
+>
+> **Continue:** testing in the storage room on Fridays.
+
+### Risks
+
+A risk is something that hasn't happened yet and could hurt the project. List the three biggest ones and, for each, do something small and early to find out if it is real:
+
+| Risk | How we find out early | If it happens |
+|---|---|---|
+| The model doesn't work with our photos | Try 20 real photos in week 3 | Ask volunteers to confirm more counts |
+| The sponsor's data arrives late | Ask for a small sample now | Start with invented data in the same format |
+| Nobody on the team has made a phone app | Build one screen in the first sprint | Use a web page that opens on the phone |
+
+Do the risky part first. It is tempting to begin with the login page because you know how to do it, but the login page was never the risk.
+
+### When the plan changes
+
+Your sponsor will ask for new things, and some of them will be good ideas. You have a fixed number of weeks, so when something comes in, something else has to go out:
+
+> "We can add the low-stock alert. It takes about as long as the export to Excel, so we would do the alert first and the export only if there is time. Is that OK with you?"
+
+Decide also when to stop adding features. Leave at least the last three weeks for testing, fixing and preparing the presentation. Teams that skip this step usually spend the night before the Expo fixing bugs.
+
+::: {.callout-tip title="Try it on your project"}
+Write the goal of your next sprint in one sentence. List the tasks, each with a name and small enough for two days. Add up the hours and compare them with half of the hours your team really has. What will you take out? (20 minutes)
+:::
+
+## Common pitfalls
+
+- **Tasks without a name.** Everyone thinks that someone else is doing it.
+- **Everything is 90% done.** Finish one thing before you start the next.
+- **A beautiful board that nobody updates.** Use fewer columns and look at it together every week.
+- **Following the method more than the project.** If a meeting doesn't help you, change it.
+
+## Check your understanding
+
+1. Why should you not plan the whole project in detail in week 1?
+2. Rewrite "work on the frontend" as three tasks you could finish.
+3. What is your team's definition of done?
+4. What is the biggest risk in your project, and how could you test it this week?
+
+## Further reading
+
+- K. Schwaber and J. Sutherland, *The Scrum Guide* [@scrum_guide_2020]. It is short, and it is the official description.
+- H. Kniberg, *Scrum and XP from the Trenches* [@kniberg_scrum]. How a real team did it, with photos of their boards.

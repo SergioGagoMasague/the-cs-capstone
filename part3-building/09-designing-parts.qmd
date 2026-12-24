@@ -1,0 +1,114 @@
+# Designing Parts That Fit Together {#sec-ch09}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Divide a system into modules that different people can build at the same time.
+2. Agree on an interface before writing the code behind it.
+3. Recognize low coupling and high cohesion in your own code.
+4. Start from the data.
+:::
+
+## Why it matters
+
+In the first month, Ana is building the phone app and Dev is building the API. Ana can't test her part until the API is ready, so she waits. Dev finishes, and they find out that the app sends the photo and the shelf number separately, while the API expects them together. They lose a week.
+
+Nobody did anything wrong. They just started coding before they agreed on how the two parts would talk to each other. Good design is what lets five people work at the same time.
+
+## Concepts
+
+### Modules
+
+A **module** is a part of the system with one clear job: a class, a file, a service. You use it through its **interface**, which is the small part that the others can see. How it works inside is its own business.
+
+There are two words that you will hear in every design discussion:
+
+- **Coupling** is how much one module depends on the others. You want it low, so you can change one without breaking the rest.
+- **Cohesion** is how well the things inside a module belong together. You want it high. If you need the word "and" three times to describe a module, it is probably several modules.
+
+### Hide what is likely to change
+
+How do you decide where to cut? Many teams follow the steps of the program: first read, then process, then save. In 1972, David Parnas proposed a different idea that still works very well: look for the decisions that are difficult or likely to change, and hide each one inside a module [@parnas_1972].
+
+For ShelfCount, what could change?
+
+| It could change | So we hide it in | What the others see |
+|---|---|---|
+| Which model counts the cases | `counter` | `count(photo)` returns a number and how sure it is |
+| Where the photos are stored | `photo_store` | `save(photo)`, `load(id)` |
+| How photos wait without a signal | `outbox`, in the app | `add(photo)`, `pending()` |
+
+Emi changed the model three times during the project. Nobody else had to change a line, because `count(photo)` stayed the same.
+
+### Agree on the interface first
+
+Before two people start on two parts that talk to each other, sit together for half an hour and write down the exact messages. For an API, an example is enough:
+
+```http
+POST /counts
+{
+  "photo_id": "b7c1-0042",
+  "shelf": "A-14",
+  "taken_at": "2027-02-05T10:12:00-08:00"
+}
+
+201 Created
+{ "photo_id": "b7c1-0042", "cases": 34, "confidence": 0.91, "needs_check": false }
+
+409 Conflict          (this photo_id was already counted; nothing changes)
+422 Unprocessable     (unknown shelf)
+```
+
+Don't forget the errors. Most of the surprises are there.
+
+Now Dev can write a first version of the API that always answers 34, in ten minutes. Ana builds the app against it from the first day, and Dev replaces the fake answer with the real one when it is ready. Put this file in the repository, and if someone needs to change it, both people should review the change.
+
+### Start from the data
+
+If you get the data right, the code is usually simple. Draw your main tables or objects before you write functions. For each one, ask what identifies it, what can never be empty, and what happens to the history.
+
+ShelfCount first had one number for each product, and each new count replaced the old one. Then they remembered requirement 6: the manager wants to see who changed a count and when. So they changed the design:
+
+```text
+product (id, name, code)
+shelf   (id, name, product_id)
+count   (id, shelf_id, cases, source, person_id, photo_id, created_at)
+        source is "photo" or "corrected by hand"
+        rows are added, never changed
+```
+
+The current total is the last count of each shelf. The history comes for free. It took them one hour on a whiteboard, and it would have taken a week in April.
+
+### How much design is enough?
+
+Design the parts that are expensive to change: the data, the interfaces between people, and anything that a sponsor will depend on. For the inside of one module, start with the simplest code that works. You can improve it later, and nobody else will notice.
+
+Before you add something for the future, ask if a requirement needs it. Your project doesn't need microservices because a large company uses them.
+
+### Using what already exists
+
+Most of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your sponsor use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (@sec-ch07).
+
+If an AI assistant suggests a design or a library, check it in the same way, and make sure it exists. You will have to explain it to your mentor, and to live with it until June.
+
+::: {.callout-tip title="Try it on your project"}
+Choose two parts of your system that different people are building. Write one example of the message between them, with a success and two errors. Do both people agree on every field? (15 minutes)
+:::
+
+## Common pitfalls
+
+- **A file called `utils` with 900 lines.** Its job is "everything else."
+- **Two modules that write to the same table.** Choose one owner for each table.
+- **Copying the design of a tutorial** that solves a different problem.
+- **Designing for a million users** when you have eleven volunteers.
+
+## Check your understanding
+
+1. Name one decision in your project that is likely to change. Where is it hidden?
+2. Describe one of your modules in a sentence. Did you need the word "and"?
+3. What happens in your system if the same request arrives twice?
+4. Which part of your data would be the most difficult to change in two months?
+
+## Further reading
+
+- D. L. Parnas, *On the Criteria to Be Used in Decomposing Systems into Modules* [@parnas_1972]. It is old, short and still worth reading.
