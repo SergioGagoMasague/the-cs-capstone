@@ -13,7 +13,7 @@ After this chapter you should be able to:
 
 In September, a new team gets your project. They have the report, the repository and the video. By then you may have a new job, and they may not be able to reach you, so they depend on what you wrote down.
 
-Please keep that team in mind when you write. If the report works for them, it will also work for your sponsor and your instructor.
+Please keep that team in mind when you write. If the report works for them, it will also work for your partner and your instructor.
 
 ## Concepts
 
@@ -83,7 +83,7 @@ Some practical advice:
 - Sound matters more than image. Use a headset, in a quiet room.
 - Zoom in. Text you can read on your monitor is unreadable on a phone.
 - Write one line for each part, not a script. It sounds more natural when you are not reading.
-- Check with your sponsor before you show their data, their name or their people.
+- Check with your partner before you show their data, their name or their people.
 - Watch it once without sound and once without looking. Both should make sense.
 
 ### Questions you should expect

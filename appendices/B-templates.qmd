@@ -2,7 +2,7 @@
 
 Copy these and change them. They are under the MIT License. If your course gives you a template, use that one.
 
-## First email to a sponsor {.unnumbered}
+## First email to a partner {.unnumbered}
 
 ```text
 Subject: [University] student team for [project]: 30 minutes next week?

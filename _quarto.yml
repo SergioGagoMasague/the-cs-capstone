@@ -4,7 +4,7 @@ project:
 
 book:
   title: "Explaining What You Build"
-  subtitle: "Planning, building and presenting a software project with a team and a sponsor"
+  subtitle: "Planning, building and presenting a software project with a team and a partner"
   author: "Sergio Gago-Masagué"
   date: last-modified
   date-format: "MMMM YYYY"
@@ -20,7 +20,7 @@ book:
     - part: "Part I — Starting the Project"
       chapters:
         - part1-starting/01-writing-for-a-reader.qmd
-        - part1-starting/02-working-with-a-sponsor.qmd
+        - part1-starting/02-working-with-a-partner.qmd
         - part1-starting/03-working-as-a-team.qmd
         - part1-starting/04-planning-in-short-cycles.qmd
     - part: "Part II — Deciding What to Build"

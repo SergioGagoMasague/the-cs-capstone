@@ -3,7 +3,7 @@
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:
 
-1. Turn something a sponsor said into a user story.
+1. Turn something a partner said into a user story.
 2. Write acceptance criteria that anyone can check.
 3. Find the ambiguity in a requirement.
 4. Put a list of requirements in order.
@@ -11,7 +11,7 @@ After this chapter you should be able to:
 
 ## Why it matters
 
-The sponsor said, "It should be fast and easy to use." The team wrote that down as requirement number one. In March, the app takes a minute per shelf. The team thinks that is fast, because it used to be three. Maria thinks it is slow. They can't agree, because nobody wrote down what "fast" means.
+The partner said, "It should be fast and easy to use." The team wrote that down as requirement number one. In March, the app takes a minute per shelf. The team thinks that is fast, because it used to be three. Maria thinks it is slow. They can't agree, because nobody wrote down what "fast" means.
 
 A good requirement prevents this conversation. Anyone can read it, look at the app, and say if it is done.
 
@@ -87,7 +87,7 @@ The team got three stories and one limit from those two sentences:
 3. As the manager, I can see who changed a count and when, so that a mistake can be traced and fixed.
 4. *Limit:* No count is lost if a phone dies or has no signal.
 
-Notice that "don't lose the counts" became both a feature and a limit. Sponsors often mention important things like this very quickly, so take notes, and ask when you are not sure.
+Notice that "don't lose the counts" became both a feature and a limit. Partners often mention important things like this very quickly, so take notes, and ask when you are not sure.
 
 ::: {.callout-tip title="Try it on your project"}
 Take your most important story. Give it to another team without explaining it, and ask them to write how they would test it. Compare that with what you had in mind. (15 minutes)

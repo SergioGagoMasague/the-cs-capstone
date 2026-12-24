@@ -44,7 +44,7 @@ An owner is the person who knows the state of that part and makes sure it moves.
 | API and hosting | Dev | Chloe |
 | Counting model and accuracy tests | Emi | Ben |
 
-One person is also the **team lead**. The lead is not the boss. They write to the sponsor, keep the meetings short, and ask about things that are not moving. You can rotate this role if you want, but at any moment it should be clear who has it.
+One person is also the **team lead**. The lead is not the boss. They write to the partner, keep the meetings short, and ask about things that are not moving. You can rotate this role if you want, but at any moment it should be clear who has it.
 
 ### Respect, inclusion and honesty
 

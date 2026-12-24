@@ -11,7 +11,7 @@ After this chapter you should be able to:
 
 ## Why it matters
 
-The ShelfCount team needs a test phone. Their first message to the sponsor starts like this:
+The ShelfCount team needs a test phone. Their first message to the partner starts like this:
 
 > Hi Maria, hope you are doing well! Our team has been making great progress this week. We had a meeting on Tuesday and discussed several aspects of the technical stack, including the pros and cons of different mobile frameworks. After a lot of discussion we decided to go with React Native. We also started looking into testing and realized that there may be some device-related considerations...
 
@@ -38,7 +38,7 @@ The same project needs different answers for different readers:
 
 | Reader | Already knows | Wants to find out |
 |---|---|---|
-| Sponsor | The problem, very well | Is it going to work, and what do you need from me? |
+| Partner | The problem, very well | Is it going to work, and what do you need from me? |
 | Instructor or mentor | The course, a little of your project | What is done, what is stuck, who did what |
 | Another developer | The technology | How it fits together and how to run it |
 | Expo visitor | Nothing | What is this, and why should I care? |
@@ -74,7 +74,7 @@ Three things can almost always go:
 
 I use AI tools to help prepare some of my course materials, so I am not going to tell you to avoid them. They are good at some of this work and not so good at the rest.
 
-They are useful for finding unclear sentences, fixing grammar, shortening a paragraph, and playing a reader who asks questions. They can't know what your sponsor said on Tuesday, whether the export works, or why you rejected the first design. If you ask for a finished document, they fill those gaps with sentences that sound right.
+They are useful for finding unclear sentences, fixing grammar, shortening a paragraph, and playing a reader who asks questions. They can't know what your partner said on Tuesday, whether the export works, or why you rejected the first design. If you ask for a finished document, they fill those gaps with sentences that sound right.
 
 Three habits keep you out of trouble:
 
@@ -82,7 +82,7 @@ Three habits keep you out of trouble:
 2. **Check every number, name and claim afterward** against its source. Look for features you never built.
 3. **Read it aloud.** If you would never say a sentence to a person, change it.
 
-Your name is on the document, so you are responsible for every line. Also, please never paste sponsor data or anything confidential into a public tool without written permission.
+Your name is on the document, so you are responsible for every line. Also, please never paste partner data or anything confidential into a public tool without written permission.
 
 ::: {.callout-tip title="Try it on your project"}
 Take the last message your team sent to someone outside it. Write down what you wanted that person to do. Now find the sentence that says so. Move it to the top and cut every line that doesn't help the reader do it. (10 minutes)
@@ -90,7 +90,7 @@ Take the last message your team sent to someone outside it. Write down what you 
 
 ## Common pitfalls
 
-- **Writing for the grader** when the document is for the sponsor.
+- **Writing for the grader** when the document is for the partner.
 - **Writing in pieces and pasting them together.** Five voices and three names for the same feature. Choose one person to do a last pass.
 - **Hiding a problem in the middle of a paragraph.** If there is a problem, say it early and clearly. Readers will appreciate it.
 
@@ -99,4 +99,4 @@ Take the last message your team sent to someone outside it. Write down what you 
 1. What two questions should you answer before you write?
 2. Why is "we did extensive testing" a weak claim? Rewrite it for your project.
 3. Name one thing an AI tool can help with in a draft, and one thing it can't know.
-4. Your export feature is late. Write the first sentence of the message to your sponsor.
+4. Your export feature is late. Write the first sentence of the message to your partner.

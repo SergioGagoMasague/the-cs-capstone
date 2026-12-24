@@ -6,7 +6,7 @@ This is ShelfCount's PRD as the team turned it in, in week 7. It is an example o
 
 **ShelfCount: counting food bank stock with a phone**
 
-*Ana Ruiz (lead), Ben Carter, Chloe Tran, Dev Shah, Emi Sato. Sponsor: Maria Ortiz, Eastside Food Bank. February 19.*
+*Ana Ruiz (lead), Ben Carter, Chloe Tran, Dev Shah, Emi Sato. Partner: Maria Ortiz, Eastside Food Bank. February 19.*
 
 ## 1. Vision {.unnumbered}
 
@@ -66,7 +66,7 @@ A volunteer photographs a shelf. The app keeps the photo on the phone until the 
 
 | Who | Responsible for |
 |---|---|
-| Ana | Phone app, sponsor contact |
+| Ana | Phone app, partner contact |
 | Ben | Sending photos without a signal, photo collection |
 | Chloe | Web page, database |
 | Dev | API, hosting, export |

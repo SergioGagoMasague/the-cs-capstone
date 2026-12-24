@@ -10,7 +10,7 @@ After this chapter you should be able to:
 
 ## Why it matters
 
-"So, what are you working on?" You will hear it from recruiters, from your sponsor's boss, at the Expo and at family dinners. You will usually have about a minute to answer.
+"So, what are you working on?" You will hear it from recruiters, from your partner's boss, at the Expo and at family dinners. You will usually have about a minute to answer.
 
 You don't need to explain everything in that minute. If the other person asks you a second question, your pitch worked.
 
@@ -37,7 +37,7 @@ Keep the order and change the third part.
 |---|---|---|
 | Recruiter | What can you do? | "I designed how the app works offline and tested it by killing the phone in the middle of a scan." |
 | Engineer | Was it hard, and why? | "Every photo gets an ID on the phone, so if it is sent twice the server counts it once." |
-| Sponsor's boss | What do we get? | "Eleven volunteer hours back every Friday." |
+| Partner's boss | What do we get? | "Eleven volunteer hours back every Friday." |
 | Your neighbor | What is it? | "You take a photo of a shelf and it tells you how many boxes there are." |
 
 When you don't know who you are talking to, start with the neighbor version. You can always add more detail if they ask.

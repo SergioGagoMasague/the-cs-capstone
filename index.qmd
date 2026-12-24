@@ -2,11 +2,11 @@
 
 A capstone project is different from the assignments you have done before. The problem is real and not very well defined, you work with people you didn't choose, and it lasts for months. You will use what you learned in your programming courses, and you will also need some things that those courses don't always teach: planning with a team, reviewing each other's code, testing something that other people will depend on, and explaining your work to people who will never see the code. I wrote this book to help you with those.
 
-The book follows one team from the first message to their sponsor until the day someone else takes over the repository. Along the way it covers how they plan, design, build and test, and each thing they have to write or present.
+The book follows one team from the first message to their partner until the day someone else takes over the repository. Along the way it covers how they plan, design, build and test, and each thing they have to write or present.
 
 ## Who this book is for
 
-It was written for computer science students building a real project in a team, usually for an outside sponsor. You should know how to program and have used Git, but you don't need a software engineering course. You don't need to be a good writer already either. If English is not your first language, you are in good company, and the advice here is the same: short sentences and clear facts.
+It was written for computer science students building a real project in a team, usually for an outside partner: a company, a nonprofit or a faculty member. You should know how to program and have used Git, but you don't need a software engineering course. You don't need to be a good writer already either. If English is not your first language, you are in good company, and the advice here is the same: short sentences and clear facts.
 
 ## How to use it
 

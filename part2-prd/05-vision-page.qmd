@@ -13,7 +13,7 @@ After this chapter you should be able to:
 
 Ask each person on a new team, separately, to write one sentence about what they are building. The answers are often quite different. One person is building an inventory system, another one a computer vision model, and another one a phone app. They may have been meeting for two weeks without noticing.
 
-The vision page helps you find this out early. It is one page that the whole team agrees on. It is the first page of the **PRD**, the product requirements document, which says what you will build, for whom and why. It is also the page your sponsor will read.
+The vision page helps you find this out early. It is one page that the whole team agrees on. It is the first page of the **PRD**, the product requirements document, which says what you will build, for whom and why. It is also the page your partner will read.
 
 ## Concepts
 
@@ -80,7 +80,7 @@ Each person on the team writes one sentence, alone: "We are building ___ for ___
 ## Common pitfalls
 
 - **Too many users.** If your list says "volunteers, managers, donors and the general public," choose the most important one and start there.
-- **A sales pitch.** Your sponsor already agreed. They want to know that you understood.
+- **A sales pitch.** Your partner already agreed. They want to know that you understood.
 - **Made-up numbers.** If you don't know how long it takes today, go and time it, or say you don't know yet.
 
 ## Check your understanding

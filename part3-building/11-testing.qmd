@@ -12,7 +12,7 @@ After this chapter you should be able to:
 
 ## Why it matters
 
-Every team tests. The question is when, and who is watching. If you don't look for the problems, your sponsor will find them, or they will appear during the demo.
+Every team tests. The question is when, and who is watching. If you don't look for the problems, your partner will find them, or they will appear during the demo.
 
 You won't have time to test everything, and you don't need to. Think about what would hurt the most if it failed, and begin there.
 
@@ -102,7 +102,7 @@ If you use a large language model through an API, the same idea works. Save 30 t
 
 ### Before a release
 
-Before a demo or a delivery to your sponsor, one person who didn't write the code goes through a short list, on a real device and not on the developer's laptop:
+Before a demo or a delivery to your partner, one person who didn't write the code goes through a short list, on a real device and not on the developer's laptop:
 
 > 1. Fresh install, following the README.
 > 2. Main path: photo, count, correction, total on the web page.
@@ -126,7 +126,7 @@ What is the worst thing that could happen if one part of your system failed with
 
 ## Check your understanding
 
-1. Which failure would hurt your sponsor the most? Do you have a test for it?
+1. Which failure would hurt your partner the most? Do you have a test for it?
 2. Why can all the unit tests pass while the system doesn't work?
 3. You found a bug. What do you write first?
 4. If your project uses a model, what is your fixed set of examples?

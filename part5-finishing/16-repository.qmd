@@ -11,7 +11,7 @@ After this chapter you should be able to:
 
 ## Why it matters
 
-After the last day of the course, the repository is what remains. A sponsor's developer opens it in July. Next year's team opens it in January. A recruiter opens it during your interview. You won't be there to tell them which branch is the right one.
+After the last day of the course, the repository is what remains. A partner's developer opens it in July. Next year's team opens it in January. A recruiter opens it during your interview. You won't be there to tell them which branch is the right one.
 
 You have worked hard on this code. A good README makes sure that other people can run it and see what you did.
 
@@ -78,7 +78,7 @@ MODEL_PATH=./models/small.pt
 This happens to many people, so don't panic and don't hide it. Deleting the key in the next commit is not enough, because it is still in the history. Do this:
 
 1. **Revoke the key and create a new one**, right away. GitHub's own guidance puts this step first, and it is often enough [@github_sensitive_data].
-2. Tell the team, and the sponsor if the key was theirs.
+2. Tell the team, and the partner if the key was theirs.
 3. Put the new key in `.env`, and check that `.env` is ignored.
 
 Rewriting the history is a separate and harder step. It matters most for things you can't revoke, such as personal data. Ask for help before you try.

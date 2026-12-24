@@ -1,4 +1,4 @@
-# Working with a Sponsor {#sec-ch02}
+# Working with a Partner {#sec-ch02}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:
@@ -11,7 +11,9 @@ After this chapter you should be able to:
 
 ## Why it matters
 
-A sponsor agreed to help because the problem is real for them. They also have a full-time job, so your project is one of many things they have to think about. When something goes wrong between a team and a sponsor, it often starts with silence. The team is waiting for access to some data, the sponsor thinks everything is fine, and a month goes by.
+Your **partner** is the person who brought the problem and who will use, or help others use, what you build. It can be an industry partner, a community organization such as our food bank, or a faculty sponsor from a research lab. In this book I say "partner" for all of them.
+
+Your partner agreed to work with you because the problem is real for them. They also have a full-time job, so your project is one of many things they have to think about. When something goes wrong between a team and a partner, it often starts with silence. The team is waiting for access to some data, the partner thinks everything is fine, and a month goes by.
 
 You can prevent most of this with short and regular messages. This chapter shows you how to write them.
 
@@ -67,7 +69,7 @@ What you agreed, who does what by when, what is still open, when you meet next. 
 
 ### Saying something is late
 
-Every project has delays, so don't be afraid of this one. Please say it as soon as you know. In March a sponsor still has time to adjust, but in June there is very little anyone can do.
+Every project has delays, so don't be afraid of this one. Please say it as soon as you know. In March a partner still has time to adjust, but in June there is very little anyone can do.
 
 Say what happened, what it means for them, and what you propose. One apology is enough.
 
@@ -77,21 +79,21 @@ Say what happened, what it means for them, and what you propose. One apology is 
 
 Maria can answer this in one line, and the team can go on.
 
-### When the sponsor goes quiet
+### When the partner goes quiet
 
-Write again after a week, with a shorter message and one question. If a second week passes, tell your instructor. We can often help, but only if we know about it. In the meantime, keep building. Write down the assumption you are making, tell the sponsor in one line, and go on:
+Write again after a week, with a shorter message and one question. If a second week passes, tell your instructor. We can often help, but only if we know about it. In the meantime, keep building. Write down the assumption you are making, tell the partner in one line, and go on:
 
 > We haven't heard back about the codes, so we are using the six-digit ones for now. Changing it later takes about a day.
 
 ::: {.callout-tip title="Try it on your project"}
-Write the notes for your last sponsor or team meeting in the format above, in under 120 words. Send them to someone who was there. Did they agree with everything? (10 minutes)
+Write the notes for your last partner or team meeting in the format above, in under 120 words. Send them to someone who was there. Did they agree with everything? (10 minutes)
 :::
 
 ## Common pitfalls
 
 - **Asking five questions in one email.** You get one answer. Send the most important one.
 - **Agreeing to a new feature in the meeting.** Say "let us look at what it would replace and tell you on Friday."
-- **Everyone writes to the sponsor.** Choose one person and copy the rest.
+- **Everyone writes to the partner.** Choose one person and copy the rest.
 - **Signing something you didn't expect**, such as an NDA. Ask your instructor first.
 
 ## Check your understanding
@@ -99,4 +101,4 @@ Write the notes for your last sponsor or team meeting in the format above, in un
 1. Why offer specific times in the first email?
 2. What four answers should you bring back from a first meeting?
 3. Which three things belong in a message about a delay?
-4. Your sponsor asks for a chat feature in week 6. Write your reply.
+4. Your partner asks for a chat feature in week 6. Write your reply.

@@ -64,7 +64,7 @@ If someone says "I'm still working on the same thing" two times in a row, ask wh
 
 At the end of the sprint, do two things that are easy to skip.
 
-**Review.** Show what works, on the real system and without slides. Invite your sponsor if they can come. Their questions will change your backlog, and that is the point.
+**Review.** Show what works, on the real system and without slides. Invite your partner if they can come. Their questions will change your backlog, and that is the point.
 
 **Retrospective.** Take 15 minutes with only the team. What should we start doing, stop doing, and continue? Choose one change and try it in the next sprint. This is what ShelfCount's team wrote after their second sprint:
 
@@ -81,14 +81,14 @@ A risk is something that hasn't happened yet and could hurt the project. List th
 | Risk | How we find out early | If it happens |
 |---|---|---|
 | The model doesn't work with our photos | Try 20 real photos in week 3 | Ask volunteers to confirm more counts |
-| The sponsor's data arrives late | Ask for a small sample now | Start with invented data in the same format |
+| The partner's data arrives late | Ask for a small sample now | Start with invented data in the same format |
 | Nobody on the team has made a phone app | Build one screen in the first sprint | Use a web page that opens on the phone |
 
 Do the risky part first. It is tempting to begin with the login page because you know how to do it, but the login page was never the risk.
 
 ### When the plan changes
 
-Your sponsor will ask for new things, and some of them will be good ideas. You have a fixed number of weeks, so when something comes in, something else has to go out:
+Your partner will ask for new things, and some of them will be good ideas. You have a fixed number of weeks, so when something comes in, something else has to go out:
 
 > "We can add the low-stock alert. It takes about as long as the export to Excel, so we would do the alert first and the export only if there is time. Is that OK with you?"
 

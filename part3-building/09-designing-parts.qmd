@@ -81,13 +81,13 @@ The current total is the last count of each shelf. The history comes for free. I
 
 ### How much design is enough?
 
-Design the parts that are expensive to change: the data, the interfaces between people, and anything that a sponsor will depend on. For the inside of one module, start with the simplest code that works. You can improve it later, and nobody else will notice.
+Design the parts that are expensive to change: the data, the interfaces between people, and anything that a partner will depend on. For the inside of one module, start with the simplest code that works. You can improve it later, and nobody else will notice.
 
 Before you add something for the future, ask if a requirement needs it. Your project doesn't need microservices because a large company uses them.
 
 ### Using what already exists
 
-Most of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your sponsor use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (@sec-ch07).
+Most of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your partner use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (@sec-ch07).
 
 If an AI assistant suggests a design or a library, check it in the same way, and make sure it exists. You will have to explain it to your mentor, and to live with it until June.
 
