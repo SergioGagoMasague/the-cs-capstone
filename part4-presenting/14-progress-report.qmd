@@ -43,7 +43,7 @@ Go through your requirements and give each one a state and the evidence for it. 
 
 Every project has something to write here, so please don't leave it out. People who build software expect problems, and they will trust you more if you talk about them. Say what happened, what you did, and what it changed:
 
-> Our first model was trained on supermarket photos from the web, where shelves are neat and well lit. In the storage room it got half the counts wrong. We are now collecting our own photos on Fridays. We have 60 and want 240. This took two weeks we had planned for the export, so the export moves to spring.
+> Our first model was trained on supermarket photos from the web, where shelves are neat and well lit. In the storage room it got half the counts wrong. We are now taking our own photos on Fridays, some to train the model and some only to test it. We have 60 test photos and want 240. This took two weeks we had planned for the export, so the export moves to spring.
 
 This paragraph doesn't blame anyone. It shows that the team understands the problem and is already working on it.
 
@@ -59,7 +59,7 @@ List them in a few lines. For each one, say what changed and why.
 
 "Finish the app, improve accuracy, test" is not a plan yet. Add the order, the names and the dates:
 
-> 1. Reach 240 photos and retrain the model (Ben and Emi, by April 16).
+> 1. Finish the 240 test photos, and retrain the model with the others (Ben and Emi, by April 16).
 > 2. Fix the restart problem (Ana, by April 9).
 > 3. Export to Excel (Dev, by April 23).
 > 4. Time three real Friday counts (everyone, May 7, 14 and 21).

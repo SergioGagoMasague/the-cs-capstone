@@ -93,7 +93,7 @@ That note is worth more than a survey where everyone gives you four stars out of
 
 A model is never simply right or wrong. It is right some of the time, so test it with numbers:
 
-- **Keep a fixed set of examples with the correct answers**, and never use them for training. ShelfCount has 240 photos counted by hand.
+- **Keep a fixed set of examples with the correct answers**, and never use them for training. ShelfCount keeps 240 photos, counted by hand, only for this.
 - **Measure every new version on the same set**, and write down the result. Then you know if it really got better.
 - **Look at the errors one by one.** ShelfCount's total was 92%, but almost all the errors were loose produce. The average didn't show it.
 - **Decide what the system does when the model is wrong**, because it will be. ShelfCount asks the volunteer to check when the model isn't sure.

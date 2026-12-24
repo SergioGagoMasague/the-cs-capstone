@@ -92,7 +92,7 @@ Your history is evidence too. Small commits with clear messages, pull requests w
 | Commit message | Better |
 |---|---|
 | fix | Keep unsent photos after the phone restarts |
-| updates | Retrain model on 240 storage room photos |
+| updates | Retrain model with our own storage room photos |
 | asdf | Remove unused login screen |
 
 ### The newcomer test
