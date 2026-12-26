@@ -1,4 +1,4 @@
-# Designing Parts That Fit Together {#sec-ch09}
+# Designing Parts That Fit Together {#sec-ch10}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:
@@ -7,6 +7,7 @@ After this chapter you should be able to:
 2. Agree on an interface before writing the code behind it.
 3. Recognize low coupling and high cohesion in your own code.
 4. Start from the data.
+5. Protect the people whose data you keep.
 :::
 
 ## Why it matters
@@ -79,6 +80,30 @@ count   (id, shelf_id, cases, source, person_id, photo_id, created_at)
 
 The current total is the last count of each shelf. The history comes for free. It took them one hour on a whiteboard, and it would have taken a week in April.
 
+### Security and personal data
+
+You don't need to be a security expert, but some decisions are much easier now than in May.
+
+**Keep less.** Data that you don't have can't be lost or stolen. Does ShelfCount need the volunteer's name? It only needs to know that the same person made two counts, so it keeps a number. The photos may show someone by accident, so they are deleted after 30 days.
+
+**Check permissions on the server.** Hiding the "Delete" button isn't enough, because anyone can send the request without your page. For each request, the server asks: who is this, and can this person do this *to this record*? This kind of mistake is number one on OWASP's list of the most serious risks for web applications [@owasp_top10_2025].
+
+**Don't write your own login.** Use the one from your framework, your partner or a known service.
+
+**Don't trust what comes in.** Check the type and the size of everything, including files. Never build a database query by joining text. Use the parameters of your library:
+
+```python
+# Someone can write SQL inside the shelf name
+db.execute(f"SELECT * FROM count WHERE shelf_id = '{shelf}'")
+
+# The library keeps the data apart from the query
+db.execute("SELECT * FROM count WHERE shelf_id = ?", (shelf,))
+```
+
+**Ask about special data.** Health records, student records, children and money have laws of their own. If your project touches any of these, talk to your partner and your instructor before you collect anything, and use invented data until you have an answer.
+
+Then try one simple test: log in as a volunteer, copy the address of a manager's page, and open it. What do you see?
+
 ### How much design is enough?
 
 Design the parts that are expensive to change: the data, the interfaces between people, and anything that a partner will depend on. For the inside of one module, start with the simplest code that works. You can improve it later, and nobody else will notice.
@@ -87,7 +112,7 @@ Before you add something for the future, ask if a requirement needs it. Your pro
 
 ### Using what already exists
 
-Most of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your partner use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (@sec-ch07).
+Most of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your partner use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (@sec-ch08).
 
 If an AI assistant suggests a design or a library, check it in the same way, and make sure it exists. You will have to explain it to your mentor, and to live with it until June.
 
@@ -112,3 +137,4 @@ Choose two parts of your system that different people are building. Write one ex
 ## Further reading
 
 - D. L. Parnas, *On the Criteria to Be Used in Decomposing Systems into Modules* [@parnas_1972]. It is old, short and still worth reading.
+- OWASP, *Top 10* [@owasp_top10_2025]. The most common security risks, with examples and how to prevent them.

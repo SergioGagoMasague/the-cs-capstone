@@ -37,6 +37,18 @@ Every two weeks, take about 45 minutes with the whole team:
 
 How do you know when it is full? Start with the hours you really have. If five people have about eight hours a week each, and a good part goes to meetings, writing and things you didn't expect, plan for half of the total. In ShelfCount's case that was 40 hours for two weeks. It looks like very little, but they finished what they planned, and that was much better for the team than finishing half of a long list.
 
+### How long will it take?
+
+Everyone is bad at this at the beginning, and we almost always guess too little. We think about writing the code, and forget the review, the test, the bug and the evening when nothing installs.
+
+Three things help:
+
+- **The person who will do the task makes the estimate**, in hours. If it is more than ten, split it.
+- **If two people disagree a lot, talk.** Chloe says two hours and Dev says twelve. Usually one of them knows something that the other doesn't.
+- **Write down the real time**, next to the estimate. After two sprints you have your own number. ShelfCount's tasks took about 1.6 times longer than they had guessed, so from then on they multiplied.
+
+An estimate isn't a promise, and nobody should be blamed for a wrong one. Its use is to decide what fits.
+
 ### Tasks you can finish
 
 | Too big or unclear | Better |

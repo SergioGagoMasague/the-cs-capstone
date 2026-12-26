@@ -1,4 +1,4 @@
-# Architecture on One Page {#sec-ch07}
+# Architecture on One Page {#sec-ch08}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:

@@ -85,6 +85,14 @@ Write again after a week, with a shorter message and one question. If a second w
 
 > We haven't heard back about the codes, so we are using the six-digit ones for now. Changing it later takes about a day.
 
+### Who owns the work
+
+At one of the first meetings, find out three things: who will own the code, what you can show in public, and if there is something to sign. The answers depend on your university, your course and the agreement with your partner, so ask your instructor first.
+
+An **NDA** is an agreement not to share certain information. It is common, and it isn't bad, but read what it covers before anyone signs. You will want to show the poster at the Expo, put two lines on your CV and talk about the project in interviews. Ask for that in writing:
+
+> We would like to say publicly that we worked with you, and to show screenshots with invented data. Is that OK? Is there anything you prefer that we don't mention?
+
 ::: {.callout-tip title="Try it on your project"}
 Write the notes for your last partner or team meeting in the format above, in under 120 words. Send them to someone who was there. Did they agree with everything? (10 minutes)
 :::

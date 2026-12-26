@@ -42,7 +42,7 @@ Most important first.
 
 ## 3. Architecture {.unnumbered}
 
-The diagram is @fig-shelfcount in @sec-ch07.
+The diagram is @fig-shelfcount in @sec-ch08.
 
 A volunteer photographs a shelf. The app keeps the photo on the phone until the API confirms that it arrived. The API stores the photo and puts a job in the queue. The counting worker takes the job, counts the cases and sends back a number and how sure it is. The API saves the count and the phone shows it. If the worker isn't sure, the app asks the volunteer to check.
 

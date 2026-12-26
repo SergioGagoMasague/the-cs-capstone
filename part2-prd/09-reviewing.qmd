@@ -1,4 +1,4 @@
-# Reviewing Each Other's Work {#sec-ch08}
+# Reviewing Each Other's Work {#sec-ch09}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:

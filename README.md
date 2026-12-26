@@ -21,8 +21,8 @@ quarto render             # website (_book/) and PDF
 _quarto.yml            book configuration (chapter order, formats)
 index.qmd              preface
 part1-starting/        writing, partners, teamwork, planning
-part2-prd/             vision, requirements, architecture, reviewing
-part3-building/        design, Git and code review, testing
+part2-prd/             vision, requirements, screens, architecture, reviewing
+part3-building/        design, Git and code review, building with AI, testing, putting it online
 part4-presenting/      pitch, slides and demo, progress report
 part5-finishing/       poster, repository, final report and video
 appendices/            a complete example PRD, templates

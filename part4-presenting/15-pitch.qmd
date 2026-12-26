@@ -1,4 +1,4 @@
-# The One-Minute Pitch {#sec-ch12}
+# The One-Minute Pitch {#sec-ch15}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:
@@ -55,6 +55,16 @@ Interviewers ask for stories: "Tell me about a hard problem you solved," "Tell m
 > **Result.** In three Friday counts, about 1,200 photos, we lost none.
 
 I recommend writing down three or four of these stories while you still remember the details. Include one about something that went wrong and what you changed. Interviewers often ask about it.
+
+### Two lines on your CV
+
+A recruiter reads your CV very quickly, so use the same order: what you did, how, and the result.
+
+> **Weak:** Worked on a mobile app for a food bank using React Native, Python and AI.
+>
+> **Better:** Built the offline part of a phone app that a food bank uses to count its stock. In three weekly counts, about 1,200 photos, no photo was lost.
+
+Say what *you* did, and give one number that you can explain. Put the link to the repository if it is public, and check with your partner before you write their name (@sec-ch02).
 
 ### Practicing
 

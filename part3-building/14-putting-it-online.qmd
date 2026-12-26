@@ -1,0 +1,111 @@
+# Putting It Online {#sec-ch14}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Put a very small version of your whole system online in the first weeks.
+2. Choose where to run it, with your partner and with a budget.
+3. Update it without fear, and go back when something breaks.
+4. Find out what happened when it fails.
+5. Prepare it for the day you leave.
+:::
+
+## Why it matters
+
+"It works on my laptop" is true, and it doesn't help anyone else. Your partner can't open your laptop. Neither can the teammate who needs your part to test theirs.
+
+Many teams leave this for the last two weeks, because it looks like a small step at the end. Then they find out that the phone can't reach the server, the database has a different version, or a key is missing, and all of it happens the week before the presentation. If you do it at the beginning, when there is almost nothing to put online, the same problems are small.
+
+## Concepts
+
+### Start with almost nothing
+
+In your first sprint, put online the smallest thing that goes through all the parts. For ShelfCount it was this:
+
+> The app sends a photo. The server saves it and always answers 34. The web page shows 34.
+
+There is no model and no design, and the number is always the same. But the phone, the server, the database and the web page are connected, on real machines. From that day, every new piece is added to something that already works.
+
+This is the **shared version**. It is the one we mean when we say that a task is done (@sec-ch04).
+
+![How a change gets to the shared version. Nobody copies files by hand.](/images/path-to-online.svg){#fig-online fig-alt="Diagram. A branch goes to a pull request, where checks run and a teammate reviews. After the merge, main is deployed automatically to the shared version, which the team, the mentor and the partner can open. An arrow goes back from the shared version to main with the label go back to the last good one."}
+
+### Where to run it
+
+Ask your partner first. Some have a place where it must run and rules about it, and a person who has to give you access. That can take weeks, so ask at the first or second meeting.
+
+If you can choose, look for the simplest option that works:
+
+| Option | Good for | Look out for |
+|---|---|---|
+| A service that runs your repository for you | Most web pages and APIs | Free plans that go to sleep, and prices after them |
+| A virtual machine | Special software, or full control | You do the updates and the security |
+| The partner's own systems | Private data, or a product they will keep | Slow to get access. Start early |
+| A computer in the lab or the office | Hardware, robots, sensors | It turns off, and only one person knows how to turn it on |
+
+Compare what it costs after the free period, not today. Create the accounts with a team email or your partner's, and not with one student's personal account. In June that student graduates.
+
+Not everything belongs on the public internet. If the partner's data is private, ask how your team, your mentor and your partner can open it safely, and use invented data in the public one.
+
+### Make it boring
+
+Updating the shared version should be so easy that you do it several times a week:
+
+1. **It happens automatically** when something is merged into `main`. If you can't do that yet, use one command, written in the README.
+2. **The settings are outside the code.** Addresses and keys are different on your laptop and on the server (@sec-ch19).
+3. **You can go back.** Know how to return to the version from yesterday, and try it once before you need it.
+4. **The database changes with a script** that is in the repository, so everyone's database has the same tables.
+
+If people are already using it, have two copies: one to try things, and one for them. For most teams this is only necessary in spring.
+
+### When it fails
+
+It will fail, usually when you aren't looking. Prepare three things.
+
+**Logs.** Write one line for each important event, with the time and an ID that you can follow from one part to another:
+
+```text
+10:12:04  upload   photo=b7c1-0042  shelf=A-14  saved
+10:12:06  count    photo=b7c1-0042  cases=34  confidence=0.91
+10:12:09  upload   photo=b7c1-0043  shelf=A-15  FAILED  disk full
+```
+
+With these three lines you know what happened and where to look. Don't write names, passwords or photos in the logs.
+
+**A way to find out.** A free service can open your page every few minutes and send you an email when it doesn't answer. It is much better to know it before your partner does.
+
+**A backup.** Copy the database automatically every day to another place. Then restore it once, on a different machine. Until you have done that, you don't really know if you have a backup.
+
+> **What happened on March 3.** The disk was full, because the script that deletes old photos had stopped. For two hours the server didn't save photos. The phones kept them and sent them later, so we lost nothing. *We fixed the script, and now we get an email when the disk is 80% full.*
+
+A short note like this, without looking for someone to blame, is very useful for your report.
+
+### The day you leave
+
+Someone else will have to pay for this and turn it off or keep it running. A month before the end, make a list with your partner:
+
+- Each service, what it does and what it costs a month
+- Whose account it is, and who takes it over
+- What expires, and when: the domain, the certificate, the free credits
+- How to update it, and how to turn it off
+- What to do with the data
+
+If nobody will continue the project, turn everything off together, on a date that you both know. Please don't leave a server with people's data running on a student's credit card.
+
+::: {.callout-tip title="Try it on your project"}
+Send the link of your shared version to someone on another team, and ask them to open it on their phone, on mobile data. Did it open? How long did it take? If you don't have a link yet, what is the smallest thing you could put online this week? (10 minutes)
+:::
+
+## Common pitfalls
+
+- **Only one person knows how to do it.** Ask a different person to do the next update, using only the README.
+- **Changing things directly on the server.** Nobody else knows about it, and the next update deletes it.
+- **Updating an hour before the demo.** Stop the day before.
+- **Building for a million users.** You have eleven volunteers.
+
+## Check your understanding
+
+1. What is the smallest version of your project that goes through all its parts?
+2. How would you return to yesterday's version? Have you tried?
+3. Something failed on Friday at 10:12. Where would you look first?
+4. What will your project cost in September, and who pays?

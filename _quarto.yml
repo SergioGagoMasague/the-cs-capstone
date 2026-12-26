@@ -27,23 +27,26 @@ book:
       chapters:
         - part2-prd/05-vision-page.qmd
         - part2-prd/06-requirements.qmd
-        - part2-prd/07-architecture.qmd
-        - part2-prd/08-reviewing.qmd
+        - part2-prd/07-screens-and-users.qmd
+        - part2-prd/08-architecture.qmd
+        - part2-prd/09-reviewing.qmd
     - part: "Part III — Building It"
       chapters:
-        - part3-building/09-designing-parts.qmd
-        - part3-building/10-git-and-code-review.qmd
-        - part3-building/11-testing.qmd
+        - part3-building/10-designing-parts.qmd
+        - part3-building/11-git-and-code-review.qmd
+        - part3-building/12-building-with-ai.qmd
+        - part3-building/13-testing.qmd
+        - part3-building/14-putting-it-online.qmd
     - part: "Part IV — Presenting and Reporting"
       chapters:
-        - part4-presenting/12-pitch.qmd
-        - part4-presenting/13-slides-and-demo.qmd
-        - part4-presenting/14-progress-report.qmd
+        - part4-presenting/15-pitch.qmd
+        - part4-presenting/16-slides-and-demo.qmd
+        - part4-presenting/17-progress-report.qmd
     - part: "Part V — Finishing"
       chapters:
-        - part5-finishing/15-poster.qmd
-        - part5-finishing/16-repository.qmd
-        - part5-finishing/17-final-report-and-video.qmd
+        - part5-finishing/18-poster.qmd
+        - part5-finishing/19-repository.qmd
+        - part5-finishing/20-final-report-and-video.qmd
   appendices:
     - appendices/A-example-prd.qmd
     - appendices/B-templates.qmd

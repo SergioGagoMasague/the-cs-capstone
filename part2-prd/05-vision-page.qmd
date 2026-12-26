@@ -69,6 +69,14 @@ Write down things that someone could reasonably expect from you, and say why you
 
 It is about 120 words. There is no mention of React Native, neural networks or the cloud. Those go in the architecture section, for the readers who need them.
 
+### What already exists
+
+Before you decide what to build, spend an hour looking at what people use today. Search for similar products, and ask your partner what they have tried. A spreadsheet counts too.
+
+> There are inventory apps that scan barcodes. We tried two with Maria. They work well in a store, but at the food bank many cases have no code, and scanning each one took longer than counting by hand. We didn't find one that counts cases from a photo.
+
+If you find something that already solves the problem, tell your partner. It is not bad news. Maybe the project becomes the part that is missing. At the Expo, someone will ask how your project is different, and you will have the answer.
+
 ### Test it on a stranger
 
 Give the page to someone who doesn't know the project. Take it back after a minute and ask: who is it for, and what are they building? Try not to help them or explain anything. If they get it wrong, that is useful to know, and you can fix the page.

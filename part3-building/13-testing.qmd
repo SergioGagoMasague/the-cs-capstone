@@ -1,4 +1,4 @@
-# Testing What Matters {#sec-ch11}
+# Testing What Matters {#sec-ch13}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:
@@ -20,7 +20,7 @@ You won't have time to test everything, and you don't need to. Think about what 
 
 ### Start from your requirements
 
-In your PRD you wrote how you will test the most important requirements (@sec-ch07). That is your test plan. For each one, ask two questions: how likely is it to break, and how bad would it be?
+In your PRD you wrote how you will test the most important requirements (@sec-ch08). That is your test plan. For each one, ask two questions: how likely is it to break, and how bad would it be?
 
 For ShelfCount, a wrong color on a button is annoying. A lost count means that the manager orders the wrong food and stops trusting the app. So the team wrote most of their tests around the counts, and almost none around the buttons.
 

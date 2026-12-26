@@ -67,7 +67,7 @@ Very often there is a reason: a sick parent, another course, or a bug they were 
 
 ### When you disagree
 
-Two good engineers will often want different things. If the decision is easy to change later, pick one and move on. If it is expensive to change, give each option a short test: "Let's both try it for two hours, and compare on Thursday with the same ten photos." Then write down the decision and the reason, as in @sec-ch07.
+Two good engineers will often want different things. If the decision is easy to change later, pick one and move on. If it is expensive to change, give each option a short test: "Let's both try it for two hours, and compare on Thursday with the same ten photos." Then write down the decision and the reason, as in @sec-ch08.
 
 If you still can't agree, the owner of that part decides, and everyone supports the decision.
 

@@ -1,4 +1,4 @@
-# The Poster and the Expo {#sec-ch15}
+# The Poster and the Expo {#sec-ch18}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:

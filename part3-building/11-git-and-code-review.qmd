@@ -1,4 +1,4 @@
-# Git and Code Review {#sec-ch10}
+# Git and Code Review {#sec-ch11}
 
 ::: {.callout-tip title="Learning objectives" appearance="simple"}
 After this chapter you should be able to:
@@ -54,7 +54,7 @@ A good description answers what, why, and how to check it:
 
 ### Reviewing code
 
-The advice in @sec-ch08 works for code too: say where, say what and why, and suggest one thing. When you review, look for the following, in this order:
+The advice in @sec-ch09 works for code too: say where, say what and why, and suggest one thing. When you review, look for the following, in this order:
 
 1. **Does it do what the description says?** Get the branch and try it, at least for anything a user can see.
 2. **What happens when something goes wrong?** No signal, an empty list, the same request twice.
@@ -100,7 +100,7 @@ Set this up in the first two weeks, even if you only have one test. It is easy t
 
 ### Code from AI assistants
 
-Many of you will write part of your code with an AI assistant. The rule is the same as for any other code: the person who opens the pull request has read it, has run it, and can explain every line. "The AI wrote it" is not an answer in a review, and it won't be one in an interview either.
+Many of you will write part of your code with an AI assistant. The rule is the same as for any other code: the person who opens the pull request has read it, has run it, and can explain every line. "The AI wrote it" is not an answer in a review, and it won't be one in an interview either. @sec-ch12 has more about this.
 
 ::: {.callout-tip title="Try it on your project"}
 Look at the last three pull requests of your team. How many lines did each one have? Does the description say how to check it? What did the reviewer write? Choose one thing to improve this week. (10 minutes)
@@ -111,7 +111,7 @@ Look at the last three pull requests of your team. How many lines did each one h
 - **Approving without opening the code**, because the author is your friend or the deadline is tonight.
 - **One huge pull request in the last week**, called "final changes."
 - **Working under a teammate's account**, or never setting your name in Git. Then nobody can see your work. Check it with `git config user.email`.
-- **Committing keys or passwords.** See @sec-ch16 for what to do.
+- **Committing keys or passwords.** See @sec-ch19 for what to do.
 
 ## Check your understanding
 

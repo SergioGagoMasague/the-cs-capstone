@@ -1,0 +1,101 @@
+# What People See and Use {#sec-ch07}
+
+::: {.callout-tip title="Learning objectives" appearance="simple"}
+After this chapter you should be able to:
+
+1. Sketch the main screens of your project on paper before you code them.
+2. Watch one person use a sketch, and learn something from it.
+3. Decide when a quick prototype is worth making.
+4. Check the basics of accessibility.
+:::
+
+## Why it matters
+
+Requirements say what people can do, and the architecture says how it works inside. Between the two there is something that users care about more than either one: what is on the screen, and what they press.
+
+If nobody draws it, the person who codes the screen decides alone, usually late at night. Changing a paper sketch takes a minute. Changing a finished screen takes days, and by then you don't want to hear that it is confusing.
+
+If your project has no screen, this chapter still applies. A command line tool, an API or a report is also something that a person has to understand and use.
+
+## Concepts
+
+### Follow one person
+
+Take your first user story and write what the person does, step by step, including what happens around the screen:
+
+> A volunteer walks into the storage room with gloves on. She takes out her phone, opens the app and chooses the shelf. She takes the photo. She looks at the number. If it is wrong, she fixes it. She walks to the next shelf.
+
+ShelfCount's team learned two things from these lines. The buttons have to be big, because of the gloves. And "chooses the shelf" happens 400 times every Friday, so it can't be a long menu. They changed it: the app suggests the next shelf, and the volunteer only confirms.
+
+### Draw it on paper
+
+Draw each screen as a box with only the things that matter: one title, the main action, the information the person needs. Use a pen. You don't need colors or a design tool, and nobody will tell you that they don't like the blue.
+
+![ShelfCount's first sketch: three screens for one shelf. The notes say what each screen has to answer.](/images/screens-sketch.svg){#fig-screens fig-alt="A sketch of three phone screens. The first says Shelf A-14 and has one large button to take a photo. The second shows the number 34 in large type, with a button that says correct and another to change it. The third shows that two photos are waiting for a signal."}
+
+For each screen, ask three questions:
+
+1. Where am I?
+2. What can I do here?
+3. Did it work?
+
+The third one is the most forgotten. In @fig-screens the second screen exists only to answer it.
+
+Please draw also what happens when things go wrong: no signal, an empty list, a photo that is too dark. Those screens are missing from most student projects, and users will see them on the first day.
+
+### Watch one person use it
+
+Put the paper in front of someone who isn't on your team. Give them a task: "Count shelf A-14." They press with a finger, and you change the paper. Don't explain anything. When they hesitate, write down where.
+
+Two or three people are enough for a first round. You are looking for the big problems, and those appear quickly.
+
+> **Volunteer 1, February 5.** Took the "photo" and waited. Then asked, "Is it saved?" *We added the number on a screen of its own.*
+
+You do this again later with the real app (@sec-ch13).
+
+### A quick prototype
+
+Sometimes paper isn't enough, because you need to feel how something moves, or your partner needs to see it on a phone. An AI assistant can make a prototype in an afternoon, and it is a very good use for one (@sec-ch12).
+
+Two rules help:
+
+- **Decide what question the prototype answers.** "Can a volunteer do this with gloves?" is a question. "What do you think?" isn't.
+- **Say that it is a prototype.** Partners see a screen that works and think the project is almost finished. Tell them that the numbers are invented and nothing is saved behind it.
+
+When you have the answer, the prototype has done its job. If you want to keep some of its code, review it like any other code.
+
+### Can everyone use it?
+
+Accessibility means that people with different abilities can use what you built. It also helps everyone else: a volunteer in a dark storage room needs the same strong contrast as a person with low vision.
+
+These checks take about ten minutes:
+
+- **Contrast.** Normal text needs a ratio of at least 4.5 to 1 with its background. There are free tools that measure it.
+- **Not only color.** If red means "wrong," add a word or a symbol too.
+- **Keyboard.** On a web page, can you do the main task without the mouse, and always see where you are?
+- **Labels.** Every field and every button has a name that a screen reader can say. Every image that matters has a description.
+- **Large text.** Make the text twice as big. Does the page still work?
+
+The W3C has a short guide with these and a few more [@w3c_easy_checks]. Passing them doesn't mean that your project is fully accessible, but it is a good start, and many public organizations will ask your partner about it.
+
+::: {.callout-tip title="Try it on your project"}
+Draw your main screen on paper, by hand, in five minutes. Give it to someone from another team with one task, and don't say anything. Where did they put their finger first? (15 minutes)
+:::
+
+## Common pitfalls
+
+- **Starting with the login page.** Draw the screen where the real work happens.
+- **A dashboard with everything.** Ask what the person decides after looking at it, and show only that.
+- **Testing only with your friends in computer science.** They understand almost anything.
+- **Asking "Do you like it?"** People are polite. Watch what they do.
+
+## Check your understanding
+
+1. What are the three questions that each screen should answer?
+2. What does your user do just before and just after using your screen?
+3. Which screen appears when something fails? Have you drawn it?
+4. What question would a prototype answer for your project?
+
+## Further reading
+
+- W3C Web Accessibility Initiative, *Easy Checks: A First Review of Web Accessibility* [@w3c_easy_checks].

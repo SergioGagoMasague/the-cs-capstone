@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-A capstone project is different from the assignments you have done before. The problem is real and not very well defined, you work with people you didn't choose, and it lasts about six months. You will use what you learned in your programming courses, and you will also need some things that those courses don't always teach: planning with a team, reviewing each other's code, testing something that other people will depend on, and explaining your work to people who will never see the code. I wrote this book to help you with those.
+A capstone project is different from the assignments you have done before. The problem is real and not very well defined, you work with people you didn't choose, and it lasts about six months. You will use what you learned in your programming courses, and you will also need some things that those courses don't always teach: planning with a team, reviewing each other's code, working with AI tools, testing something that other people will depend on, and explaining your work to people who will never see the code. I wrote this book to help you with those.
 
 The book follows one team from the first message to their partner until the day someone else takes over the repository. Along the way it covers how they plan, design, build and test, and each thing they have to write or present.
 
