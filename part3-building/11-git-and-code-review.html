@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>7&nbsp; Architecture on One Page – The CS Capstone</title>
+<title>11&nbsp; Git and Code Review – The CS Capstone</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -25,6 +25,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 /* CSS for citations */
 div.csl-bib-body { }
@@ -55,8 +90,8 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../part2-prd/08-reviewing.html" rel="next">
-<link href="../part2-prd/06-requirements.html" rel="prev">
+<link href="../part3-building/12-building-with-ai.html" rel="next">
+<link href="../part3-building/10-designing-parts.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -282,7 +317,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part2-prd/05-vision-page.html">Part II — Deciding What to Build</a></li><li class="breadcrumb-item"><a href="../part2-prd/07-architecture.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html">Part III — Building It</a></li><li class="breadcrumb-item"><a href="../part3-building/11-git-and-code-review.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -370,14 +405,20 @@ div.csl-indent {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part2-prd/07-architecture.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></a>
+  <a href="../part2-prd/07-screens-and-users.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">What People See and Use</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part2-prd/08-reviewing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></a>
+  <a href="../part2-prd/08-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part2-prd/09-reviewing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></a>
   </div>
 </li>
       </ul>
@@ -390,20 +431,32 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/09-designing-parts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></a>
+  <a href="../part3-building/10-designing-parts.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/10-git-and-code-review.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></a>
+  <a href="../part3-building/11-git-and-code-review.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/11-testing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></a>
+  <a href="../part3-building/12-building-with-ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Building with AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part3-building/13-testing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part3-building/14-putting-it-online.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Putting It Online</span></span></a>
   </div>
 </li>
       </ul>
@@ -416,20 +469,20 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/12-pitch.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></a>
+  <a href="../part4-presenting/15-pitch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/13-slides-and-demo.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span></a>
+  <a href="../part4-presenting/16-slides-and-demo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/14-progress-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">The Progress Report</span></span></a>
+  <a href="../part4-presenting/17-progress-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Progress Report</span></span></a>
   </div>
 </li>
       </ul>
@@ -442,20 +495,20 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/15-poster.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">The Poster and the Expo</span></span></a>
+  <a href="../part5-finishing/18-poster.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">The Poster and the Expo</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/16-repository.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">The Repository as Evidence</span></span></a>
+  <a href="../part5-finishing/19-repository.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Repository as Evidence</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/17-final-report-and-video.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Final Report and the Demo Video</span></span></a>
+  <a href="../part5-finishing/20-final-report-and-video.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The Final Report and the Demo Video</span></span></a>
   </div>
 </li>
       </ul>
@@ -496,28 +549,29 @@ div.csl-indent {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link active" data-scroll-target="#why-it-matters"><span class="header-section-number">7.1</span> Why it matters</a></li>
-  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts"><span class="header-section-number">7.2</span> Concepts</a>
+  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link active" data-scroll-target="#why-it-matters"><span class="header-section-number">11.1</span> Why it matters</a></li>
+  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts"><span class="header-section-number">11.2</span> Concepts</a>
   <ul class="collapse">
-  <li><a href="#boxes-run-arrows-carry" id="toc-boxes-run-arrows-carry" class="nav-link" data-scroll-target="#boxes-run-arrows-carry">Boxes run, arrows carry</a></li>
-  <li><a href="#follow-one-request" id="toc-follow-one-request" class="nav-link" data-scroll-target="#follow-one-request">Follow one request</a></li>
-  <li><a href="#write-down-decisions" id="toc-write-down-decisions" class="nav-link" data-scroll-target="#write-down-decisions">Write down decisions</a></li>
-  <li><a href="#say-how-you-will-test-it" id="toc-say-how-you-will-test-it" class="nav-link" data-scroll-target="#say-how-you-will-test-it">Say how you will test it</a></li>
+  <li><a href="#one-workflow" id="toc-one-workflow" class="nav-link" data-scroll-target="#one-workflow">One workflow</a></li>
+  <li><a href="#small-pull-requests" id="toc-small-pull-requests" class="nav-link" data-scroll-target="#small-pull-requests">Small pull requests</a></li>
+  <li><a href="#reviewing-code" id="toc-reviewing-code" class="nav-link" data-scroll-target="#reviewing-code">Reviewing code</a></li>
+  <li><a href="#conflicts" id="toc-conflicts" class="nav-link" data-scroll-target="#conflicts">Conflicts</a></li>
+  <li><a href="#let-the-computer-check" id="toc-let-the-computer-check" class="nav-link" data-scroll-target="#let-the-computer-check">Let the computer check</a></li>
+  <li><a href="#code-from-ai-assistants" id="toc-code-from-ai-assistants" class="nav-link" data-scroll-target="#code-from-ai-assistants">Code from AI assistants</a></li>
   </ul></li>
-  <li><a href="#design-trade-offs" id="toc-design-trade-offs" class="nav-link" data-scroll-target="#design-trade-offs"><span class="header-section-number">7.3</span> Design trade-offs</a></li>
-  <li><a href="#common-pitfalls" id="toc-common-pitfalls" class="nav-link" data-scroll-target="#common-pitfalls"><span class="header-section-number">7.4</span> Common pitfalls</a></li>
-  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">7.5</span> Check your understanding</a></li>
-  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">7.6</span> Further reading</a></li>
+  <li><a href="#common-pitfalls" id="toc-common-pitfalls" class="nav-link" data-scroll-target="#common-pitfalls"><span class="header-section-number">11.3</span> Common pitfalls</a></li>
+  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">11.4</span> Check your understanding</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">11.5</span> Further reading</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part2-prd/07-architecture.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part3-building/11-git-and-code-review.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part2-prd/05-vision-page.html">Part II — Deciding What to Build</a></li><li class="breadcrumb-item"><a href="../part2-prd/07-architecture.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html">Part III — Building It</a></li><li class="breadcrumb-item"><a href="../part3-building/11-git-and-code-review.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-ch07" class="quarto-section-identifier"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></h1>
+<h1 class="title"><span id="sec-ch11" class="quarto-section-identifier"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></h1>
 </div>
 
 
@@ -546,63 +600,58 @@ div.csl-indent {
 <div class="callout-body-container callout-body">
 <p>After this chapter you should be able to:</p>
 <ol type="1">
-<li>Draw a system diagram that a developer outside your team can read.</li>
-<li>Walk a reader through it by following one request.</li>
-<li>Record a design decision with its reason and its cost.</li>
-<li>Say how the most important parts will be tested.</li>
+<li>Follow one simple Git workflow as a team.</li>
+<li>Make pull requests that someone can review in ten minutes.</li>
+<li>Review a teammate’s code in a useful way.</li>
+<li>Let the computer check what it can check.</li>
 </ol>
 </div>
 </div>
-<section id="why-it-matters" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="why-it-matters"><span class="header-section-number">7.1</span> Why it matters</h2>
-<p>Here is a common architecture diagram: a box called Frontend, a box called Backend, a cylinder called Database, and three logos in a row. It could describe almost any web application, so it doesn’t tell the reader much about yours.</p>
-<p>A useful diagram answers the questions a new teammate asks on the first day. What are the parts? What moves between them? Where does it break? It should fit on one page, and you should be able to explain it in one paragraph.</p>
+<section id="why-it-matters" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="why-it-matters"><span class="header-section-number">11.1</span> Why it matters</h2>
+<p>You probably know Git already, at least for your own code. In a team, Git does something else for you: it keeps a version that always works, and it makes sure that at least two people have seen every change.</p>
+<p>It is also the record of who did what. Your instructor will look at it, and maybe a recruiter too.</p>
 </section>
-<section id="concepts" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="concepts"><span class="header-section-number">7.2</span> Concepts</h2>
-<section id="boxes-run-arrows-carry" class="level3">
-<h3 class="anchored" data-anchor-id="boxes-run-arrows-carry">Boxes run, arrows carry</h3>
-<p>Two rules fix most diagrams:</p>
+<section id="concepts" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="concepts"><span class="header-section-number">11.2</span> Concepts</h2>
+<section id="one-workflow" class="level3">
+<h3 class="anchored" data-anchor-id="one-workflow">One workflow</h3>
+<p>There are many Git workflows, and teams can spend a long time discussing them. For a team of five I recommend the simplest one, usually called GitHub flow <span class="citation" data-cites="github_flow">(<a href="../references.html#ref-github_flow" role="doc-biblioref">GitHub, n.d.</a>)</span>:</p>
 <ol type="1">
-<li><strong>A box is something that runs or stores</strong>: an app, a service, a worker, a database. React is not a box. The web page you wrote with React is.</li>
-<li><strong>An arrow is data that moves</strong>, and it has a label saying what. Without a label, the reader has to guess.</li>
+<li><code>main</code> always works. Nobody pushes to it directly.</li>
+<li>For each task, create a <strong>branch</strong> from <code>main</code>.</li>
+<li>Commit your changes, and push the branch.</li>
+<li>Open a <strong>pull request</strong> and ask one person to review it.</li>
+<li>When it is approved and the checks pass, <strong>merge</strong> it and delete the branch.</li>
 </ol>
-<p><a href="#fig-shelfcount" class="quarto-xref">Figure&nbsp;<span>7.1</span></a> follows both. Notice that you can tell what happens when a volunteer takes a photo, and what is still possible without a signal.</p>
-<div id="fig-shelfcount" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram. The phone app sends shelf photos to the API. The API stores photos and puts jobs in a queue. The counting worker takes a job, reads the photo and returns a count. The API saves counts in the database. The manager's web page reads totals from the API. The phone keeps unsent photos when there is no signal.">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-shelfcount-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../images/shelfcount-architecture.svg" class="img-fluid figure-img" alt="Diagram. The phone app sends shelf photos to the API. The API stores photos and puts jobs in a queue. The counting worker takes a job, reads the photo and returns a count. The API saves counts in the database. The manager's web page reads totals from the API. The phone keeps unsent photos when there is no signal.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-shelfcount-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7.1: ShelfCount’s architecture. Every box runs or stores something, and every arrow says what moves.
-</figcaption>
-</figure>
-</div>
-<p>Draw the system you have. If a part isn’t built yet, you can show it with a dashed outline.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> switch main <span class="kw">&amp;&amp;</span> <span class="fu">git</span> pull</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> switch <span class="at">-c</span> keep-photos-after-restart</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># ...work, with small commits...</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push <span class="at">-u</span> origin keep-photos-after-restart</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>A branch should live for one to three days. After two weeks it will be very different from <code>main</code>, and merging it will be painful. If the feature isn’t finished, merge the part that works and hide the button.</p>
+<p>On the first day, protect <code>main</code> in the repository settings, so that a review is required. Then nobody has to remember the rule.</p>
 </section>
-<section id="follow-one-request" class="level3">
-<h3 class="anchored" data-anchor-id="follow-one-request">Follow one request</h3>
-<p>Next to the diagram, write one paragraph that follows the most important action from beginning to end:</p>
+<section id="small-pull-requests" class="level3">
+<h3 class="anchored" data-anchor-id="small-pull-requests">Small pull requests</h3>
+<p>Google’s advice to its engineers is that about 100 lines is usually a reasonable size for a change, and 1,000 lines is usually too large <span class="citation" data-cites="google_small_cls">(<a href="../references.html#ref-google_small_cls" role="doc-biblioref">Google, n.d.</a>)</span>. The reason is simple. A person can review 100 lines carefully. With 1,000 lines, they will look at the first file and write “LGTM.”</p>
+<p>A good description answers what, why, and how to check it:</p>
 <blockquote class="blockquote">
-<p>A volunteer photographs a shelf. The app keeps the photo on the phone until the API confirms that it arrived, so nothing is lost without a signal. The API stores the photo and puts a job in the queue. The counting worker takes the job, counts the cases and sends back a number and how sure it is. The API saves the count and the phone shows it. If the worker isn’t sure, the app asks the volunteer to check.</p>
+<p><strong>Keep unsent photos after the phone restarts</strong></p>
+<p>Photos were kept in memory, so they were lost if the phone restarted without a signal. Now they are saved in the app’s database until the server confirms them.</p>
+<p><strong>To check:</strong> turn on airplane mode, take a photo, restart the phone, open the app. The photo should say “waiting.”</p>
+<p>Closes #41. Not included: a limit on how many photos can wait (#47).</p>
 </blockquote>
-<p>I recommend writing this paragraph even if nobody asks for it. If you get stuck in the middle, you have probably found a problem in the design, and it is much easier to fix it now.</p>
 </section>
-<section id="write-down-decisions" class="level3">
-<h3 class="anchored" data-anchor-id="write-down-decisions">Write down decisions</h3>
-<p>In April someone will ask why the counting doesn’t run on the phone, and by then it is hard to remember. A decision record helps with this. It is a few lines you write when you decide: the situation, the choice, and what it costs you <span class="citation" data-cites="nygard_adr_2011">(<a href="../references.html#ref-nygard_adr_2011" role="doc-biblioref">Nygard 2011</a>)</span>.</p>
-<blockquote class="blockquote">
-<p><strong>Decision: count on the server, not on the phone</strong> (February 3)</p>
-<p><strong>Situation.</strong> The volunteers’ phones are about five years old. Our model took 14 seconds per photo on one of them, and we need the whole shelf under 30.</p>
-<p><strong>Choice.</strong> The phone sends the photo and a server counts. We also considered a smaller model on the phone, which was fast enough but got one count in three wrong.</p>
-<p><strong>Cost.</strong> We need a server someone pays for, and counts wait until there is a signal. We accept the wait, because the manager only needs totals at the end of the day.</p>
-</blockquote>
-<p>Please don’t skip the cost. Every choice has one, so if you can’t find it, look again or ask your mentor. Write down the option you rejected too, so the team doesn’t have to discuss it again every month.</p>
-<p>You don’t need many. Record the ones that would be expensive to change: where data lives, what runs where, what you buy and what you build.</p>
-</section>
-<section id="say-how-you-will-test-it" class="level3">
-<h3 class="anchored" data-anchor-id="say-how-you-will-test-it">Say how you will test it</h3>
-<p>End with a line for each of your most important requirements:</p>
+<section id="reviewing-code" class="level3">
+<h3 class="anchored" data-anchor-id="reviewing-code">Reviewing code</h3>
+<p>The advice in <a href="../part2-prd/09-reviewing.html" class="quarto-xref"><span>Chapter 9</span></a> works for code too: say where, say what and why, and suggest one thing. When you review, look for the following, in this order:</p>
+<ol type="1">
+<li><strong>Does it do what the description says?</strong> Get the branch and try it, at least for anything a user can see.</li>
+<li><strong>What happens when something goes wrong?</strong> No signal, an empty list, the same request twice.</li>
+<li><strong>Will I understand this in two months?</strong> Names, a function that is too long, a missing comment about <em>why</em>.</li>
+<li><strong>Is there a test</strong> for the part that could break?</li>
+</ol>
+<p>Let a tool take care of spaces and quotes. Don’t spend a human review on them.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -610,30 +659,53 @@ Figure&nbsp;7.1: ShelfCount’s architecture. Every box runs or stores something
 </colgroup>
 <thead>
 <tr class="header">
-<th>Requirement</th>
-<th>How we will test it</th>
+<th>Comment</th>
+<th>Better</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>A 20-case shelf in under 30 seconds</td>
-<td>Time 30 real scans in the storage room, report the median</td>
+<td>“This is wrong.”</td>
+<td>“If <code>photos</code> is empty, line 32 fails. Can we return early?”</td>
 </tr>
 <tr class="even">
-<td>Counts are right</td>
-<td>Run every new model on the same 240 photos, counted by hand</td>
+<td>“Why did you do it like this?”</td>
+<td>“I expected this to use <code>outbox.add</code>. Is there a reason to write directly to the table?”</td>
 </tr>
 <tr class="odd">
-<td>No count lost without a signal</td>
-<td>Airplane mode, five photos, restart the phone, reconnect</td>
-</tr>
-<tr class="even">
-<td>Wrong counts can be corrected</td>
-<td>Automated test, plus watch two volunteers do it</td>
+<td>“LGTM”</td>
+<td>“I tried it with airplane mode and a restart, and it works. I like the name <code>pending</code>.”</td>
 </tr>
 </tbody>
 </table>
-<p>It takes about ten minutes to write this table, and it helps you plan. For example, the team found out that they needed 240 photos counted by hand, which takes several Fridays.</p>
+<p>Please review within one day. A teammate who waits three days for a review will start something else, and then you will have five things open and none finished.</p>
+</section>
+<section id="conflicts" class="level3">
+<h3 class="anchored" data-anchor-id="conflicts">Conflicts</h3>
+<p>A merge conflict only means that two people changed the same lines. Don’t guess which version is right. Call the other person, look at it together, and run the tests after you fix it. If you have conflicts every week, your branches live too long, or two people own the same file.</p>
+</section>
+<section id="let-the-computer-check" class="level3">
+<h3 class="anchored" data-anchor-id="let-the-computer-check">Let the computer check</h3>
+<p><strong>Continuous integration</strong> (CI) runs your checks every time someone opens a pull request. GitHub Actions can do it with a small file:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># .github/workflows/checks.yml</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">name</span><span class="kw">:</span><span class="at"> checks</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">on</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">pull_request</span><span class="kw">]</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">jobs</span><span class="kw">:</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">test</span><span class="kw">:</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">runs-on</span><span class="kw">:</span><span class="at"> ubuntu-latest</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">steps</span><span class="kw">:</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">uses</span><span class="kw">:</span><span class="at"> actions/checkout@v4</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">uses</span><span class="kw">:</span><span class="at"> actions/setup-python@v5</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="at">        </span><span class="fu">with</span><span class="kw">:</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="at">          </span><span class="fu">python-version</span><span class="kw">:</span><span class="at"> </span><span class="st">"3.11"</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">run</span><span class="kw">:</span><span class="at"> pip install -r requirements.txt</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">run</span><span class="kw">:</span><span class="at"> ruff check .</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">run</span><span class="kw">:</span><span class="at"> pytest</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Set this up in the first two weeks, even if you only have one test. It is easy to add tests later, and difficult to add the habit.</p>
+</section>
+<section id="code-from-ai-assistants" class="level3">
+<h3 class="anchored" data-anchor-id="code-from-ai-assistants">Code from AI assistants</h3>
+<p>Many of you will write part of your code with an AI assistant. The rule is the same as for any other code: the person who opens the pull request has read it, has run it, and can explain every line. “The AI wrote it” is not an answer in a review, and it won’t be one in an interview either. <a href="12-building-with-ai.html" class="quarto-xref"><span>Chapter 12</span></a> has more about this.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -644,79 +716,43 @@ Figure&nbsp;7.1: ShelfCount’s architecture. Every box runs or stores something
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Give your diagram to another team and say nothing. Ask them to explain your system back to you. Write down every point where they hesitate or get it wrong, and fix the diagram there. (15 minutes)</p>
+<p>Look at the last three pull requests of your team. How many lines did each one have? Does the description say how to check it? What did the reviewer write? Choose one thing to improve this week. (10 minutes)</p>
 </div>
 </div>
 </section>
 </section>
-<section id="design-trade-offs" class="level2" data-number="7.3">
-<h2 data-number="7.3" class="anchored" data-anchor-id="design-trade-offs"><span class="header-section-number">7.3</span> Design trade-offs</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Kind of diagram</th>
-<th>Use it when</th>
-<th>Skip it when</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>System diagram, as above</td>
-<td>Always. Start here</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Sequence diagram</td>
-<td>The order of messages is the hard part, such as login or payments</td>
-<td>One request goes straight through</td>
-</tr>
-<tr class="odd">
-<td>Data model</td>
-<td>Relations between data are complicated</td>
-<td>You have four tables</td>
-</tr>
-<tr class="even">
-<td>Screen flow</td>
-<td>You are discussing the design with users</td>
-<td>The reader is a developer</td>
-</tr>
-</tbody>
-</table>
-<p>I prefer one diagram that is up to date over five that are not.</p>
-</section>
-<section id="common-pitfalls" class="level2" data-number="7.4">
-<h2 data-number="7.4" class="anchored" data-anchor-id="common-pitfalls"><span class="header-section-number">7.4</span> Common pitfalls</h2>
+<section id="common-pitfalls" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="common-pitfalls"><span class="header-section-number">11.3</span> Common pitfalls</h2>
 <ul>
-<li><strong>Logos in place of names.</strong> Write what each part does in your system.</li>
-<li><strong>One box called “AI.”</strong> Say what goes in and what comes out.</li>
-<li><strong>A diagram from a generator that nobody checked.</strong> Make sure that every part in it exists in your project.</li>
-<li><strong>Text too small to read.</strong> If it doesn’t fit on a page, show less.</li>
+<li><strong>Approving without opening the code</strong>, because the author is your friend or the deadline is tonight.</li>
+<li><strong>One huge pull request in the last week</strong>, called “final changes.”</li>
+<li><strong>Working under a teammate’s account</strong>, or never setting your name in Git. Then nobody can see your work. Check it with <code>git config user.email</code>.</li>
+<li><strong>Committing keys or passwords.</strong> See <a href="../part5-finishing/19-repository.html" class="quarto-xref"><span>Chapter 19</span></a> for what to do.</li>
 </ul>
 </section>
-<section id="check-your-understanding" class="level2" data-number="7.5">
-<h2 data-number="7.5" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">7.5</span> Check your understanding</h2>
+<section id="check-your-understanding" class="level2" data-number="11.4">
+<h2 data-number="11.4" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">11.4</span> Check your understanding</h2>
 <ol type="1">
-<li>What should every arrow in the diagram have?</li>
-<li>Write the “cost” line for one decision your team already made.</li>
-<li>Follow your most important user action through your diagram. Where did you hesitate?</li>
-<li>Which of your requirements would be hardest to test? What do you need to prepare now?</li>
+<li>Why should a branch live only a few days?</li>
+<li>Write the “to check” part for the last change you made.</li>
+<li>Rewrite “LGTM” as a useful comment on a real pull request.</li>
+<li>What does your CI check today? What should it check?</li>
 </ol>
 </section>
-<section id="further-reading" class="level2" data-number="7.6">
-<h2 data-number="7.6" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">7.6</span> Further reading</h2>
+<section id="further-reading" class="level2" data-number="11.5">
+<h2 data-number="11.5" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">11.5</span> Further reading</h2>
 <ul>
-<li>M. Nygard, <em>Documenting Architecture Decisions</em> <span class="citation" data-cites="nygard_adr_2011">(<a href="../references.html#ref-nygard_adr_2011" role="doc-biblioref">Nygard 2011</a>)</span>. Two pages, and itself written as a decision record.</li>
+<li>GitHub Docs, <em>GitHub Flow</em> <span class="citation" data-cites="github_flow">(<a href="../references.html#ref-github_flow" role="doc-biblioref">GitHub, n.d.</a>)</span>.</li>
+<li>Google Engineering Practices, <em>Small CLs</em> <span class="citation" data-cites="google_small_cls">(<a href="../references.html#ref-google_small_cls" role="doc-biblioref">Google, n.d.</a>)</span>.</li>
 </ul>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
-<div id="ref-nygard_adr_2011" class="csl-entry" role="listitem">
-Nygard, Michael. 2011. <span>“<span>Documenting Architecture Decisions</span>.”</span> <a href="https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions">https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions</a>.
+<div id="ref-github_flow" class="csl-entry" role="listitem">
+GitHub. n.d. <span>“<span>GitHub Flow</span>.”</span> <a href="https://docs.github.com/en/get-started/using-github/github-flow">https://docs.github.com/en/get-started/using-github/github-flow</a>.
+</div>
+<div id="ref-google_small_cls" class="csl-entry" role="listitem">
+Google. n.d. <span>“<span>Small CLs</span>.”</span> Google Engineering Practices Documentation. <a href="https://google.github.io/eng-practices/review/developer/small-cls.html">https://google.github.io/eng-practices/review/developer/small-cls.html</a>.
 </div>
 </div>
 </section>
@@ -1248,13 +1284,13 @@ Nygard, Michael. 2011. <span>“<span>Documenting Architecture Decisions</span>.
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../part2-prd/06-requirements.html" class="pagination-link" aria-label="Requirements Someone Can Test">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Requirements Someone Can Test</span></span>
+      <a href="../part3-building/10-designing-parts.html" class="pagination-link" aria-label="Designing Parts That Fit Together">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../part2-prd/08-reviewing.html" class="pagination-link" aria-label="Reviewing Each Other's Work">
-        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../part3-building/12-building-with-ai.html" class="pagination-link" aria-label="Building with AI">
+        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Building with AI</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1266,7 +1302,7 @@ Nygard, Michael. 2011. <span>“<span>Documenting Architecture Decisions</span>.
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part2-prd/07-architecture.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part3-building/11-git-and-code-review.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;
     </div>

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>12&nbsp; The One-Minute Pitch – The CS Capstone</title>
+<title>13&nbsp; Testing What Matters – The CS Capstone</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -25,6 +25,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 /* CSS for citations */
 div.csl-bib-body { }
@@ -55,8 +90,8 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../part4-presenting/13-slides-and-demo.html" rel="next">
-<link href="../part3-building/11-testing.html" rel="prev">
+<link href="../part3-building/14-putting-it-online.html" rel="next">
+<link href="../part3-building/12-building-with-ai.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -282,7 +317,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part4-presenting/12-pitch.html">Part IV — Presenting and Reporting</a></li><li class="breadcrumb-item"><a href="../part4-presenting/12-pitch.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html">Part III — Building It</a></li><li class="breadcrumb-item"><a href="../part3-building/13-testing.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Testing What Matters</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -370,14 +405,20 @@ div.csl-indent {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part2-prd/07-architecture.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></a>
+  <a href="../part2-prd/07-screens-and-users.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">What People See and Use</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part2-prd/08-reviewing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></a>
+  <a href="../part2-prd/08-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part2-prd/09-reviewing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></a>
   </div>
 </li>
       </ul>
@@ -390,20 +431,32 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/09-designing-parts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></a>
+  <a href="../part3-building/10-designing-parts.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/10-git-and-code-review.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></a>
+  <a href="../part3-building/11-git-and-code-review.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/11-testing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></a>
+  <a href="../part3-building/12-building-with-ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Building with AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part3-building/13-testing.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part3-building/14-putting-it-online.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Putting It Online</span></span></a>
   </div>
 </li>
       </ul>
@@ -416,20 +469,20 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/12-pitch.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></a>
+  <a href="../part4-presenting/15-pitch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/13-slides-and-demo.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span></a>
+  <a href="../part4-presenting/16-slides-and-demo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/14-progress-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">The Progress Report</span></span></a>
+  <a href="../part4-presenting/17-progress-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Progress Report</span></span></a>
   </div>
 </li>
       </ul>
@@ -442,20 +495,20 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/15-poster.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">The Poster and the Expo</span></span></a>
+  <a href="../part5-finishing/18-poster.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">The Poster and the Expo</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/16-repository.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">The Repository as Evidence</span></span></a>
+  <a href="../part5-finishing/19-repository.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Repository as Evidence</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/17-final-report-and-video.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Final Report and the Demo Video</span></span></a>
+  <a href="../part5-finishing/20-final-report-and-video.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The Final Report and the Demo Video</span></span></a>
   </div>
 </li>
       </ul>
@@ -496,27 +549,31 @@ div.csl-indent {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link active" data-scroll-target="#why-it-matters"><span class="header-section-number">12.1</span> Why it matters</a></li>
-  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts"><span class="header-section-number">12.2</span> Concepts</a>
+  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link active" data-scroll-target="#why-it-matters"><span class="header-section-number">13.1</span> Why it matters</a></li>
+  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts"><span class="header-section-number">13.2</span> Concepts</a>
   <ul class="collapse">
-  <li><a href="#an-order-that-works" id="toc-an-order-that-works" class="nav-link" data-scroll-target="#an-order-that-works">An order that works</a></li>
-  <li><a href="#same-project-different-listener" id="toc-same-project-different-listener" class="nav-link" data-scroll-target="#same-project-different-listener">Same project, different listener</a></li>
-  <li><a href="#your-story-in-an-interview" id="toc-your-story-in-an-interview" class="nav-link" data-scroll-target="#your-story-in-an-interview">Your story in an interview</a></li>
-  <li><a href="#practicing" id="toc-practicing" class="nav-link" data-scroll-target="#practicing">Practicing</a></li>
+  <li><a href="#start-from-your-requirements" id="toc-start-from-your-requirements" class="nav-link" data-scroll-target="#start-from-your-requirements">Start from your requirements</a></li>
+  <li><a href="#three-levels" id="toc-three-levels" class="nav-link" data-scroll-target="#three-levels">Three levels</a></li>
+  <li><a href="#a-unit-test" id="toc-a-unit-test" class="nav-link" data-scroll-target="#a-unit-test">A unit test</a></li>
+  <li><a href="#writing-the-test-first" id="toc-writing-the-test-first" class="nav-link" data-scroll-target="#writing-the-test-first">Writing the test first</a></li>
+  <li><a href="#try-to-break-it" id="toc-try-to-break-it" class="nav-link" data-scroll-target="#try-to-break-it">Try to break it</a></li>
+  <li><a href="#testing-with-real-people" id="toc-testing-with-real-people" class="nav-link" data-scroll-target="#testing-with-real-people">Testing with real people</a></li>
+  <li><a href="#parts-that-use-ai" id="toc-parts-that-use-ai" class="nav-link" data-scroll-target="#parts-that-use-ai">Parts that use AI</a></li>
+  <li><a href="#before-a-release" id="toc-before-a-release" class="nav-link" data-scroll-target="#before-a-release">Before a release</a></li>
   </ul></li>
-  <li><a href="#common-pitfalls" id="toc-common-pitfalls" class="nav-link" data-scroll-target="#common-pitfalls"><span class="header-section-number">12.3</span> Common pitfalls</a></li>
-  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">12.4</span> Check your understanding</a></li>
-  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">12.5</span> Further reading</a></li>
+  <li><a href="#common-pitfalls" id="toc-common-pitfalls" class="nav-link" data-scroll-target="#common-pitfalls"><span class="header-section-number">13.3</span> Common pitfalls</a></li>
+  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">13.4</span> Check your understanding</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">13.5</span> Further reading</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part4-presenting/12-pitch.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part3-building/13-testing.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part4-presenting/12-pitch.html">Part IV — Presenting and Reporting</a></li><li class="breadcrumb-item"><a href="../part4-presenting/12-pitch.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html">Part III — Building It</a></li><li class="breadcrumb-item"><a href="../part3-building/13-testing.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Testing What Matters</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-ch12" class="quarto-section-identifier"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></h1>
+<h1 class="title"><span id="sec-ch13" class="quarto-section-identifier"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></h1>
 </div>
 
 
@@ -545,88 +602,141 @@ div.csl-indent {
 <div class="callout-body-container callout-body">
 <p>After this chapter you should be able to:</p>
 <ol type="1">
-<li>Explain your project in one minute without slides.</li>
-<li>Change it for a recruiter, an engineer or a neighbor.</li>
-<li>Turn your part of the project into an interview answer.</li>
+<li>Decide what to test first when you can’t test everything.</li>
+<li>Write a unit test, and use test-driven development when it helps.</li>
+<li>Test the whole system, including what happens when something fails.</li>
+<li>Test with real users.</li>
+<li>Measure a part that uses AI.</li>
 </ol>
 </div>
 </div>
-<section id="why-it-matters" class="level2" data-number="12.1">
-<h2 data-number="12.1" class="anchored" data-anchor-id="why-it-matters"><span class="header-section-number">12.1</span> Why it matters</h2>
-<p>“So, what are you working on?” You will hear it from recruiters, from your partner’s boss, at the Expo and at family dinners. You will usually have about a minute to answer.</p>
-<p>You don’t need to explain everything in that minute. If the other person asks you a second question, your pitch worked.</p>
+<section id="why-it-matters" class="level2" data-number="13.1">
+<h2 data-number="13.1" class="anchored" data-anchor-id="why-it-matters"><span class="header-section-number">13.1</span> Why it matters</h2>
+<p>Every team tests. The question is when, and who is watching. If you don’t look for the problems, your partner will find them, or they will appear during the demo.</p>
+<p>You won’t have time to test everything, and you don’t need to. Think about what would hurt the most if it failed, and begin there.</p>
 </section>
-<section id="concepts" class="level2" data-number="12.2">
-<h2 data-number="12.2" class="anchored" data-anchor-id="concepts"><span class="header-section-number">12.2</span> Concepts</h2>
-<section id="an-order-that-works" class="level3">
-<h3 class="anchored" data-anchor-id="an-order-that-works">An order that works</h3>
-<ol type="1">
-<li><strong>Who has the problem, and what it costs them.</strong></li>
-<li><strong>What you built</strong>, in one sentence.</li>
-<li><strong>The hardest part, and what you did about it.</strong></li>
-<li><strong>What works today.</strong></li>
-</ol>
-<p>Spoken by Ben, it takes about 45 seconds:</p>
-<blockquote class="blockquote">
-<p>You know how food banks run on volunteers? At the one we work with, four people spend three hours every Friday counting boxes on shelves. We built a phone app that does it from a photo. The hard part was that the storage room has no signal and the phones are old, so I wrote the piece that keeps photos on the phone and sends them later without losing or repeating any. Last Friday one person did the whole count in under an hour.</p>
-</blockquote>
-<p>He says “I” for his own work and “we” for the team’s. He uses numbers a listener can picture. He stops at a point where the obvious next question is “how does it count from a photo?”</p>
+<section id="concepts" class="level2" data-number="13.2">
+<h2 data-number="13.2" class="anchored" data-anchor-id="concepts"><span class="header-section-number">13.2</span> Concepts</h2>
+<section id="start-from-your-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="start-from-your-requirements">Start from your requirements</h3>
+<p>In your PRD you wrote how you will test the most important requirements (<a href="../part2-prd/08-architecture.html" class="quarto-xref"><span>Chapter 8</span></a>). That is your test plan. For each one, ask two questions: how likely is it to break, and how bad would it be?</p>
+<p>For ShelfCount, a wrong color on a button is annoying. A lost count means that the manager orders the wrong food and stops trusting the app. So the team wrote most of their tests around the counts, and almost none around the buttons.</p>
 </section>
-<section id="same-project-different-listener" class="level3">
-<h3 class="anchored" data-anchor-id="same-project-different-listener">Same project, different listener</h3>
-<p>Keep the order and change the third part.</p>
+<section id="three-levels" class="level3">
+<h3 class="anchored" data-anchor-id="three-levels">Three levels</h3>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Listener</th>
-<th>What they want to know</th>
-<th>So Ben says</th>
+<th>Level</th>
+<th>What it checks</th>
+<th>Speed</th>
+<th>How many</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Recruiter</td>
-<td>What can you do?</td>
-<td>“I designed how the app works offline and tested it by killing the phone in the middle of a scan.”</td>
+<td><strong>Unit</strong></td>
+<td>One function or class, alone</td>
+<td>Very fast</td>
+<td>Many</td>
 </tr>
 <tr class="even">
-<td>Engineer</td>
-<td>Was it hard, and why?</td>
-<td>“Every photo gets an ID on the phone, so if it is sent twice the server counts it once.”</td>
+<td><strong>Integration</strong></td>
+<td>Two or more parts together, with a real database or queue</td>
+<td>Seconds</td>
+<td>Some</td>
 </tr>
 <tr class="odd">
-<td>Partner’s boss</td>
-<td>What do we get?</td>
-<td>“Eleven volunteer hours back every Friday.”</td>
-</tr>
-<tr class="even">
-<td>Your neighbor</td>
-<td>What is it?</td>
-<td>“You take a photo of a shelf and it tells you how many boxes there are.”</td>
+<td><strong>End to end</strong></td>
+<td>The whole path, as a user would do it</td>
+<td>Slow, and breaks easily</td>
+<td>A few, for the main path</td>
 </tr>
 </tbody>
 </table>
-<p>When you don’t know who you are talking to, start with the neighbor version. You can always add more detail if they ask.</p>
+<p>Unit tests alone are not enough. In many student projects every part works, and the problem is between the parts. If you only have time for one automated test this week, write one that goes from the photo to the total on the web page.</p>
 </section>
-<section id="your-story-in-an-interview" class="level3">
-<h3 class="anchored" data-anchor-id="your-story-in-an-interview">Your story in an interview</h3>
-<p>Interviewers ask for stories: “Tell me about a hard problem you solved,” “Tell me about a disagreement in your team.” A common way to structure the answer is STAR: situation, task, action, result <span class="citation" data-cites="mit_capd_star">(<a href="../references.html#ref-mit_capd_star" role="doc-biblioref">MIT Career Advising &amp; Professional Development, n.d.</a>)</span>. Spend most of the time on the action, because that is the part about you.</p>
+<section id="a-unit-test" class="level3">
+<h3 class="anchored" data-anchor-id="a-unit-test">A unit test</h3>
+<p>A good test has a name that says what should happen, and three parts: prepare, do, check.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> test_same_photo_sent_twice_is_counted_once():</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    store <span class="op">=</span> CountStore()                                <span class="co"># prepare</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    store.add(photo_id<span class="op">=</span><span class="st">"p1"</span>, shelf<span class="op">=</span><span class="st">"A-14"</span>, cases<span class="op">=</span><span class="dv">34</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    store.add(photo_id<span class="op">=</span><span class="st">"p1"</span>, shelf<span class="op">=</span><span class="st">"A-14"</span>, cases<span class="op">=</span><span class="dv">34</span>)    <span class="co"># do</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> store.total(<span class="st">"A-14"</span>) <span class="op">==</span> <span class="dv">34</span>                    <span class="co"># check</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">len</span>(store.history(<span class="st">"A-14"</span>)) <span class="op">==</span> <span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>When this test fails, its name already tells you what is broken.</p>
+</section>
+<section id="writing-the-test-first" class="level3">
+<h3 class="anchored" data-anchor-id="writing-the-test-first">Writing the test first</h3>
+<p>In <strong>test-driven development</strong> (TDD) you write the test before the code <span class="citation" data-cites="beck_tdd">(<a href="../references.html#ref-beck_tdd" role="doc-biblioref">Beck 2002</a>)</span>:</p>
+<ol type="1">
+<li>Write a small test and see it fail (red).</li>
+<li>Write the simplest code that makes it pass (green).</li>
+<li>Clean up the code, with the test protecting you (refactor).</li>
+</ol>
+<p>It feels slow at first. It helps because you have to decide what the code should do before you think about how. I suggest trying it for logic with clear rules, such as adding up counts or checking permissions. For a screen that you are still designing, it is usually too early.</p>
+<p>There is one moment when you should always write the test first: when you fix a bug. Write a test that shows the bug, see it fail, and then fix it. That bug won’t come back without telling you.</p>
+</section>
+<section id="try-to-break-it" class="level3">
+<h3 class="anchored" data-anchor-id="try-to-break-it">Try to break it</h3>
+<p>Users will do things that you didn’t imagine. Before they do, spend one hour as a team trying to break your own system. Give each person a different part from the one they built, because we are all too kind to our own code.</p>
+<ul>
+<li>No signal, slow signal, or losing the signal in the middle</li>
+<li>Press the button twice, quickly</li>
+<li>Nothing in the list, or ten thousand things in it</li>
+<li>Names with accents, emoji, or an apostrophe</li>
+<li>Two people changing the same thing at the same time</li>
+<li>The phone restarts, or the battery dies</li>
+</ul>
+<p>Write each problem as an issue, with the steps to see it again.</p>
+</section>
+<section id="testing-with-real-people" class="level3">
+<h3 class="anchored" data-anchor-id="testing-with-real-people">Testing with real people</h3>
+<p>Three or four real users will show you things that no automated test can. You don’t need a laboratory:</p>
+<ol type="1">
+<li>Give them a task and not instructions: “Please count this shelf.”</li>
+<li>Ask them to think aloud.</li>
+<li>Stay quiet. This is the difficult part. When they get stuck, count to ten before you help.</li>
+<li>Write down where they stopped and what they said.</li>
+</ol>
 <blockquote class="blockquote">
-<p><strong>Situation.</strong> Our app lost counts when the storage room had no signal.</p>
-<p><strong>Task.</strong> I was responsible for making sure that never happened.</p>
-<p><strong>Action.</strong> I first reproduced it, by scanning in airplane mode and restarting the phone. Then I gave each photo an ID when it is taken and kept it on the phone until the server confirmed that exact ID. I wrote a test that cuts the connection at each step, and it found one more case, where the confirmation itself got lost.</p>
-<p><strong>Result.</strong> In three Friday counts, about 1,200 photos, we lost none.</p>
+<p><strong>Friday April 30, volunteer 3.</strong> Took the photo and then waited. Didn’t see that the number at the top had changed. Asked: “Did it work?” <em>Idea: show the new count large, in the middle, for two seconds.</em></p>
 </blockquote>
-<p>I recommend writing down three or four of these stories while you still remember the details. Include one about something that went wrong and what you changed. Interviewers often ask about it.</p>
+<p>That note is worth more than a survey where everyone gives you four stars out of five. Ask for permission before you record anyone, and don’t write down names if you don’t need them.</p>
 </section>
-<section id="practicing" class="level3">
-<h3 class="anchored" data-anchor-id="practicing">Practicing</h3>
-<p>It is normal to feel strange the first time. Please practice aloud, with another person and a timer. Reading it silently is not the same, because we write longer sentences than we speak. Don’t memorize it word by word. Memorize the four points and the first sentence, and let the rest change every time.</p>
+<section id="parts-that-use-ai" class="level3">
+<h3 class="anchored" data-anchor-id="parts-that-use-ai">Parts that use AI</h3>
+<p>A model is never simply right or wrong. It is right some of the time, so test it with numbers:</p>
+<ul>
+<li><strong>Keep a fixed set of examples with the correct answers</strong>, and never use them for training. ShelfCount keeps 240 photos, counted by hand, only for this.</li>
+<li><strong>Measure every new version on the same set</strong>, and write down the result. Then you know if it really got better.</li>
+<li><strong>Look at the errors one by one.</strong> ShelfCount’s total was 92%, but almost all the errors were loose produce. The average didn’t show it.</li>
+<li><strong>Decide what the system does when the model is wrong</strong>, because it will be. ShelfCount asks the volunteer to check when the model isn’t sure.</li>
+</ul>
+<p>If you use a large language model through an API, the same idea works. Save 30 to 50 real questions with a description of a good answer, and run them again each time you change the prompt or the model.</p>
+</section>
+<section id="before-a-release" class="level3">
+<h3 class="anchored" data-anchor-id="before-a-release">Before a release</h3>
+<p>Before a demo or a delivery to your partner, one person who didn’t write the code goes through a short list, on a real device and not on the developer’s laptop:</p>
+<blockquote class="blockquote">
+<ol type="1">
+<li>Fresh install, following the README.</li>
+<li>Main path: photo, count, correction, total on the web page.</li>
+<li>Airplane mode, two photos, reconnect.</li>
+<li>The three bugs we fixed last week.</li>
+</ol>
+<p><em>May 20, Chloe. All fine except 3: the second photo took four minutes. Issue #88.</em></p>
+</blockquote>
+<p>This takes twenty minutes, and it goes directly into your progress report as evidence.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -637,39 +747,39 @@ div.csl-indent {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>In groups of three from different teams: one speaks for a minute, one listens, one keeps time. The listener then says who has the problem and what was built. If they can’t, the speaker tries again. Rotate. (15 minutes)</p>
+<p>What is the worst thing that could happen if one part of your system failed without anyone noticing? Write one automated test for it this week. Then swap with another team, and try to break each other’s system for 15 minutes.</p>
 </div>
 </div>
 </section>
 </section>
-<section id="common-pitfalls" class="level2" data-number="12.3">
-<h2 data-number="12.3" class="anchored" data-anchor-id="common-pitfalls"><span class="header-section-number">12.3</span> Common pitfalls</h2>
+<section id="common-pitfalls" class="level2" data-number="13.3">
+<h2 data-number="13.3" class="anchored" data-anchor-id="common-pitfalls"><span class="header-section-number">13.3</span> Common pitfalls</h2>
 <ul>
-<li><strong>Starting with the technology.</strong> “It’s a React Native app with a Python backend” is not very interesting yet, even for an engineer. Start with the person who has the problem.</li>
-<li><strong>“We” all the way through.</strong> The recruiter wants to know what you did.</li>
-<li><strong>Going on after a minute.</strong> Stop, and let them ask.</li>
-<li><strong>Hiding what doesn’t work.</strong> “It still has trouble with loose produce, and that’s what I’m on now” makes the rest more believable.</li>
+<li><strong>Testing only the case that works.</strong> Your demo already covers that one.</li>
+<li><strong>Tests that depend on each other</strong>, or on the internet. They fail for no reason, and people stop looking at them.</li>
+<li><strong>Chasing a coverage number.</strong> 90% coverage of the easy parts is worth less than one test of the difficult part.</li>
+<li><strong>Leaving all the testing for the end</strong>, when there is no time to fix what you find.</li>
 </ul>
 </section>
-<section id="check-your-understanding" class="level2" data-number="12.4">
-<h2 data-number="12.4" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">12.4</span> Check your understanding</h2>
+<section id="check-your-understanding" class="level2" data-number="13.4">
+<h2 data-number="13.4" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">13.4</span> Check your understanding</h2>
 <ol type="1">
-<li>What are the four parts of the pitch?</li>
-<li>Write your first sentence. Does it mention a person?</li>
-<li>Give the third part of your pitch twice, for a recruiter and for an engineer.</li>
-<li>In a STAR answer, which part should be longest, and why?</li>
+<li>Which failure would hurt your partner the most? Do you have a test for it?</li>
+<li>Why can all the unit tests pass while the system doesn’t work?</li>
+<li>You found a bug. What do you write first?</li>
+<li>If your project uses a model, what is your fixed set of examples?</li>
 </ol>
 </section>
-<section id="further-reading" class="level2" data-number="12.5">
-<h2 data-number="12.5" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">12.5</span> Further reading</h2>
+<section id="further-reading" class="level2" data-number="13.5">
+<h2 data-number="13.5" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">13.5</span> Further reading</h2>
 <ul>
-<li>MIT Career Advising &amp; Professional Development, <em>Using the STAR Method</em> <span class="citation" data-cites="mit_capd_star">(<a href="../references.html#ref-mit_capd_star" role="doc-biblioref">MIT Career Advising &amp; Professional Development, n.d.</a>)</span>, with a worksheet.</li>
+<li>K. Beck, <em>Test-Driven Development: By Example</em> <span class="citation" data-cites="beck_tdd">(<a href="../references.html#ref-beck_tdd" role="doc-biblioref">Beck 2002</a>)</span>.</li>
 </ul>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
-<div id="ref-mit_capd_star" class="csl-entry" role="listitem">
-MIT Career Advising &amp; Professional Development. n.d. <span>“<span class="nocase">Using the STAR Method for Your Next Behavioral Interview</span>.”</span> <a href="https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/">https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/</a>.
+<div id="ref-beck_tdd" class="csl-entry" role="listitem">
+Beck, Kent. 2002. <em><span>Test-Driven Development: By Example</span></em>. Addison-Wesley.
 </div>
 </div>
 </section>
@@ -1201,13 +1311,13 @@ MIT Career Advising &amp; Professional Development. n.d. <span>“<span class="n
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../part3-building/11-testing.html" class="pagination-link" aria-label="Testing What Matters">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span>
+      <a href="../part3-building/12-building-with-ai.html" class="pagination-link" aria-label="Building with AI">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Building with AI</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../part4-presenting/13-slides-and-demo.html" class="pagination-link" aria-label="Slides and the Live Demo">
-        <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../part3-building/14-putting-it-online.html" class="pagination-link" aria-label="Putting It Online">
+        <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Putting It Online</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1219,7 +1329,7 @@ MIT Career Advising &amp; Professional Development. n.d. <span>“<span class="n
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part4-presenting/12-pitch.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part3-building/13-testing.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;
     </div>

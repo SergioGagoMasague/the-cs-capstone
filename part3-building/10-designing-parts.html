@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>8&nbsp; Reviewing Each Other’s Work – The CS Capstone</title>
+<title>10&nbsp; Designing Parts That Fit Together – The CS Capstone</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,61 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -36,8 +90,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../part3-building/09-designing-parts.html" rel="next">
-<link href="../part2-prd/07-architecture.html" rel="prev">
+<link href="../part3-building/11-git-and-code-review.html" rel="next">
+<link href="../part2-prd/09-reviewing.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -263,7 +317,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part2-prd/05-vision-page.html">Part II — Deciding What to Build</a></li><li class="breadcrumb-item"><a href="../part2-prd/08-reviewing.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html">Part III — Building It</a></li><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -351,14 +405,20 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part2-prd/07-architecture.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></a>
+  <a href="../part2-prd/07-screens-and-users.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">What People See and Use</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part2-prd/08-reviewing.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></a>
+  <a href="../part2-prd/08-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part2-prd/09-reviewing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></a>
   </div>
 </li>
       </ul>
@@ -371,20 +431,32 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/09-designing-parts.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></a>
+  <a href="../part3-building/10-designing-parts.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/10-git-and-code-review.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></a>
+  <a href="../part3-building/11-git-and-code-review.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part3-building/11-testing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></a>
+  <a href="../part3-building/12-building-with-ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Building with AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part3-building/13-testing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Testing What Matters</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part3-building/14-putting-it-online.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Putting It Online</span></span></a>
   </div>
 </li>
       </ul>
@@ -397,20 +469,20 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/12-pitch.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></a>
+  <a href="../part4-presenting/15-pitch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">The One-Minute Pitch</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/13-slides-and-demo.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span></a>
+  <a href="../part4-presenting/16-slides-and-demo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Slides and the Live Demo</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part4-presenting/14-progress-report.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">The Progress Report</span></span></a>
+  <a href="../part4-presenting/17-progress-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Progress Report</span></span></a>
   </div>
 </li>
       </ul>
@@ -423,20 +495,20 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/15-poster.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">The Poster and the Expo</span></span></a>
+  <a href="../part5-finishing/18-poster.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">The Poster and the Expo</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/16-repository.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">The Repository as Evidence</span></span></a>
+  <a href="../part5-finishing/19-repository.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Repository as Evidence</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../part5-finishing/17-final-report-and-video.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">The Final Report and the Demo Video</span></span></a>
+  <a href="../part5-finishing/20-final-report-and-video.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The Final Report and the Demo Video</span></span></a>
   </div>
 </li>
       </ul>
@@ -477,27 +549,30 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link active" data-scroll-target="#why-it-matters"><span class="header-section-number">8.1</span> Why it matters</a></li>
-  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts"><span class="header-section-number">8.2</span> Concepts</a>
+  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link active" data-scroll-target="#why-it-matters"><span class="header-section-number">10.1</span> Why it matters</a></li>
+  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts"><span class="header-section-number">10.2</span> Concepts</a>
   <ul class="collapse">
-  <li><a href="#where-what-and-one-suggestion" id="toc-where-what-and-one-suggestion" class="nav-link" data-scroll-target="#where-what-and-one-suggestion">Where, what, and one suggestion</a></li>
-  <li><a href="#report-what-happened-before-you-judge" id="toc-report-what-happened-before-you-judge" class="nav-link" data-scroll-target="#report-what-happened-before-you-judge">Report what happened, before you judge</a></li>
-  <li><a href="#big-things-first" id="toc-big-things-first" class="nav-link" data-scroll-target="#big-things-first">Big things first</a></li>
-  <li><a href="#receiving-comments" id="toc-receiving-comments" class="nav-link" data-scroll-target="#receiving-comments">Receiving comments</a></li>
-  <li><a href="#a-worked-example" id="toc-a-worked-example" class="nav-link" data-scroll-target="#a-worked-example">A worked example</a></li>
+  <li><a href="#modules" id="toc-modules" class="nav-link" data-scroll-target="#modules">Modules</a></li>
+  <li><a href="#hide-what-is-likely-to-change" id="toc-hide-what-is-likely-to-change" class="nav-link" data-scroll-target="#hide-what-is-likely-to-change">Hide what is likely to change</a></li>
+  <li><a href="#agree-on-the-interface-first" id="toc-agree-on-the-interface-first" class="nav-link" data-scroll-target="#agree-on-the-interface-first">Agree on the interface first</a></li>
+  <li><a href="#start-from-the-data" id="toc-start-from-the-data" class="nav-link" data-scroll-target="#start-from-the-data">Start from the data</a></li>
+  <li><a href="#security-and-personal-data" id="toc-security-and-personal-data" class="nav-link" data-scroll-target="#security-and-personal-data">Security and personal data</a></li>
+  <li><a href="#how-much-design-is-enough" id="toc-how-much-design-is-enough" class="nav-link" data-scroll-target="#how-much-design-is-enough">How much design is enough?</a></li>
+  <li><a href="#using-what-already-exists" id="toc-using-what-already-exists" class="nav-link" data-scroll-target="#using-what-already-exists">Using what already exists</a></li>
   </ul></li>
-  <li><a href="#common-pitfalls" id="toc-common-pitfalls" class="nav-link" data-scroll-target="#common-pitfalls"><span class="header-section-number">8.3</span> Common pitfalls</a></li>
-  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">8.4</span> Check your understanding</a></li>
+  <li><a href="#common-pitfalls" id="toc-common-pitfalls" class="nav-link" data-scroll-target="#common-pitfalls"><span class="header-section-number">10.3</span> Common pitfalls</a></li>
+  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">10.4</span> Check your understanding</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">10.5</span> Further reading</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part2-prd/08-reviewing.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part3-building/10-designing-parts.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part2-prd/05-vision-page.html">Part II — Deciding What to Build</a></li><li class="breadcrumb-item"><a href="../part2-prd/08-reviewing.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html">Part III — Building It</a></li><li class="breadcrumb-item"><a href="../part3-building/10-designing-parts.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-ch08" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span></h1>
+<h1 class="title"><span id="sec-ch10" class="quarto-section-identifier"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span></h1>
 </div>
 
 
@@ -526,87 +601,120 @@ ul.task-list li input[type="checkbox"] {
 <div class="callout-body-container callout-body">
 <p>After this chapter you should be able to:</p>
 <ol type="1">
-<li>Write a comment the author can act on.</li>
-<li>Decide what to comment on first.</li>
-<li>Respond to comments without arguing or obeying blindly.</li>
+<li>Divide a system into modules that different people can build at the same time.</li>
+<li>Agree on an interface before writing the code behind it.</li>
+<li>Recognize low coupling and high cohesion in your own code.</li>
+<li>Start from the data.</li>
+<li>Protect the people whose data you keep.</li>
 </ol>
 </div>
 </div>
-<section id="why-it-matters" class="level2" data-number="8.1">
-<h2 data-number="8.1" class="anchored" data-anchor-id="why-it-matters"><span class="header-section-number">8.1</span> Why it matters</h2>
-<p>“Looks good!” “Nice work!” “Maybe add more detail?” We have all written comments like these. They are kind, but the author doesn’t know what to do with them.</p>
-<p>You can’t review your own writing well, because you know what you meant. Your classmates only have what is on the page, so they can see problems that you can’t. You will also do this for the rest of your career, in every pull request you review, so it is worth learning to do it well.</p>
+<section id="why-it-matters" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="why-it-matters"><span class="header-section-number">10.1</span> Why it matters</h2>
+<p>In the first month, Ana is building the phone app and Dev is building the API. Ana can’t test her part until the API is ready, so she waits. Dev finishes, and they find out that the app sends the photo and the shelf number separately, while the API expects them together. They lose a week.</p>
+<p>Nobody did anything wrong. They just started coding before they agreed on how the two parts would talk to each other. Good design is what lets five people work at the same time.</p>
 </section>
-<section id="concepts" class="level2" data-number="8.2">
-<h2 data-number="8.2" class="anchored" data-anchor-id="concepts"><span class="header-section-number">8.2</span> Concepts</h2>
-<section id="where-what-and-one-suggestion" class="level3">
-<h3 class="anchored" data-anchor-id="where-what-and-one-suggestion">Where, what, and one suggestion</h3>
-<p>A useful comment says <strong>where</strong> you are, <strong>what</strong> happened when you read it and <strong>why</strong> it is a problem, and <strong>one thing to try</strong>.</p>
+<section id="concepts" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="concepts"><span class="header-section-number">10.2</span> Concepts</h2>
+<section id="modules" class="level3">
+<h3 class="anchored" data-anchor-id="modules">Modules</h3>
+<p>A <strong>module</strong> is a part of the system with one clear job: a class, a file, a service. You use it through its <strong>interface</strong>, which is the small part that the others can see. How it works inside is its own business.</p>
+<p>There are two words that you will hear in every design discussion:</p>
+<ul>
+<li><strong>Coupling</strong> is how much one module depends on the others. You want it low, so you can change one without breaking the rest.</li>
+<li><strong>Cohesion</strong> is how well the things inside a module belong together. You want it high. If you need the word “and” three times to describe a module, it is probably several modules.</li>
+</ul>
+</section>
+<section id="hide-what-is-likely-to-change" class="level3">
+<h3 class="anchored" data-anchor-id="hide-what-is-likely-to-change">Hide what is likely to change</h3>
+<p>How do you decide where to cut? Many teams follow the steps of the program: first read, then process, then save. In 1972, David Parnas proposed a different idea that still works very well: look for the decisions that are difficult or likely to change, and hide each one inside a module <span class="citation" data-cites="parnas_1972">(<a href="../references.html#ref-parnas_1972" role="doc-biblioref">Parnas 1972</a>)</span>.</p>
+<p>For ShelfCount, what could change?</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Comment</th>
-<th>Better</th>
+<th>It could change</th>
+<th>So we hide it in</th>
+<th>What the others see</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>“Confusing.”</td>
-<td>“In the diagram, I can’t tell what starts the counting worker. Is it the API or a timer? A label on that arrow would fix it.”</td>
+<td>Which model counts the cases</td>
+<td><code>counter</code></td>
+<td><code>count(photo)</code> returns a number and how sure it is</td>
 </tr>
 <tr class="even">
-<td>“Too long.”</td>
-<td>“The vision page has two paragraphs on the history of food banks. I lost track of what you are building. Could it start at the third paragraph?”</td>
+<td>Where the photos are stored</td>
+<td><code>photo_store</code></td>
+<td><code>save(photo)</code>, <code>load(id)</code></td>
 </tr>
 <tr class="odd">
-<td>“Good job!”</td>
-<td>“The ‘will not do’ list answered my first two questions. Keep it.”</td>
-</tr>
-<tr class="even">
-<td>“Add more detail.”</td>
-<td>“Story 4 says ‘handle errors.’ Which ones? I would name the two most likely.”</td>
+<td>How photos wait without a signal</td>
+<td><code>outbox</code>, in the app</td>
+<td><code>add(photo)</code>, <code>pending()</code></td>
 </tr>
 </tbody>
 </table>
-<p>The third row is a positive comment, and it follows the same idea. Please write some of these too. Authors need to know what works, so they keep it.</p>
+<p>Emi changed the model three times during the project. Nobody else had to change a line, because <code>count(photo)</code> stayed the same.</p>
 </section>
-<section id="report-what-happened-before-you-judge" class="level3">
-<h3 class="anchored" data-anchor-id="report-what-happened-before-you-judge">Report what happened, before you judge</h3>
-<p>Tell the author what happened to you as a reader. “I read this twice and I still don’t know who the user is” is very useful to them. “This is badly written” is not, and it makes people defensive.</p>
+<section id="agree-on-the-interface-first" class="level3">
+<h3 class="anchored" data-anchor-id="agree-on-the-interface-first">Agree on the interface first</h3>
+<p>Before two people start on two parts that talk to each other, sit together for half an hour and write down the exact messages. For an API, an example is enough:</p>
+<pre class="http"><code>POST /counts
+{
+  "photo_id": "b7c1-0042",
+  "shelf": "A-14",
+  "taken_at": "2027-02-05T10:12:00-08:00"
+}
+
+201 Created
+{ "photo_id": "b7c1-0042", "cases": 34, "confidence": 0.91, "needs_check": false }
+
+409 Conflict          (this photo_id was already counted; nothing changes)
+422 Unprocessable     (unknown shelf)</code></pre>
+<p>Don’t forget the errors. Most of the surprises are there.</p>
+<p>Now Dev can write a first version of the API that always answers 34, in ten minutes. Ana builds the app against it from the first day, and Dev replaces the fake answer with the real one when it is ready. Put this file in the repository, and if someone needs to change it, both people should review the change.</p>
 </section>
-<section id="big-things-first" class="level3">
-<h3 class="anchored" data-anchor-id="big-things-first">Big things first</h3>
-<p>Read the whole document once before you comment. Then go in this order:</p>
-<ol type="1">
-<li><strong>Do I understand what this is and who it is for?</strong> If not, tell them that first.</li>
-<li><strong>Is something missing or wrong?</strong> A requirement nobody could test, a diagram that contradicts the text.</li>
-<li><strong>Is it clear?</strong> Sentences I had to read twice.</li>
-<li><strong>Small things.</strong> Spelling and format. One comment for all of them is enough.</li>
-</ol>
-<p>If you only have time for three comments, take them from the first two groups.</p>
+<section id="start-from-the-data" class="level3">
+<h3 class="anchored" data-anchor-id="start-from-the-data">Start from the data</h3>
+<p>If you get the data right, the code is usually simple. Draw your main tables or objects before you write functions. For each one, ask what identifies it, what can never be empty, and what happens to the history.</p>
+<p>ShelfCount first had one number for each product, and each new count replaced the old one. Then they remembered requirement 6: the manager wants to see who changed a count and when. So they changed the design:</p>
+<pre class="text"><code>product (id, name, code)
+shelf   (id, name, product_id)
+count   (id, shelf_id, cases, source, person_id, photo_id, created_at)
+        source is "photo" or "corrected by hand"
+        rows are added, never changed</code></pre>
+<p>The current total is the last count of each shelf. The history comes for free. It took them one hour on a whiteboard, and it would have taken a week in April.</p>
 </section>
-<section id="receiving-comments" class="level3">
-<h3 class="anchored" data-anchor-id="receiving-comments">Receiving comments</h3>
-<p>When someone comments on your work:</p>
-<ul>
-<li><strong>Don’t explain.</strong> It is a natural reaction, but the next reader won’t have you there. Write the explanation into the document instead.</li>
-<li><strong>Look for the problem behind the suggestion.</strong> A reviewer who says “add a glossary” may be telling you that you use three names for the same thing.</li>
-<li><strong>You don’t have to accept everything.</strong> You do have to decide. For each comment: fix it, or write one line saying why not.</li>
-<li><strong>When several people trip in the same place, change it</strong>, even if you think it is clear.</li>
-</ul>
+<section id="security-and-personal-data" class="level3">
+<h3 class="anchored" data-anchor-id="security-and-personal-data">Security and personal data</h3>
+<p>You don’t need to be a security expert, but some decisions are much easier now than in May.</p>
+<p><strong>Keep less.</strong> Data that you don’t have can’t be lost or stolen. Does ShelfCount need the volunteer’s name? It only needs to know that the same person made two counts, so it keeps a number. The photos may show someone by accident, so they are deleted after 30 days.</p>
+<p><strong>Check permissions on the server.</strong> Hiding the “Delete” button isn’t enough, because anyone can send the request without your page. For each request, the server asks: who is this, and can this person do this <em>to this record</em>? This kind of mistake is number one on OWASP’s list of the most serious risks for web applications <span class="citation" data-cites="owasp_top10_2025">(<a href="../references.html#ref-owasp_top10_2025" role="doc-biblioref">OWASP Foundation 2025</a>)</span>.</p>
+<p><strong>Don’t write your own login.</strong> Use the one from your framework, your partner or a known service.</p>
+<p><strong>Don’t trust what comes in.</strong> Check the type and the size of everything, including files. Never build a database query by joining text. Use the parameters of your library:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Someone can write SQL inside the shelf name</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>db.execute(<span class="ss">f"SELECT * FROM count WHERE shelf_id = '</span><span class="sc">{</span>shelf<span class="sc">}</span><span class="ss">'"</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co"># The library keeps the data apart from the query</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>db.execute(<span class="st">"SELECT * FROM count WHERE shelf_id = ?"</span>, (shelf,))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Ask about special data.</strong> Health records, student records, children and money have laws of their own. If your project touches any of these, talk to your partner and your instructor before you collect anything, and use invented data until you have an answer.</p>
+<p>Then try one simple test: log in as a volunteer, copy the address of a manager’s page, and open it. What do you see?</p>
 </section>
-<section id="a-worked-example" class="level3">
-<h3 class="anchored" data-anchor-id="a-worked-example">A worked example</h3>
-<p>Another team reviewed the first ShelfCount PRD. Here is one comment, and what happened with it:</p>
-<blockquote class="blockquote">
-<p><strong>Comment.</strong> Requirement 2 says “counts must be accurate.” I don’t know how you would show that in March. Compared with what? Maybe use a set of photos you counted by hand?</p>
-<p><strong>Reply.</strong> You’re right, we had no way to check. Changed to: “On 240 photos counted by hand, the app gets at least 90% exactly right.” Ben is collecting the photos on Fridays, starting this week.</p>
-</blockquote>
-<p>This comment took the reviewer two minutes, and it gave the team a clear number and a way to test it.</p>
+<section id="how-much-design-is-enough" class="level3">
+<h3 class="anchored" data-anchor-id="how-much-design-is-enough">How much design is enough?</h3>
+<p>Design the parts that are expensive to change: the data, the interfaces between people, and anything that a partner will depend on. For the inside of one module, start with the simplest code that works. You can improve it later, and nobody else will notice.</p>
+<p>Before you add something for the future, ask if a requirement needs it. Your project doesn’t need microservices because a large company uses them.</p>
+</section>
+<section id="using-what-already-exists" class="level3">
+<h3 class="anchored" data-anchor-id="using-what-already-exists">Using what already exists</h3>
+<p>Most of your project will be made of libraries and services that other people wrote, and that is a good thing. Before you add one, check a few points: Is someone still maintaining it? Does the license let your partner use it? What does it cost after the free period? How hard would it be to replace? Write down the answer for the important ones (<a href="../part2-prd/08-architecture.html" class="quarto-xref"><span>Chapter 8</span></a>).</p>
+<p>If an AI assistant suggests a design or a library, check it in the same way, and make sure it exists. You will have to explain it to your mentor, and to live with it until June.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -617,30 +725,45 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Swap PRDs with another team. Read all of it first. Then write exactly three comments, each with a place, a problem and a suggestion. At least one should be about something that works. (20 minutes)</p>
+<p>Choose two parts of your system that different people are building. Write one example of the message between them, with a success and two errors. Do both people agree on every field? (15 minutes)</p>
 </div>
 </div>
 </section>
 </section>
-<section id="common-pitfalls" class="level2" data-number="8.3">
-<h2 data-number="8.3" class="anchored" data-anchor-id="common-pitfalls"><span class="header-section-number">8.3</span> Common pitfalls</h2>
+<section id="common-pitfalls" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="common-pitfalls"><span class="header-section-number">10.3</span> Common pitfalls</h2>
 <ul>
-<li><strong>Rewriting the document for the author.</strong> Show the problem and suggest one change.</li>
-<li><strong>Being too polite.</strong> If you see a problem, please say it while your classmates can still fix it.</li>
-<li><strong>Pasting the document into an AI tool and sending what comes back.</strong> The author can do that too. What they need from you is a real reader.</li>
-<li><strong>Leaving comments unanswered.</strong> Reviewers stop trying.</li>
+<li><strong>A file called <code>utils</code> with 900 lines.</strong> Its job is “everything else.”</li>
+<li><strong>Two modules that write to the same table.</strong> Choose one owner for each table.</li>
+<li><strong>Copying the design of a tutorial</strong> that solves a different problem.</li>
+<li><strong>Designing for a million users</strong> when you have eleven volunteers.</li>
 </ul>
 </section>
-<section id="check-your-understanding" class="level2" data-number="8.4">
-<h2 data-number="8.4" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">8.4</span> Check your understanding</h2>
+<section id="check-your-understanding" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">10.4</span> Check your understanding</h2>
 <ol type="1">
-<li>What are the parts of a useful comment?</li>
-<li>Rewrite “the architecture section needs work” as a useful comment.</li>
-<li>Why read the whole document before you comment?</li>
-<li>A reviewer suggests something you disagree with. What do you do?</li>
+<li>Name one decision in your project that is likely to change. Where is it hidden?</li>
+<li>Describe one of your modules in a sentence. Did you need the word “and”?</li>
+<li>What happens in your system if the same request arrives twice?</li>
+<li>Which part of your data would be the most difficult to change in two months?</li>
 </ol>
+</section>
+<section id="further-reading" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">10.5</span> Further reading</h2>
+<ul>
+<li>D. L. Parnas, <em>On the Criteria to Be Used in Decomposing Systems into Modules</em> <span class="citation" data-cites="parnas_1972">(<a href="../references.html#ref-parnas_1972" role="doc-biblioref">Parnas 1972</a>)</span>. It is old, short and still worth reading.</li>
+<li>OWASP, <em>Top 10</em> <span class="citation" data-cites="owasp_top10_2025">(<a href="../references.html#ref-owasp_top10_2025" role="doc-biblioref">OWASP Foundation 2025</a>)</span>. The most common security risks, with examples and how to prevent them.</li>
+</ul>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-owasp_top10_2025" class="csl-entry" role="listitem">
+OWASP Foundation. 2025. <span>“<span>OWASP Top 10:2025</span>.”</span> <a href="https://owasp.org/Top10/2025/">https://owasp.org/Top10/2025/</a>.
+</div>
+<div id="ref-parnas_1972" class="csl-entry" role="listitem">
+Parnas, David L. 1972. <span>“<span class="nocase">On the Criteria to Be Used in Decomposing Systems into Modules</span>.”</span> <em>Communications of the ACM</em> 15 (12): 1053–58. <a href="https://doi.org/10.1145/361598.361623">https://doi.org/10.1145/361598.361623</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -1170,13 +1293,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../part2-prd/07-architecture.html" class="pagination-link" aria-label="Architecture on One Page">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Architecture on One Page</span></span>
+      <a href="../part2-prd/09-reviewing.html" class="pagination-link" aria-label="Reviewing Each Other's Work">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Reviewing Each Other’s Work</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../part3-building/09-designing-parts.html" class="pagination-link" aria-label="Designing Parts That Fit Together">
-        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Designing Parts That Fit Together</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../part3-building/11-git-and-code-review.html" class="pagination-link" aria-label="Git and Code Review">
+        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Git and Code Review</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1188,7 +1311,7 @@ ul.task-list li input[type="checkbox"] {
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part2-prd/08-reviewing.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/edit/main/part3-building/10-designing-parts.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/SergioGagoMasague/the-cs-capstone/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;
     </div>
